@@ -1,5 +1,5 @@
 import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, placeLevel, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
-import { visuals, wire } from './visuals.js?v=1';
+import { visuals, wire } from './visuals.js?v=2';
 
 const $ = id => document.getElementById(id), main = $('main');
 const STORE = 'subjectLearner', KEY = 'subjectLearnerKey';
@@ -120,7 +120,7 @@ function lesson(c, i, simple = false) {
   const l = c.lessons[i], v = simple && l.simpler ? l.simpler : l.main, here = `#/s/${c.id}/${i}`;
   const top = `<p class="muted"><a href="#/s/${esc(c.id)}">${esc(c.title)}</a> · lesson ${i + 1} of ${c.lessons.length}</p><h1>${esc(l.title)}</h1>`;
   if (!l.main) {
-    main.innerHTML = `${top}<p>${esc(l.goal)}</p><button class="primary" id="write">Make this lesson</button>`;
+    main.innerHTML = `${top}<p>${esc(l.goal)}</p>${localStorage.getItem(KEY) ? '' : `<p>This lesson hasn't been written yet. To get it for free, ask Claude Code to write "${esc(l.title)}" and it will show up here. The button below needs a Claude API key.</p>`}<button class="primary" id="write">Make this lesson</button>`;
     $('write').onclick = async () => {
       const got = await ask('Reading sources and writing your lesson', (ai, o) => ai.makeLesson(c, l, {}, o));
       if (!got) return;
@@ -211,7 +211,7 @@ function route() {
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); });
 // Ready-made subjects: [file, id, rev]. Each is added once so deleting it sticks. Raise rev here and in the file to send out changes.
-const READY = [['starter', 'starter-learning', 2], ['physics', 'ready-physics', 2], ['psychology', 'ready-psychology', 2], ['history', 'ready-history', 2]];
+const READY = [['starter', 'starter-learning', 2], ['physics', 'ready-physics', 3], ['psychology', 'ready-psychology', 2], ['history', 'ready-history', 2]];
 data.ready ??= data.starter ? ['starter'] : []; // data.starter: from when there was only one
 for (const [name, id, rev] of READY) {
   const seen = data.ready.includes(name), mine = courseOf(id);

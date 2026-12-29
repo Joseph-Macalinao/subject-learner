@@ -275,6 +275,441 @@
    }
   },
   {
+   "deeperThan": "The map of physics",
+   "title": "Deeper: The map of physics",
+   "goal": "Explain why time slows down at high speed, how gravity bends space, why light comes in packets, and whether four forces could really be one",
+   "minutes": 15,
+   "main": {
+    "sections": [
+     {
+      "heading": "One odd fact about light",
+      "text": "In 1887 Albert Michelson and Edward Morley tried to measure Earth's motion by timing light in different directions. They expected a small difference and found none.\n\nThat is strange. Throw a ball forward from a moving car and it goes faster than the same throw standing still. Light doesn't work that way. Everyone measures the same speed for it, about 300,000 kilometers per second, however they are moving.\n\nEinstein took this as a starting rule, along with a second one: the laws of physics are the same for everyone moving at a steady speed. The rest of **special relativity** follows from those two ideas.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/10-1-postulates-of-special-relativity",
+        "title": "10.1 Postulates of Special Relativity - Physics | OpenStax",
+        "quote": "the speed of light is the same regardless of the relative motion of source and observer",
+        "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Albert Einstein standing at a blackboard in 1921",
+        "note": "Einstein giving a lecture in Vienna in 1921.",
+        "src": "img/einstein.jpg",
+        "credit": "Ferdinand Schmutzer, restored by Adam Cuerden",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg"
+       },
+       {
+        "kind": "guess",
+        "text": "You run at a steady speed holding a mirror in front of you. If you could run at nearly the speed of light, would you still see your face?",
+        "rows": [
+         [
+          "Yes. To you, light still leaves your face at its normal speed, reaches the mirror and comes back. Einstein wondered about something very like this as a teenager."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "heading": "So time has to give",
+      "text": "Picture an astronaut bouncing a flash of light straight across her ship and back. From Earth, the ship is moving, so the light travels a longer, slanted path. But light has only one speed. If it goes farther, it must take **longer**.\n\nBoth measurements are right. Seen from Earth, less time passes on the ship. This is **time dilation**.\n\nAt everyday speeds the effect is far too small to notice. Near the speed of light it is huge. It has been confirmed by flying atomic clocks and comparing them with clocks on the ground.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
+        "title": "10.2 Consequences of Special Relativity - Physics | OpenStax",
+        "quote": "Light travels at the same speed in each frame, and so it will take longer to travel the greater distance",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
+        "title": "10.2 Consequences of Special Relativity - Physics | OpenStax",
+        "quote": "Time dilation has been confirmed by comparing the time recorded by an atomic clock sent into orbit to the time recorded by a clock that remained on Earth",
+        "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "play",
+        "title": "Try it: how fast is your ship?",
+        "text": "time"
+       },
+       {
+        "kind": "equation",
+        "title": "Time dilation",
+        "text": "Δt = γ Δt_{0}",
+        "rows": [
+         [
+          "Δt_{0}",
+          "time that passes on the ship"
+         ],
+         [
+          "Δt",
+          "time that passes on Earth"
+         ],
+         [
+          "γ",
+          "\"gamma,\" how many times longer it is"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "equation",
+        "title": "Finding gamma",
+        "text": "γ = {1}/{√(1 − v^{2}/c^{2})}",
+        "rows": [
+         [
+          "v",
+          "the ship's speed"
+         ],
+         [
+          "c",
+          "the speed of light, about 300,000,000 m/s"
+         ]
+        ],
+        "note": "When v is small, v²/c² is almost 0, so γ is almost exactly 1 and nothing seems to happen."
+       },
+       {
+        "kind": "line",
+        "title": "Gamma climbs steeply near the speed of light",
+        "xUnit": "% of the speed of light",
+        "unit": " times longer",
+        "rows": [
+         [
+          "0",
+          "1.00"
+         ],
+         [
+          "10",
+          "1.01"
+         ],
+         [
+          "20",
+          "1.02"
+         ],
+         [
+          "30",
+          "1.05"
+         ],
+         [
+          "40",
+          "1.09"
+         ],
+         [
+          "50",
+          "1.15"
+         ],
+         [
+          "60",
+          "1.25"
+         ],
+         [
+          "70",
+          "1.40"
+         ],
+         [
+          "80",
+          "1.67"
+         ],
+         [
+          "85",
+          "1.90"
+         ],
+         [
+          "90",
+          "2.29"
+         ],
+         [
+          "93",
+          "2.72"
+         ],
+         [
+          "95",
+          "3.20"
+         ],
+         [
+          "97",
+          "4.11"
+         ],
+         [
+          "98",
+          "5.03"
+         ],
+         [
+          "99",
+          "7.09"
+         ]
+        ],
+        "note": "Calculated from the equation for gamma."
+       }
+      ]
+     },
+     {
+      "heading": "Gravity is bent space",
+      "text": "Newton could calculate gravity, but he pictured it as a pull between objects. Einstein's **general relativity** says mass bends space and time, and things follow the bend.\n\nThat led to a prediction: even light, which has no mass, should curve near something heavy. During a solar eclipse in 1919, stars near the sun appeared slightly out of place, by the amount Einstein had predicted.\n\nGravity slows time too. For a GPS satellite, its speed slows its clock a little, but being higher up, in weaker gravity, speeds it up more. That is why its clock runs ahead overall.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
+        "title": "7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity - Physics | OpenStax",
+        "quote": "Einstein envisioned gravity as a bending of space-time by mass",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
+        "title": "7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity - Physics | OpenStax",
+        "quote": "gravity affects the path of light, even though we think of gravity as acting between masses, while photons are massless",
+        "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Orange galaxy surrounded by a nearly complete ring of blue light",
+        "note": "The blue ring is a distant galaxy. Its light was bent around the orange galaxy in front of it on the way to the Hubble telescope.",
+        "src": "img/ring.jpg",
+        "credit": "ESA/Hubble & NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:A_Horseshoe_Einstein_Ring_from_Hubble.JPG"
+       },
+       {
+        "kind": "table",
+        "title": "Two pictures of gravity",
+        "rows": [
+         [
+          "",
+          "Newton",
+          "Einstein"
+         ],
+         [
+          "What gravity is",
+          "A pull between masses",
+          "Space and time bent by mass"
+         ],
+         [
+          "Does it bend light?",
+          "Not clearly, since light has no mass",
+          "Yes, by a predictable amount"
+         ],
+         [
+          "When to use it",
+          "Nearly everything, even moon trips",
+          "GPS, black holes, strong gravity"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "heading": "Light comes in packets",
+      "text": "Shine light on some metals and electrons jump out. Oddly, dim violet light can do it when very bright red light can't.\n\nIf light were only a wave, brighter should always work better. Einstein's answer was that light arrives in packets called **photons**. Each electron absorbs one photon. What matters is the energy of each packet, and that depends on the light's color, not its brightness.\n\nYet light also spreads and overlaps like a wave. It has both sets of properties, which is called **particle-wave duality**. Electrons do too, and so does all matter.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/21-2-einstein-and-the-photoelectric-effect",
+        "title": "21.2 Einstein and the Photoelectric Effect - Physics | OpenStax",
+        "quote": "if the energy of an individual photon is too low to break an electron away, no electrons will be ejected",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/21-3-the-dual-nature-of-light",
+        "title": "21.3 The Dual Nature of Light - Physics | OpenStax",
+        "quote": "EM radiation has properties of both particles and waves",
+        "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Four panels of white dots that slowly build up into vertical stripes",
+        "note": "Electrons sent through two paths, one at a time. Each lands as a single dot, like a particle. Together, thousands of them build up stripes, like a wave.",
+        "src": "img/electrons.jpg",
+        "credit": "Dr. Tonomura and Belsazar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Double-slit_experiment_results_Tonomura_four.jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "Energy of a photon",
+        "text": "E = h f",
+        "rows": [
+         [
+          "E",
+          "energy of one photon"
+         ],
+         [
+          "h",
+          "Planck's constant, 6.63 × 10⁻³⁴ joule-seconds"
+         ],
+         [
+          "f",
+          "frequency of the light, higher for violet than for red"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "bars",
+        "title": "Energy of one photon",
+        "unit": " eV",
+        "rows": [
+         [
+          "Red light (700 nm)",
+          "1.8"
+         ],
+         [
+          "Green light (530 nm)",
+          "2.3"
+         ],
+         [
+          "Violet light (400 nm)",
+          "3.1"
+         ],
+         [
+          "Ultraviolet (250 nm)",
+          "5"
+         ]
+        ],
+        "note": "Calculated from E = hf and rounded. An electronvolt (eV) is a tiny unit of energy used for single particles."
+       }
+      ]
+     },
+     {
+      "heading": "Are the four forces really one?",
+      "text": "Electricity and magnetism once looked like two separate forces. In the 1800s they turned out to be one. In the 1960s physicists proposed that electromagnetism and the weak force are also one force at very high energy, the **electroweak** force. The particles it predicted were found in 1983.\n\nThe next step would join the strong force too, in a **Grand Unified Theory**. Nobody has confirmed one. The energy needed for a direct test is far beyond any machine we could build.\n\nGravity is the hardest to fit in. Many physicists expect it to have its own carrier particle, the **graviton**, but none has been found.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/23-3-the-unification-of-forces",
+        "title": "23.3 The Unification of Forces - Physics | OpenStax",
+        "quote": "This theory proposed that the electromagnetic and weak nuclear forces are identical at sufficiently high energies",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/23-3-the-unification-of-forces",
+        "title": "23.3 The Unification of Forces - Physics | OpenStax",
+        "quote": "are not reachable with any conceivable human-built accelerator",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/23-1-the-four-fundamental-forces",
+        "title": "23.1 The Four Fundamental Forces - Physics | OpenStax",
+        "quote": "While it has not yet been found, scientists are currently looking for evidence of its existence",
+        "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Long blue magnets curving away down a tunnel",
+        "note": "The Large Hadron Collider near Geneva. Testing a Grand Unified Theory directly would take about 10 billion times more energy than it can reach.",
+        "src": "img/lhc.jpg",
+        "credit": "Maximilien Brice (CERN)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Views_of_the_LHC_tunnel_sector_3-4,_tirage_2.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "Joining the forces",
+        "rows": [
+         [
+          "1800s",
+          "Electricity + magnetism = electromagnetism"
+         ],
+         [
+          "1960s",
+          "Electromagnetism + weak force = electroweak (proposed)"
+         ],
+         [
+          "1983",
+          "The predicted particles are found at CERN"
+         ],
+         [
+          "Not yet",
+          "+ strong force = Grand Unified Theory"
+         ],
+         [
+          "Not yet",
+          "+ gravity = a theory of everything"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Everyone measures the same speed of light, so time and distance have to change instead.",
+     "Moving clocks run slow, but it only matters near the speed of light.",
+     "In general relativity, mass bends space and time, and even light follows the bend.",
+     "Light comes in photons. Their energy depends on color, not brightness.",
+     "Two of the four forces have been joined into one. Joining all four is unsolved."
+    ],
+    "practice": "Explain to someone, without any equations, why a moving clock has to run slow if everyone measures the same speed of light. Draw the straight path and the slanted path. If you get stuck, reread the second section.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A spaceship flies toward you at half the speed of light with its headlights on. How fast do you measure that light?",
+      "options": [
+       "One and a half times that speed",
+       "It depends on how bright it is",
+       "Half the normal speed of light",
+       "The normal speed of light"
+      ],
+      "answer": 3,
+      "why": "The speed of light doesn't depend on how the source or the observer is moving."
+     },
+     {
+      "question": "Why don't you notice time dilation in a car?",
+      "options": [
+       "Cars don't have accurate enough clocks",
+       "It only happens outside the atmosphere",
+       "The effect is tiny at everyday speeds",
+       "It only affects light, not people"
+      ],
+      "answer": 2,
+      "why": "It happens, but it only becomes large when you get close to the speed of light."
+     },
+     {
+      "question": "What did the 1919 eclipse show?",
+      "options": [
+       "Stars move when the sun is covered",
+       "Light slows down when it gets dark",
+       "The moon has no gravity of its own",
+       "The sun's gravity bends starlight"
+      ],
+      "answer": 3,
+      "why": "Stars near the sun seemed shifted because their light followed curved space."
+     },
+     {
+      "question": "Bright red light won't knock electrons out of a metal. What is most likely to work?",
+      "options": [
+       "Red light left on for hours",
+       "Red light that is much brighter",
+       "Two red lights at the same time",
+       "Violet light, even if it's dim"
+      ],
+      "answer": 3,
+      "why": "Each electron absorbs one photon, so each photon needs enough energy. Violet photons carry more than red ones."
+     },
+     {
+      "question": "Which forces have been shown to be one force at high energy?",
+      "options": [
+       "Strong and gravity",
+       "Electromagnetic and weak",
+       "Weak and gravity",
+       "Gravity and electromagnetic"
+      ],
+      "answer": 1,
+      "why": "That is the electroweak theory. The particles it predicted were found in 1983."
+     }
+    ]
+   }
+  },
+  {
    "title": "Forces: why things speed up",
    "goal": "Use Newton's laws to explain everyday motion",
    "minutes": 12,
@@ -903,6 +1338,6 @@
    "title": "Physics, OpenStax and Texas Education Agency (CC BY 4.0)"
   }
  ],
- "rev": 2,
+ "rev": 3,
  "cover": "img/launch.jpg"
 }

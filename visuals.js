@@ -5,7 +5,7 @@ import { esc, safeUrl } from './logic.js?v=2';
 export const equation = s => esc(s).replace(/[A-Za-zΔ]+/g, '<i>$&</i>')
   .replace(/_(?:\{([^{}]*)\}|(<i>\w+<\/i>|\d+))/g, (_, a, b) => `<sub>${a ?? b}</sub>`).replace(/\^(?:\{([^{}]*)\}|(<i>\w+<\/i>|[-−]?\d+))/g, (_, a, b) => `<sup>${a ?? b}</sup>`)
   .replace(/\{([^{}]*)\}\/\{([^{}]*)\}/g, '<span class="frac"><span>$1</span><span class="vh"> over </span><span>$2</span></span>');
-const num = n => Number(n).toLocaleString('en-US', { maximumFractionDigits: 1 });
+const num = n => Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
 const table = (rows, cls = '') => `<div class="scroll"><table class="${cls}"><thead><tr>${rows[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 // ---------- graphs ----------
@@ -24,10 +24,10 @@ function scale(rows) {
 }
 function line({ rows, unit, xUnit, title }) {
   const s = scale(rows), ticks = []; for (let v = s.y0; v <= s.y1 + s.step / 2; v += s.step) ticks.push(v);
-  const every = Math.ceil(rows.length / 6);
+  let last = -99; const labels = rows.filter(r => s.x(+r[0]) - last >= 44 && (last = s.x(+r[0]))); // far enough apart not to overlap
   return `<p class="readout muted" aria-live="polite">Slide along the graph to read it.</p><svg class="chart line" viewBox="0 0 360 212" tabindex="0" role="img" aria-label="${esc(title)}. Use the arrow keys to read values.">
     ${ticks.map(v => `<path class="grid" d="M${PLOT.l} ${s.y(v)}H${PLOT.r}"/><text class="tick" x="${PLOT.l - 6}" y="${s.y(v) + 4}" text-anchor="end">${num(v)}</text>`).join('')}
-    ${rows.map((r, i) => i % every ? '' : `<text class="tick" x="${s.x(+r[0])}" y="192" text-anchor="middle">${esc(r[0])}</text>`).join('')}<text class="tick" x="${(PLOT.l + PLOT.r) / 2}" y="208" text-anchor="middle">${esc(xUnit)}</text>
+    ${labels.map(r => `<text class="tick" x="${s.x(+r[0])}" y="192" text-anchor="middle">${esc(r[0])}</text>`).join('')}<text class="tick" x="${(PLOT.l + PLOT.r) / 2}" y="208" text-anchor="middle">${esc(xUnit)}</text>
     <path class="cross" hidden d=""/><path class="curve" d="M${rows.map(r => `${s.x(+r[0])} ${s.y(+r[1])}`).join('L')}"/><circle class="dot" r="5" cx="${s.x(+rows.at(-1)[0])}" cy="${s.y(+rows.at(-1)[1])}"/></svg>
     <details class="src"><summary>See the numbers</summary>${table([[xUnit || 'x', unit?.trim() || 'value'], ...rows])}</details>`;
 }
@@ -47,6 +47,7 @@ function wireLine(el, { rows, unit, xUnit }) {
 // ---------- things to play with ----------
 const hill = x => 0.5 + 0.42 * Math.cos(x / 100 * Math.PI * 3) * (1 - x / 260); // coaster height, 0 to 1
 const PLAY = {
+  time: { inputs: [['Speed', '% of the speed of light', 0, 99, 50]], bars: v => { const g = 1 / Math.sqrt(1 - (v / 100) ** 2); return [['1 year on the ship is this long on Earth', g, ' years', g / 7.1]]; }, say: v => `Spend 10 years on the ship at this speed, and ${num(10 / Math.sqrt(1 - (v / 100) ** 2))} years go by on Earth.` },
   force: { inputs: [['Push', 'N', 0, 100, 20], ['Mass', 'kg', 1, 20, 4]], bars: (f, m) => [['Acceleration', f / m, ' m/s²', f / m / 100]], say: (f, m) => `${f} N ÷ ${m} kg = ${num(f / m)} m/s² of acceleration.` },
   kinetic: { inputs: [['Speed', 'mph', 0, 80, 20]], bars: v => [['Kinetic energy, compared to 20 mph', v * v / 400, ' times', v * v / 6400]], say: v => `At ${v} mph, a car has ${num(v * v / 400)} times the kinetic energy it has at 20 mph.` },
   coaster: { inputs: [['Move the car', '% of the track', 0, 100, 0]], draw: true, bars: x => { const p = hill(x) / hill(0) * 100; return [['Stored (potential) energy', p, '%', p / 100], ['Moving (kinetic) energy', 100 - p, '%', 1 - p / 100]]; }, say: () => 'The two always add up to 100%, because this track has no friction.' },
