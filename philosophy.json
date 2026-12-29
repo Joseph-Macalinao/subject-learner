@@ -1,0 +1,3456 @@
+{
+ "id": "ready-philosophy",
+ "topic": "Philosophy: ethics, knowledge, free will, the good life and Eastern thought",
+ "why": "",
+ "level": 3,
+ "title": "Philosophy",
+ "overview": "Five big questions: what is right, what we can know, whether we are free, what makes a life good, and what the great Asian traditions add. Each lesson gives you the best arguments on every side.",
+ "updated": 1,
+ "lessons": [
+  {
+   "title": "Right and wrong: results, rules or character",
+   "goal": "Use three major theories of ethics on the same hard case, and test an argument in two steps",
+   "minutes": 17,
+   "main": {
+    "sections": [
+     {
+      "heading": "What ties philosophy together",
+      "text": "Philosophy covers knowledge, morality, the mind and more, so no single topic defines it. What its parts share is a way of working: ask a big question, give reasons, then look for the weak spot in those reasons.\n\nThe reasons and the claim they support make an **argument**. The reasons are the **premises**, and the claim is the **conclusion**.\n\nYou can test an argument in two separate steps. First, pretend the premises are true. Would the conclusion have to follow? If so, the argument is **valid**. Then ask if the premises really are true. A valid argument with true premises is **sound**.\n\nThis matters in ethics, where people often argue about a conclusion when they really disagree about one premise.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painting of Socrates sitting up on a bed, one finger raised, while friends around him grieve",
+        "note": "Socrates was sentenced to death in Athens. Jacques-Louis David painted him in 1787, still teaching as he reaches for the cup of poison.",
+        "src": "img/socrates.jpg",
+        "credit": "Jacques-Louis David",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Two tests, two different answers",
+        "rows": [
+         [
+          "Argument",
+          "Valid?",
+          "Sound?"
+         ],
+         [
+          "All dogs are mammals. Rex is a dog. So Rex is a mammal.",
+          "Yes",
+          "Yes"
+         ],
+         [
+          "All birds can fly. A penguin is a bird. So a penguin can fly.",
+          "Yes",
+          "No"
+         ],
+         [
+          "Some pets are cats. Rex is a pet. So Rex is a cat.",
+          "No",
+          "No"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Which premise makes the penguin argument unsound?",
+        "rows": [
+         [
+          "The first one. Not all birds can fly. The logic is fine, but it starts from something false."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/5-3-arguments",
+        "title": "5.3 Arguments - Introduction to Philosophy | OpenStax",
+        "quote": "an argument in philosophy is simply a set of reasons offered in support of some conclusion",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/1-1-what-is-philosophy",
+        "title": "1.1 What Is Philosophy? - Introduction to Philosophy | OpenStax",
+        "quote": "Philosophers are interested in gaining the broadest possible understanding of things",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Answer 1: look at the results",
+      "text": "**Consequentialism** says an action is right when it leads to the best results. The best known version is **utilitarianism**, started by **Jeremy Bentham** and developed by **John Stuart Mill**. It says to choose whatever produces the most happiness overall.\n\nTwo things make this stricter than it sounds. Everyone counts, including strangers. And your own happiness gets no extra weight.\n\nSuppose you have $50. A nice dinner would make you a little happier. The same money could help several people a lot more. A strict utilitarian says you should notice that difference and act on it.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Photograph of an older John Stuart Mill in a dark coat and bow tie",
+        "note": "John Stuart Mill, around 1870. His father raised him to be a utilitarian.",
+        "src": "img/mill.jpg",
+        "credit": "London Stereoscopic Company",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "The utilitarian sum",
+        "text": "U = h_{1} + h_{2} + h_{3} + ...",
+        "rows": [
+         [
+          "U",
+          "total utility of an action"
+         ],
+         [
+          "h_{1}",
+          "how much it helps (+) or hurts (−) the first person, and so on for everyone affected"
+         ]
+        ],
+        "note": "Pick the action with the biggest U. This is a way to picture the idea. Nobody has an exact happiness meter."
+       },
+       {
+        "kind": "bars",
+        "title": "One $50 choice, scored",
+        "unit": " points",
+        "rows": [
+         [
+          "Nice dinner for you",
+          5
+         ],
+         [
+          "Same money split among four people in need",
+          32
+         ]
+        ],
+        "note": "Made-up scores, to show how the adding works."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "In consequentialism, an action is right when it produces the greatest good for everyone",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "actions are right in proportion as they tend to promote happiness",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Answer 2: follow your duty",
+      "text": "**Deontology** says some actions are right or wrong in themselves, whatever the results. Its most famous defender is **Immanuel Kant**. He thought reason alone could show us our duties, and he gave tests for finding them.\n\nThe **universal law** test asks: could everyone act on my rule? Say you borrow money with a promise you won't keep. If everyone did that, nobody would believe promises, and your lie wouldn't work. You are making a special exception for yourself.\n\nThe **humanity** test asks: am I treating someone only as a tool? You can rely on other people. A bus driver gets you to work, and that's fine, because the driver agreed to the job. Lying to someone is different. It takes away their chance to decide with the facts.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painted portrait of Immanuel Kant in a brown coat",
+        "note": "Immanuel Kant, 1724 to 1804.",
+        "src": "img/kant.jpg",
+        "credit": "Johann Gottlieb Becker (1720-1782)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "Testing a rule the way Kant would",
+        "rows": [
+         [
+          "Name your rule",
+          "\"I'll lie when it helps me\""
+         ],
+         [
+          "Imagine everyone follows it"
+         ],
+         [
+          "Does it still work?",
+          "No: nobody would believe anyone"
+         ],
+         [
+          "Then don't act on it"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "You text a friend only when you need a ride. Which of Kant's tests does that come close to failing?",
+        "rows": [
+         [
+          "The humanity test. The problem isn't asking for rides. It is treating the friend as nothing more than a way to get them."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+        "title": "9.3 Deontology - Introduction to Philosophy | OpenStax",
+        "quote": "Act only according to that maxim through which you can at the same time will that it become a universal law",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+        "title": "9.3 Deontology - Introduction to Philosophy | OpenStax",
+        "quote": "always at the same time as an end, never merely as a means",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Answer 3: become a good person",
+      "text": "The first two answers judge actions. **Virtue ethics** judges character. It asks what a brave, fair or generous person would do here.\n\n**Aristotle** said each virtue is a **mean**, a midpoint between two bad extremes. Courage sits between cowardice and rashness. The midpoint isn't an average. It depends on the situation: running into a burning house to save a child can be brave, and doing it to save a phone is reckless.\n\nYou don't become brave by reading about it. Aristotle thought virtues grow by **habit**, as you practice choosing well until it becomes part of you.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Marble bust of Aristotle with a short beard",
+        "note": "Aristotle. This is a Roman copy of a Greek bronze.",
+        "src": "img/aristotle.jpg",
+        "credit": "After Lysippos",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+       },
+       {
+        "kind": "play",
+        "title": "Find the mean",
+        "text": "mean",
+        "note": "A simple model made for this lesson. Aristotle didn't give numbers."
+       },
+       {
+        "kind": "table",
+        "title": "Too little, about right, too much",
+        "rows": [
+         [
+          "Too little",
+          "Virtue",
+          "Too much"
+         ],
+         [
+          "Cowardly",
+          "Brave",
+          "Rash"
+         ],
+         [
+          "Stingy",
+          "Generous",
+          "Wasteful"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-4-virtue-ethics",
+        "title": "9.4 Virtue Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "Aristotle characterized the virtuous character state as the mean between two vice states, deficiency and excess",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-4-virtue-ethics",
+        "title": "9.4 Virtue Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "When we practice doing what’s right, we get better at choosing the right action in different circumstances",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "One hard case, three ways to think",
+      "text": "A runaway trolley is heading for five workers. You can pull a lever to send it onto a side track, where it will kill one. Do you pull it?\n\nPhilosophers call this a **trolley problem**. **Philippa Foot** invented the first one. It's a **thought experiment**: a made-up case that strips away details so you can see what you really believe.\n\nA simple utilitarian says pull it, since one death is better than five. Someone focused on duty may worry that you'd be the one who causes a death. A virtue thinker asks what a wise and caring person would do, and may add that such a person would feel terrible either way.\n\nThe theories often agree in daily life. Cases like this show where they split.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Diagram of a trolley, a person at a lever, five people on one track and one person on the other",
+        "note": "The person at the lever has to choose.",
+        "src": "img/trolley.png",
+        "credit": "McGeddon and Zapyon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg"
+       },
+       {
+        "kind": "play",
+        "title": "Change the numbers",
+        "text": "trolley",
+        "note": "The last slider is the real question. Utilitarians set it to 1. The model was made for this lesson."
+       },
+       {
+        "kind": "guess",
+        "text": "Now there is no lever. The only way to stop the trolley is to push a large man in front of it. The count is still one against five. Does your answer change?",
+        "rows": [
+         [
+          "Many people say yes. That suggests something besides the count matters to them, such as using a person as a tool. A strict utilitarian has to explain why the feeling is mistaken."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "Trolley problems are classic thought experiments first invented by Philippa Foot",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "five workers minus one worker is four workers",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Philosophy is tied together by its method: big questions, reasons, and testing those reasons.",
+     "Valid means the conclusion follows. Sound means it follows and the premises are true.",
+     "Utilitarians judge results, deontologists judge duties, and virtue ethics judges character.",
+     "Thought experiments show which of your beliefs is doing the work."
+    ],
+    "practice": "Think of a choice you argued about recently. Write one sentence for each theory: what it would tell you to look at. Which one matched how you were really thinking?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "An argument is valid, but you think its conclusion is false. What should you do?",
+      "options": [
+       "Look for a missing step",
+       "Call the logic bad and move on",
+       "Accept the conclusion anyway",
+       "Look for a false premise"
+      ],
+      "answer": 3,
+      "why": "In a valid argument, true premises guarantee a true conclusion. If the conclusion is false, at least one premise must be false too."
+     },
+     {
+      "question": "Why does Kant think a false promise fails the universal law test?",
+      "options": [
+       "It shows that the person has bad habits",
+       "If everyone did it, promises would stop working",
+       "It breaks the laws of most countries",
+       "If everyone did it, people would be less happy"
+      ],
+      "answer": 1,
+      "why": "Kant isn't adding up unhappiness. The rule defeats itself: false promises only work in a world where promises are trusted."
+     },
+     {
+      "question": "What does Aristotle mean by saying courage is a mean?",
+      "options": [
+       "It is the average of what people do",
+       "It comes from having no fear at all",
+       "It lies between cowardice and rashness",
+       "It means taking a medium-sized risk"
+      ],
+      "answer": 2,
+      "why": "It is the right response for the situation, between two extremes. Sometimes that calls for a big risk, sometimes a small one."
+     },
+     {
+      "question": "Someone says, \"It doesn't matter who pulls the lever, only how many live.\" Which theory is that closest to?",
+      "options": [
+       "None of these",
+       "Deontology",
+       "Utilitarianism",
+       "Virtue ethics"
+      ],
+      "answer": 2,
+      "why": "Only the outcome counts here, so it is a form of consequentialism. Utilitarianism is the best known one."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Right and wrong: results, rules or character",
+   "title": "Deeper: Right and wrong: results, rules or character",
+   "goal": "See where each theory runs into trouble, and ask if there are moral facts at all",
+   "minutes": 18,
+   "main": {
+    "sections": [
+     {
+      "heading": "The innocent person problem",
+      "text": "A town is about to riot. The sheriff could stop it by jailing an innocent man. Add up the happiness, and jailing him might come out ahead. Most of us feel that can't be right.\n\n**Act utilitarians** apply the sum to every single choice, so they have to face this case head on. They can point out hidden costs, such as what happens when the truth gets out.\n\n**Rule utilitarians** use the sum differently. They ask which rules would make life go best if people followed them. \"Never jail the innocent\" wins easily, so you follow it even today.\n\nThat has its own cost. Every rule seems to need exceptions, and each new exception brings you closer to judging case by case again.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two kinds of utilitarian",
+        "rows": [
+         [
+          "",
+          "Act",
+          "Rule"
+         ],
+         [
+          "What gets scored",
+          "This one action",
+          "A rule for everyone"
+         ],
+         [
+          "Jail him?",
+          "Only if it adds up",
+          "No"
+         ],
+         [
+          "Weak spot",
+          "Can allow injustice",
+          "Endless exceptions"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "If you allow an exception every time it raises happiness, what have you turned rule utilitarianism into?",
+        "rows": [
+         [
+          "Act utilitarianism. That is the heart of a famous objection: the rules either stay rigid or melt away."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "Act utilitarians argue that we should apply the greatest happiness principle on a case-by-case basis",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "it is not easy and may not be possible to formulate all the exceptions to each rule",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The person at the door problem",
+      "text": "Someone with a gun asks which way your neighbor ran. You know. Can you lie?\n\nIf lying is always wrong, you seem stuck. **W. D. Ross** thought this showed that Kant and Mill both made morality too simple, by squeezing it into one principle.\n\nRoss said we have several **prima facie duties**. That's Latin for \"at first sight.\" Each is a real duty, but a stronger one can outweigh it. Keeping promises matters, and so does not harming people. At the door, not getting your neighbor killed is weightier than telling the truth.\n\nThis matches how most of us think. The price is that there's no formula. Ross says you have to use judgment, and thoughtful people may weigh things differently.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Ross's duties",
+        "rows": [
+         [
+          "Duty",
+          "Example"
+         ],
+         [
+          "Fidelity",
+          "Keep promises, be truthful"
+         ],
+         [
+          "Reparation",
+          "Make up for a wrong you did"
+         ],
+         [
+          "Gratitude",
+          "Repay kindness"
+         ],
+         [
+          "Promote good",
+          "Make the world better overall"
+         ],
+         [
+          "Do no harm",
+          "Don't hurt others"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You promised to meet a friend for lunch. On the way, you see a car crash and could help. Which duties collide, and which wins?",
+        "rows": [
+         [
+          "Fidelity collides with doing good for someone in serious need. Most people think helping wins here. You still owe your friend an explanation, which shows that the promise didn't vanish."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+        "title": "9.3 Deontology - Introduction to Philosophy | OpenStax",
+        "quote": "they are not absolute or equally important",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+        "title": "9.3 Deontology - Introduction to Philosophy | OpenStax",
+        "quote": "the rule “don’t lie” might compete with the rule “don’t take actions that will get innocent people killed.”",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "What about the people you love?",
+      "text": "Mill and Kant both ask you to step back and be impartial. But if your sister and a stranger both need a ride to the hospital, is it wrong to pick your sister?\n\n**Care ethics** says no. It grew out of work by the psychologist **Carol Gilligan** and the philosopher **Nel Noddings**. It starts from real relationships, such as a parent and child, and asks what this particular person needs from you.\n\nGilligan reported that men and women tend to approach moral problems differently. That claim is debated. The ethical idea doesn't depend on it: paying close attention to the people involved can be a strength in moral thinking for anyone.\n\nCritics ask the reverse question. If closeness matters so much, who looks out for strangers?",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two ways to look at a problem",
+        "rows": [
+         [
+          "Justice view",
+          "Care view"
+         ],
+         [
+          "Which rule applies?",
+          "Who needs what?"
+         ],
+         [
+          "Treat everyone the same",
+          "Notice who depends on you"
+         ],
+         [
+          "Step back",
+          "Step closer"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A teacher gives one struggling student extra time that others didn't get. How would each view see it?",
+        "rows": [
+         [
+          "The justice view asks if the same offer is open to everyone. The care view asks what this student needs. A good policy may need both questions."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-6-feminist-theories-of-ethics",
+        "title": "9.6 Feminist Theories of Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "The ethics of care is an approach that values caring, the relationships of the individuals involved, and the interests of individuals",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-6-feminist-theories-of-ethics",
+        "title": "9.6 Feminist Theories of Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "Noddings endorses the moral value of partiality",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "You can't get \"ought\" from \"is\" alone",
+      "text": "**David Hume** noticed a jump that people make without saying so. They list facts, and suddenly announce what we ought to do.\n\n\"Animals eat meat, so it's fine for us to eat meat.\" Maybe it is fine. But the fact alone doesn't show it. Animals do plenty of things we wouldn't copy. The argument needs a second premise, such as \"whatever is natural is okay,\" and that premise is the real point of disagreement.\n\nThis is a tool you can use today. When you hear a moral argument, find the premise with \"should\" or \"good\" in it. If you can't find one, it's hidden.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painted portrait of David Hume in a red coat with gold trim",
+        "note": "David Hume, painted by Allan Ramsay.",
+        "src": "img/hume.jpg",
+        "credit": "Allan Ramsay",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "Filling the gap",
+        "rows": [
+         [
+          "Fact",
+          "This medicine saves lives"
+         ],
+         [
+          "Value",
+          "We should save lives when we can"
+         ],
+         [
+          "Conclusion",
+          "We should make this medicine available"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Find the hidden premise: \"Kids are on their phones four hours a day, so parents should step in.\"",
+        "rows": [
+         [
+          "Something like \"four hours a day is bad for kids, and parents should prevent what is bad for them.\" Now there is something to check and something to debate."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-1-the-fact-value-distinction",
+        "title": "8.1 The Fact-Value Distinction - Introduction to Philosophy | OpenStax",
+        "quote": "Hume countered that you cannot derive ought from is",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-1-the-fact-value-distinction",
+        "title": "8.1 The Fact-Value Distinction - Introduction to Philosophy | OpenStax",
+        "quote": "Claiming what humans ought to do from observations about animal behavior is an attempt to derive values from facts about the world",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Are there moral facts?",
+      "text": "So where do the values come from? The study of that question is called **metaethics**.\n\n**Moral realists** say some moral claims are true no matter what anyone thinks. **Anti-realists** say they aren't, and that values rest on feelings, wishes or shared customs. **Moral relativism** is one version: right and wrong depend on a person or community.\n\nPeople often defend relativism by pointing out that cultures disagree. But disagreement alone doesn't prove there's no right answer. People once disagreed about whether the Earth goes around the Sun.\n\nBringing in God doesn't end the debate either. Plato asked: is something good because the gods love it, or do they love it because it's good? The first makes goodness look like an order with no reason behind it. The second means the reason lies somewhere else. This is the **Euthyphro problem**.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Two roads from Plato's question",
+        "rows": [
+         [
+          "Is it good because God commands it?",
+          "Then why that command and not another?"
+         ],
+         [
+          "Or commanded because it is good?",
+          "Then goodness has its own source"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "table",
+        "title": "Same sentence, different meaning",
+        "rows": [
+         [
+          "View",
+          "\"Cruelty is wrong\" means"
+         ],
+         [
+          "Realism",
+          "It is a fact, whatever we think"
+         ],
+         [
+          "Relativism",
+          "It is wrong for a person or group"
+         ],
+         [
+          "Emotivism",
+          "\"Cruelty? Boo!\""
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A relativist says, \"Every culture should respect every other culture's morals.\" What's the problem?",
+        "rows": [
+         [
+          "That is a moral rule meant for everyone. If morals are only true within a culture, it can't be binding on all of them."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-3-metaethics",
+        "title": "8.3 Metaethics - Introduction to Philosophy | OpenStax",
+        "quote": "moral debates do not necessarily prove morality is subjective",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-3-metaethics",
+        "title": "8.3 Metaethics - Introduction to Philosophy | OpenStax",
+        "quote": "Is the pious being loved by the gods because it is pious, or is it pious because it is being loved by the gods?",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Act utilitarians score each action. Rule utilitarians score rules.",
+     "Ross: we have several duties, and a stronger one can outweigh a weaker one.",
+     "Care ethics says closeness and need matter, as well as impartial rules.",
+     "Facts alone don't give you an \"ought.\" Look for the value premise.",
+     "Disagreement by itself doesn't show that there are no moral facts."
+    ],
+    "practice": "Find an opinion piece or a post that says people should do something. Write its argument as premises and a conclusion. Which premise carries the value?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Why might a rule utilitarian refuse to jail an innocent man, even to stop a riot?",
+      "options": [
+       "Each person has a duty that never bends",
+       "Riots cause less harm than people think",
+       "The man's happiness counts more than others'",
+       "A rule against it makes life go better overall"
+      ],
+      "answer": 3,
+      "why": "Rule utilitarians still care about happiness. They use it to choose the rules, then follow the rules."
+     },
+     {
+      "question": "What does Ross mean by a prima facie duty?",
+      "options": [
+       "A duty that must be followed every time",
+       "A real duty that a stronger one can outweigh",
+       "A duty that comes from the law",
+       "A duty that only seems real at first"
+      ],
+      "answer": 1,
+      "why": "The duty is genuine. It just isn't absolute, so you weigh it against the others in play."
+     },
+     {
+      "question": "\"Humans have always fought wars, so war is acceptable.\" What is missing?",
+      "options": [
+       "More examples of wars from history",
+       "Proof that wars really happened",
+       "A premise about what makes a thing okay",
+       "A definition of the word \"war\""
+      ],
+      "answer": 2,
+      "why": "More facts wouldn't help. It moves from what is to what is okay, and needs a value premise to get there."
+     },
+     {
+      "question": "Which claim would a moral realist accept?",
+      "options": [
+       "If people disagree, no one is right",
+       "Morals are true only within a culture",
+       "People can be wrong about right and wrong",
+       "Moral talk only expresses feelings"
+      ],
+      "answer": 2,
+      "why": "If there are moral facts, whole societies can miss them, the way people were once wrong about the solar system."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Knowledge: what it takes to really know",
+   "goal": "Explain the classic definition of knowledge, why it breaks, and how to answer someone who doubts everything",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Three ingredients",
+      "text": "You believe a lot of things. Which of them do you know? The study of that question is called **epistemology**.\n\nA definition usually traced back to **Plato** says knowledge has three ingredients. You **believe** it. It is **true**. And you have a good reason, which philosophers call **justification**.\n\nRemove any one and it falls apart. You can't know the Moon is made of cheese, because it isn't. You don't know something you don't believe. And a lucky guess on a test isn't knowledge even when it's right.",
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "The classic recipe",
+        "text": "K = J + T + B",
+        "rows": [
+         [
+          "K",
+          "knowledge"
+         ],
+         [
+          "J",
+          "justified: you have a good reason"
+         ],
+         [
+          "T",
+          "true"
+         ],
+         [
+          "B",
+          "you believe it"
+         ]
+        ],
+        "note": "Shorthand for \"all three are needed,\" not a real sum."
+       },
+       {
+        "kind": "table",
+        "title": "What is missing?",
+        "rows": [
+         [
+          "Case",
+          "Missing"
+         ],
+         [
+          "You guess a coin flip and win",
+          "A good reason"
+         ],
+         [
+          "You are sure the store is open, but it closed",
+          "Truth"
+         ],
+         [
+          "You read the right answer but don't buy it",
+          "Belief"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Someone believes in a real conspiracy because a dream told them. It turns out they were right. Did they know?",
+        "rows": [
+         [
+          "No. The belief is true, but a dream isn't a good reason. They were lucky."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "Plato, one of the most important of the Greek philosophers, hypothesized that knowledge is justified true belief",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "A person simply cannot have knowledge of false things",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The counterexamples",
+      "text": "You check a clock and it says 4:30. It is 4:30. But the clock stopped yesterday, and you happened to look at just the right moment. You had a true belief and a good reason, and it still wasn't knowledge.\n\nIn 1963 **Edmund Gettier** published a very short paper with cases like that. They are now called **Gettier cases**. They all show that something is missing from the recipe.\n\nThe idea is far older than Gettier. Well over a thousand years ago, the Indian Buddhist philosopher **Dharmakirti** imagined a thirsty traveler who sees a mirage in a valley and decides there is water there. There is, but it's hidden underground. The traveler is right by accident.",
+      "visuals": [
+       {
+        "kind": "timeline",
+        "title": "One puzzle, found again and again",
+        "rows": [
+         [
+          "Over 1,000 years ago",
+          "Dharmakirti's traveler and the mirage"
+         ],
+         [
+          "1948",
+          "Bertrand Russell's stopped clock"
+         ],
+         [
+          "1963",
+          "Gettier's paper"
+         ],
+         [
+          "1976",
+          "Henry and the fake barns, in print"
+         ]
+        ]
+       },
+       {
+        "kind": "flow",
+        "title": "The pattern in the first two",
+        "rows": [
+         [
+          "A good reason",
+          "I see water / the clock says 4:30"
+         ],
+         [
+          "The reason is broken",
+          "It's a mirage / the clock stopped"
+         ],
+         [
+          "Luck steps in",
+          "There is water below / it is 4:30"
+         ],
+         [
+          "True, but not known"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Make your own. You see your friend's car in the driveway and think, \"They're home.\" What has to happen to turn this into a Gettier case?",
+        "rows": [
+         [
+          "They have to be home for a reason that has nothing to do with the car. Say the car broke down and stayed there, and they came back by bus."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "Even a broken clock is right twice a day",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "the traveler’s belief does not seem to count as knowledge",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Trying to repair it",
+      "text": "If three ingredients aren't enough, add a fourth. **Gilbert Harman** suggested **no false steps**: your reasoning can't pass through anything false. That handles the clock, since \"this clock is working\" is false.\n\nThen came **Henry**. He drives past a barn, points, and says \"That's a barn.\" He's right. But he doesn't know that the area is a movie set full of fake barns, and he happened to point at the only real one. He made no false step. He just looked. Still, many people feel he didn't know.\n\nAnother repair is **no defeaters**: there can't be a hidden fact that would ruin your reason if you learned it. The fakes are a defeater. That handles Henry, but it raises a new worry: could anyone ever be sure there are no hidden defeaters?",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "A red wooden barn under a blue sky",
+        "note": "It looks like a barn. From the road, a painted front would look the same.",
+        "src": "img/barn.jpg",
+        "credit": "Swroche",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Zalmon_Read_Barn_back_view.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Which repair handles which case?",
+        "rows": [
+         [
+          "Repair",
+          "Clock",
+          "Barn"
+         ],
+         [
+          "No false steps",
+          "Yes",
+          "No"
+         ],
+         [
+          "No defeaters",
+          "Yes",
+          "Yes"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Why isn't Henry's eyesight the problem?",
+        "rows": [
+         [
+          "His eyes work fine and he saw a real barn. The trouble is in his surroundings. Pointing a few seconds later would have made him wrong."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "According to Harman, S knows P if and only if",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+        "title": "7.2 Knowledge - Introduction to Philosophy | OpenStax",
+        "quote": "That the area is predominantly filled with barn facades is what is known as a defeater",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Could you be wrong about everything?",
+      "text": "A **skeptic** pushes harder: how do you know any of this is real?\n\nThe Chinese philosopher **Zhuangzi**, also called Zhuang Zhou, asked how he could tell if he was a man who had dreamed of being a butterfly, or a butterfly dreaming of being a man. Nearly two thousand years later, **René Descartes** used dreams the same way.\n\nThen Descartes went further. Even in a dream, 1 + 1 = 2. So he imagined an all-powerful **evil demon** that tricks you about everything. The modern version is a brain in a vat, wired to a computer that feeds it experiences.\n\nThe scary part is that the argument is valid. To escape, you have to reject a premise.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painted portrait of René Descartes in black with a white collar",
+        "note": "René Descartes. He raised the demon to find something nobody could doubt.",
+        "src": "img/descartes.jpg",
+        "credit": "After Frans Hals",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "The skeptic's argument",
+        "rows": [
+         [
+          "Premise 1",
+          "If I can't rule out the demon, I don't know anything about the outside world"
+         ],
+         [
+          "Premise 2",
+          "I can't rule out the demon"
+         ],
+         [
+          "Conclusion",
+          "So I don't know anything about the outside world"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Descartes found one thing the demon could never fool him about. What do you think it was?",
+        "rows": [
+         [
+          "That he was thinking. Being fooled is a kind of thinking, so there must be someone there to be fooled."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+        "title": "7.4 Skepticism - Introduction to Philosophy | OpenStax",
+        "quote": "whether you have just woken from dreaming you are a butterfly or you are a butterfly who has just started dreaming that you are human",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+        "title": "7.4 Skepticism - Introduction to Philosophy | OpenStax",
+        "quote": "what if we are being tricked by an evil demon?",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Ways to answer the skeptic",
+      "text": "**G. E. Moore** held up his hands. \"Here is one hand,\" he said, \"and here is another.\" So the outside world exists. It sounds like a joke, but there's logic behind it. He was more sure of his hands than of any clever premise about demons. So he ran the skeptic's argument backward.\n\nOthers attack the idea that knowing requires being **certain**. **Contextualism** says the standard shifts with the situation. A friend can \"know\" who was in a movie. A doctor needs far better evidence to \"know\" you have a disease. At a normal lunch, nobody has to rule out demons.\n\nMany skeptics aren't convinced. But notice what they've lost: their point now depends on demanding a level of certainty that we almost never use.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "The same first premise, two directions",
+        "rows": [
+         [
+          "Skeptic",
+          "Moore"
+         ],
+         [
+          "If I can't rule out the demon, I don't know I have hands",
+          "If I can't rule out the demon, I don't know I have hands"
+         ],
+         [
+          "I can't rule it out",
+          "I do know I have hands"
+         ],
+         [
+          "So I don't know I have hands",
+          "So I can rule it out"
+         ]
+        ]
+       },
+       {
+        "kind": "equation",
+        "title": "Both moves are valid",
+        "text": "P → Q",
+        "rows": [
+         [
+          "P",
+          "I can't rule out the demon"
+         ],
+         [
+          "Q",
+          "I don't know I have hands"
+         ],
+         [
+          "P, so Q",
+          "the skeptic (called modus ponens)"
+         ],
+         [
+          "not Q, so not P",
+          "Moore (called modus tollens)"
+         ]
+        ],
+        "note": "The arrow means \"if this, then that.\""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+        "title": "7.4 Skepticism - Introduction to Philosophy | OpenStax",
+        "quote": "raising his right hand and claiming, “Here is one hand,”",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+        "title": "7.4 Skepticism - Introduction to Philosophy | OpenStax",
+        "quote": "Contextualism is the view that the truth of knowledge attributions depends on the context",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "The classic recipe for knowledge is a justified, true belief.",
+     "Gettier cases show that you can have all three and still only be lucky.",
+     "Each repair fixes some cases and runs into others.",
+     "The skeptic's argument is valid, so you answer it by rejecting a premise.",
+     "You can know something without being certain of it, if knowing doesn't require certainty."
+    ],
+    "practice": "Pick something you are sure you know. Write down your reason, then try to turn it into a Gettier case. Could you be right by luck?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What do all Gettier cases have in common?",
+      "options": [
+       "A justified belief that is true by luck",
+       "A belief held without any reason",
+       "A belief that turns out to be false",
+       "A true claim that nobody believes"
+      ],
+      "answer": 0,
+      "why": "All three ingredients are there. What is missing is the right link between the reason and the truth."
+     },
+     {
+      "question": "Why doesn't \"no false steps\" solve the barn case?",
+      "options": [
+       "Henry didn't believe it was a barn",
+       "Henry never relied on anything false",
+       "Henry had no reason for his belief",
+       "Henry was looking at a fake barn"
+      ],
+      "answer": 1,
+      "why": "He simply saw a real barn. The luck comes from the fakes around him, which he never thought about."
+     },
+     {
+      "question": "How does Moore answer the skeptic?",
+      "options": [
+       "He proves that evil demons could not possibly exist",
+       "He agrees that we cannot know the outside world",
+       "He shows that the skeptic's argument is not valid",
+       "He is surer of his hands than of the skeptic's premise"
+      ],
+      "answer": 3,
+      "why": "He keeps the first premise and flips the argument, because \"I have hands\" seems more certain than the skeptic's second premise."
+     },
+     {
+      "question": "A friend \"knows\" a movie title, but a doctor with the same amount of evidence doesn't \"know\" a diagnosis. Which view explains this best?",
+      "options": [
+       "The classic recipe",
+       "Contextualism",
+       "Skepticism",
+       "No false steps"
+      ],
+      "answer": 1,
+      "why": "Contextualism says how much evidence knowing takes depends on the situation, including what is at stake."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Knowledge: what it takes to really know",
+   "title": "Deeper: Knowledge: what it takes to really know",
+   "goal": "Find out where reasons come to an end, and when to trust other people",
+   "minutes": 17,
+   "main": {
+    "sections": [
+     {
+      "heading": "Why? Why? Why?",
+      "text": "Ask a child's favorite question enough times and you hit a real problem. You believe the Battle of Hastings was in 1066. Why? Your teacher said so. Why trust the teacher? Why trust your memory of it?\n\nEach reason needs another. There seem to be only three ways this can go. The chain goes on forever, it loops back on itself, or it stops somewhere.\n\n**Foundationalism** says it stops. Some beliefs are **basic**: they are justified without resting on other beliefs. The rest of what you know is built on top, like a house on its foundation.\n\nWhat could be basic? One candidate is your own experience. You might be wrong that there's a green light in the room. It's much harder to be wrong that you seem to see green.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Ella's chain of reasons",
+        "rows": [
+         [
+          "Hastings was in 1066"
+         ],
+         [
+          "My professor said so"
+         ],
+         [
+          "I remember the class"
+         ],
+         [
+          "My memory is reliable",
+          "Is this the bottom?"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "table",
+        "title": "Where can a chain of reasons go?",
+        "rows": [
+         [
+          "Option",
+          "Worry"
+         ],
+         [
+          "On forever",
+          "Nobody can finish it"
+         ],
+         [
+          "In a loop",
+          "It props itself up"
+         ],
+         [
+          "It stops",
+          "What holds up the last one?"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "Foundationalism is the view that all justified beliefs ultimately rest on a set of foundational, basic beliefs",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "you cannot be mistaken about the fact that you visually experience the green orb",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "A web instead of a house",
+      "text": "**Coherentism** drops the foundation. Your beliefs are more like a web, where each strand gets strength from the others.\n\nSay you think your friend is from Tennessee, but you're not sure. Then you remember the team sticker, the accent and the hiking stories. No single clue proves it. Together they fit so well that you're justified. Detectives and doctors work this way.\n\nThere are two worries. The support can run in a **circle**. And a web can hang together beautifully without touching reality. Someone trapped in a perfect virtual world would have beliefs that fit each other and are still false. A good conspiracy theory has the same feature: everything fits, because anything that doesn't is explained away.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "A person wearing a virtual reality headset and reaching out with one hand",
+        "note": "Inside the headset, everything may fit together. That alone doesn't make it real.",
+        "src": "img/vr.jpg",
+        "credit": "Collision Conf",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR5_3671_(53804364983).jpg"
+       },
+       {
+        "kind": "table",
+        "title": "House or web?",
+        "rows": [
+         [
+          "Foundations",
+          "Web"
+         ],
+         [
+          "Some beliefs come first",
+          "No belief comes first"
+         ],
+         [
+          "Reasons run one way",
+          "Beliefs support each other"
+         ],
+         [
+          "What holds up the base?",
+          "Does it touch reality?"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "All your beliefs about your friend fit together. Is that the same as each one supporting the others?",
+        "rows": [
+         [
+          "No. \"It is November\" and \"I'm hungry\" don't conflict, but neither one gives you a reason for the other. Coherentists want real support, where beliefs explain each other."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "consistency is not the same thing as logical support",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "it is not guaranteed that these beliefs are connected to reality",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Do you have to know why you know?",
+      "text": "You know who wrote Romeo and Juliet. Can you remember where you learned it? Probably not. Do you still know it?\n\n**Internalists** say justification must be something you can bring to mind. If you can't give a reason, you aren't justified.\n\n**Externalists** say the source is what counts. If you got the belief in a dependable way, you're justified, even if you've forgotten how. **Alvin Goldman** built this into a theory called **reliabilism**: a belief is justified when it comes from a process that usually gets things right, such as sight or memory.\n\nA calculator shows the split. Is the answer justified because the calculator is reliable? Or only if you have a reason to think it is?",
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "Goldman's question: how often does this method get it right?",
+        "unit": "%",
+        "rows": [
+         [
+          "Reading a clock that works",
+          99
+         ],
+         [
+          "Remembering last week",
+          80
+         ],
+         [
+          "Guessing on a 4-choice test",
+          25
+         ]
+        ],
+        "note": "Made-up numbers for the first two. Guessing on four choices really is 25%."
+       },
+       {
+        "kind": "guess",
+        "text": "A person has perfect \"gut feelings\" about horse races but no idea why. They are always right. Do they know who will win?",
+        "rows": [
+         [
+          "A reliabilist leans toward yes, since the method works. An internalist says no, since they have no reason they could give. Your reaction tells you which camp you lean toward."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "Goldman argues that beliefs are justified if they are produced by reliable belief-forming processes",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+        "title": "7.3 Justification - Introduction to Philosophy | OpenStax",
+        "quote": "the mere fact that a calculator is reliable can function as justification for forming beliefs based on its outputs",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Most of what you know came from other people",
+      "text": "You've never measured the distance to the Sun or checked your own birth date. You took someone's word. Philosophers call this **testimony**, and it includes books, news and websites.\n\nWhen is it reasonable? When the source is honest, informed and unbiased. **Experts** earn extra trust, but only in their own field.\n\nNow suppose someone disagrees with you. If they're an expert and you aren't, your confidence should drop. The harder case is an **epistemic peer**, someone who is as smart as you and has the same evidence. Some philosophers say you should always move toward them a little. Others say you can sometimes hold your ground.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Before you take someone's word",
+        "rows": [
+         [
+          "Would they know?",
+          "Expert in this field, or just famous?"
+         ],
+         [
+          "Would they say so?",
+          "Honest, and nothing to gain?"
+         ],
+         [
+          "Do others who know agree?"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "You and a friend split a bill in your heads. You get $43 each and your friend gets $45. You are equally good at math. How sure should you be of $43?",
+        "rows": [
+         [
+          "Less sure than a moment ago. One of you made a mistake, and nothing yet says it was your friend. Check it again."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology",
+        "title": "7.5 Applied Epistemology - Introduction to Philosophy | OpenStax",
+        "quote": "Any time you believe something because you read it or heard it somewhere, you believe based on testimony",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology",
+        "title": "7.5 Applied Epistemology - Introduction to Philosophy | OpenStax",
+        "quote": "An epistemic peer is a person who is in an equal epistemic position relative to some domain",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Who gets listened to?",
+      "text": "If knowledge depends on others, it matters who we choose to believe. **Standpoint epistemology** studies how a person's place in society affects what they're in a position to know, and whether anyone listens.\n\nPicture a factory owner who wants to cut waste. The owner asks only the managers. The people on the factory floor see the problems every day, and nobody asked. The result is unfair, and it's also a worse answer.\n\nThe claim isn't that one group is always right. It's that leaving people out throws away evidence. Someone who uses a wheelchair will notice things about a bathroom that its designer missed.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Who would notice first?",
+        "rows": [
+         [
+          "Question",
+          "Ask someone who"
+         ],
+         [
+          "Is this ramp usable?",
+          "Uses a wheelchair"
+         ],
+         [
+          "Why is the line slow?",
+          "Works on the line"
+         ],
+         [
+          "Is the homework clear?",
+          "Has to do it"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Does standpoint epistemology mean experts don't matter?",
+        "rows": [
+         [
+          "No. It adds a kind of expertise that gets overlooked: long experience in a position others only see from outside."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology",
+        "title": "7.5 Applied Epistemology - Introduction to Philosophy | OpenStax",
+        "quote": "the relative power of individuals and groups influences who we consider to be reliable sources",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology",
+        "title": "7.5 Applied Epistemology - Introduction to Philosophy | OpenStax",
+        "quote": "the factory worker has a unique perspective",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Every reason seems to need another, so the chain must go on, loop or stop.",
+     "Foundationalists build on basic beliefs. Coherentists trust beliefs that support each other.",
+     "Internalists want reasons you can give. Reliabilists want a method that works.",
+     "Most knowledge comes from testimony, so choosing sources well is a big part of knowing."
+    ],
+    "practice": "Pick one thing you believe about health or politics. Ask \"why?\" four times and write down each answer. Did you reach something basic, a source you trust, or a loop?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What is the main worry about a perfectly coherent set of beliefs?",
+      "options": [
+       "It might not be connected to reality",
+       "It rests on a single basic belief",
+       "It must contain a contradiction",
+       "It can only be held by an expert"
+      ],
+      "answer": 0,
+      "why": "Beliefs can support each other and all be false, as in a perfect virtual world."
+     },
+     {
+      "question": "You know Paris is the capital of France but can't recall how you learned it. Who says you're still justified?",
+      "options": [
+       "Nobody",
+       "An externalist",
+       "A global skeptic",
+       "An internalist"
+      ],
+      "answer": 1,
+      "why": "Externalists look at where the belief came from. You don't need to be able to recall it."
+     },
+     {
+      "question": "What makes a belief \"basic\" for a foundationalist?",
+      "options": [
+       "It is the first thing you learned",
+       "It is too simple to need checking",
+       "It is something everyone agrees on",
+       "It is justified without other beliefs"
+      ],
+      "answer": 3,
+      "why": "Basic beliefs are where justification stops. They hold up others without being held up by them."
+     },
+     {
+      "question": "An equally informed friend disagrees with you. What do philosophers agree on?",
+      "options": [
+       "You should ignore anyone who isn't more of an expert",
+       "They don't: some say adjust, some say you may not have to",
+       "You should always switch to the other person's view",
+       "It proves that there is no right answer to the question"
+      ],
+      "answer": 1,
+      "why": "Peer disagreement is still an open debate."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Mind and free will: are you really choosing?",
+   "goal": "Explain determinism, and why many philosophers think you can be free even if everything has a cause",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Feeling free isn't proof",
+      "text": "Some amusement park cars have a steering wheel that barely matters. A hidden rail guides the car. The child turning the wheel feels in charge, but the route was set before they sat down.\n\nCould your life be like that? You certainly feel free when you pick a sandwich. But that feeling would be the same if something hidden were steering you. So the feeling can't settle the question.\n\nWe need to say what freedom is. A natural first try: you act freely if you **could have done otherwise**. Philosophers call this the **Principle of Alternative Possibilities**. It fits how we treat people. If someone was physically forced, we don't blame them, because they had no other option.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Children riding in yellow, purple and green bumper cars",
+        "note": "These bumper cars really do go where you steer. In a car on a hidden rail, the driver could feel exactly the same.",
+        "src": "img/bumper.jpg",
+        "credit": "Robert Taylor from Stirling, ON, Canada",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bumper_Cars_9944_(14762891777).jpg"
+       },
+       {
+        "kind": "guess",
+        "text": "A person stays in a room because they like it there. They don't know that the door is locked. Are they staying freely?",
+        "rows": [
+         [
+          "People split on this one, which comes from John Locke. They could not have left, but they are doing just what they want. Remember your answer. It matters later in the lesson."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "the thrill and phenomenon does not prove the presence or existence of freedom!",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "A moral agent is free if and only if the moral agent could have done otherwise.",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The case against freedom",
+      "text": "**Determinism** says that everything that happens is fixed by what came before, along with the laws of nature. Knock over a row of dominoes and the last one has no say in it.\n\nYou are made of physical stuff. Your brain follows the same laws as everything else. Your genes, your upbringing and the coffee you had this morning all came before your choice. If they fix what you do, then you couldn't have done anything else.\n\n**Hard determinists** such as **Baron d'Holbach** drew the harsh conclusion. No one is ever really free, and so perhaps no one truly deserves blame or praise.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "The hard determinist's argument",
+        "rows": [
+         [
+          "Premise 1",
+          "Everything you do is fixed by earlier causes"
+         ],
+         [
+          "Premise 2",
+          "If it was fixed, you couldn't have done otherwise"
+         ],
+         [
+          "Premise 3",
+          "If you couldn't have done otherwise, you weren't free"
+         ],
+         [
+          "Conclusion",
+          "You are never free"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "The argument is valid. Which premise would you attack?",
+        "rows": [
+         [
+          "Each has been attacked. Libertarians deny premise 1. Many compatibilists deny premise 3. The next two sections cover them in turn."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "The determinist holds that human moral agents are not free from external forces",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "Humans cannot escape the cause-and-effect relationships that are part and parcel of being in the world",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Way out 1: deny that everything is fixed",
+      "text": "**Libertarians** about free will say that some of our choices really are open. (This has nothing to do with the political party.) When you chose the sandwich, the past left more than one future possible, and you settled which one happened.\n\nThey can point out that physics itself may include real chance. Quantum events, on many readings, aren't fixed in advance.\n\nBut chance brings its own trouble. If your arm jerks up because of a random event in your brain, that isn't you choosing. So a libertarian needs a choice that isn't fixed and isn't just random either. Explaining what that would be is the hard part.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "The libertarian's tight spot",
+        "rows": [
+         [
+          "If your choice was",
+          "Then"
+         ],
+         [
+          "Fixed by the past",
+          "You couldn't have done otherwise"
+         ],
+         [
+          "Pure chance",
+          "It just happened to you"
+         ],
+         [
+          "Something else",
+          "What is it?"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Does quantum randomness prove that we have free will?",
+        "rows": [
+         [
+          "No. At most it shows that not everything is fixed. A random event isn't a choice, so more is needed."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "A libertarian believes that actions are free—that is, not caused by external forces",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "We are free to plot our course through our actions",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Way out 2: you can be caused and free",
+      "text": "**Compatibilism** says freedom and determinism can both be true. They are compatible.\n\nThe key move is to ask what \"free\" should mean. Think about when we say someone wasn't free: they were locked up, threatened, drugged or pushed. In those cases something got between the person and what they wanted. Compatibilists say that is what being unfree is.\n\nNow take an ordinary choice. You want tea, you think about it, and you make tea. Your wanting had causes, and so did your thinking. But the tea happened because of **your** wants and **your** reasons. What more could you ask for?\n\nCritics say this is too easy. If your wants were fixed long before you were born, are they really yours? Compatibilists reply that the opposite, wants with no cause at all, wouldn't be yours either.",
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "What philosophers say about free will",
+        "unit": "%",
+        "rows": [
+         [
+          "Compatibilism",
+          59.2
+         ],
+         [
+          "Libertarianism",
+          18.8
+         ],
+         [
+          "No free will",
+          11.2
+         ]
+        ],
+        "note": "Share who accept or lean toward each view. From the 2020 PhilPapers Survey of professional philosophers, survey2020.philpeople.org. The rest gave other answers. A vote doesn't settle it, but it shows this isn't a fringe view."
+       },
+       {
+        "kind": "table",
+        "title": "Both have causes. Which are free?",
+        "rows": [
+         [
+          "What happened",
+          "Compatibilist says"
+         ],
+         [
+          "You hand over your wallet at gunpoint",
+          "Not free"
+         ],
+         [
+          "You give money because you care",
+          "Free"
+         ],
+         [
+          "A sneeze",
+          "Not a choice at all"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Go back to the person who likes the room and doesn't know it's locked. What would a compatibilist say?",
+        "rows": [
+         [
+          "Many would say they stay freely, since they stay because they want to. The lock plays no part in why they are there."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "A soft determinist will assume that free will is compatible with determinism",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "Frankfurt argued that freedom was better understood not as the ability to do otherwise but as the ability to do what one wants",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "What is doing the choosing?",
+      "text": "Behind all this is another puzzle. When you decide, what decides?\n\n**Dualists** such as Descartes say the mind isn't physical. That fits how it feels: a thought about your grandmother doesn't seem to have a weight or a shape. But then how does it move your arm? How can something that isn't physical push something that is? This is the **mind-body problem**.\n\n**Physicalists** say the mind is the brain at work, or something the brain does. That explains why coffee, sleep and injuries change how you think. But it leaves its own gap. Why does it feel like anything to be a brain? You could map every nerve cell that fires when someone tastes a lemon and still not have captured the taste.\n\nNeither side has closed its gap.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Each view's strength and its gap",
+        "rows": [
+         [
+          "",
+          "Dualism",
+          "Physicalism"
+         ],
+         [
+          "The mind is",
+          "Not physical",
+          "The brain at work"
+         ],
+         [
+          "Fits with",
+          "How thinking feels",
+          "Brain science"
+         ],
+         [
+          "Hard to explain",
+          "How mind moves body",
+          "Why there is feeling"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "If physicalism is true, does that mean you have no free will?",
+        "rows": [
+         [
+          "Not by itself. A compatibilist can say that you are your brain, and when your brain weighs reasons and acts on them, that is you choosing."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "if the mind is the brain, a purely biological entity, then how do we explain consciousness?",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "the question of how two very different types of things can causally affect the other",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Feeling free would be the same either way, so it can't prove that you are.",
+     "Determinism: everything is fixed by earlier causes and the laws of nature.",
+     "Libertarians say some choices aren't fixed. They must explain how that differs from chance.",
+     "Compatibilists say you are free when you act on your own wants and reasons, even if those had causes."
+    ],
+    "practice": "Think of one choice you made today. List three things that caused it. Does the list make the choice feel less yours? Which view does your answer fit?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What does a compatibilist believe?",
+      "options": [
+       "Your choices are free only if nothing causes them",
+       "You can be free even if your choices have causes",
+       "Free will comes from random events in the brain",
+       "Nobody is free, because everything has a cause"
+      ],
+      "answer": 1,
+      "why": "Free means acting on your own wants and reasons, without being forced. Having causes doesn't rule that out."
+     },
+     {
+      "question": "Why isn't randomness enough to give a libertarian what they want?",
+      "options": [
+       "Randomness would make you predictable",
+       "Random events have been proved impossible",
+       "A random event isn't something you chose",
+       "Random events are fixed by the past"
+      ],
+      "answer": 2,
+      "why": "If chance did it, you didn't. A libertarian needs an open choice that is still yours."
+     },
+     {
+      "question": "A thief says, \"My past made me do it, so don't blame me.\" How would a compatibilist most likely reply?",
+      "options": [
+       "You are right, since your act had earlier causes",
+       "You could only be blamed if your act had no cause",
+       "Your past had no effect on what you decided to do",
+       "You stole because you wanted to, so it was your act"
+      ],
+      "answer": 3,
+      "why": "The compatibilist can agree that there were causes and still say the act came from the thief's own wants."
+     },
+     {
+      "question": "Which question is hardest for a dualist?",
+      "options": [
+       "Why does it feel like anything to taste a lemon?",
+       "Why do injuries to the brain change thinking?",
+       "How do nerve cells send signals to muscles?",
+       "How does a nonphysical mind move a body?"
+      ],
+      "answer": 3,
+      "why": "If the mind isn't physical, it is hard to see how it could push on anything physical. That's the mind-body problem. Brain injuries are awkward for dualists too, but for the same underlying reason."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Mind and free will: are you really choosing?",
+   "title": "Deeper: Mind and free will: are you really choosing?",
+   "goal": "Test the idea of freedom on strange cases, then ask who the \"you\" is that is choosing",
+   "minutes": 17,
+   "main": {
+    "sections": [
+     {
+      "heading": "The alien and the pizza",
+      "text": "**Harry Frankfurt** attacked the idea that freedom needs other options. Here is a case like his.\n\nAn alien bursts in with a button that will destroy the Earth. Eat this pizza, it says, or I press it. You have no real alternative. But suppose you love this pizza and were already reaching for it. You eat it happily. Did the threat take your freedom away?\n\nFrankfurt's idea is to look at two levels of wanting. A **first-order** want is simply wanting pizza. A **second-order** want is a want about your wants: do you want to be someone who wants this?\n\nSomeone fighting an addiction may want the drug and also wish they didn't want it. They're doing what they want, yet they feel dragged along. For Frankfurt, you're free when your two levels line up.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two levels of wanting",
+        "rows": [
+         [
+          "Person",
+          "Wants it?",
+          "Wants to want it?"
+         ],
+         [
+          "Happy pizza eater",
+          "Yes",
+          "Yes"
+         ],
+         [
+          "Unwilling addict",
+          "Yes",
+          "No"
+         ],
+         [
+          "Reluctant dieter",
+          "No salad",
+          "Wishes they did"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You scroll on your phone for an hour, wanting to and wishing you didn't. Were you free?",
+        "rows": [
+         [
+          "On the simple view, yes: nobody forced you. On Frankfurt's view, not fully: the want that won wasn't the one you wanted to win."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "You are free, as you are doing what you want to do",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "you not only want the pizza, a first-order volition",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Does the brain decide before you do?",
+      "text": "In the 1980s **Benjamin Libet** asked people to move a hand whenever they felt like it and to note when they first felt the urge. Electrical activity in the brain began to build before that moment, by about a third of a second.\n\nSome people took this as proof that free will is an illusion: the brain decides, and you find out later.\n\nIt's not that simple. The signal may be a gradual build-up and not a decision. The people had already decided to take part. And flicking a wrist for no reason is nothing like choosing a job, where you weigh reasons for weeks.\n\nNotice the hidden premise as well: that \"you\" and \"your brain\" are two different things. If you are your brain, then your brain starting something is you starting it.",
+      "visuals": [
+       {
+        "kind": "line",
+        "title": "A brain signal builds before the urge is felt",
+        "xUnit": "milliseconds before the hand moves",
+        "unit": "",
+        "rows": [
+         [
+          -1000,
+          0
+         ],
+         [
+          -800,
+          0
+         ],
+         [
+          -550,
+          0.4
+         ],
+         [
+          -400,
+          2.2
+         ],
+         [
+          -200,
+          4.5
+         ],
+         [
+          -100,
+          6.5
+         ],
+         [
+          0,
+          9
+         ]
+        ],
+        "note": "Simplified curve with made-up heights. In Libet's report the signal began around 550 ms before the movement, and people reported the urge around 200 ms before it."
+       },
+       {
+        "kind": "guess",
+        "text": "What kind of experiment would be a stronger test of free will?",
+        "rows": [
+         [
+          "One with choices that matter and take thought, where the brain signal predicts what people will choose and not only that they are about to move."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "many of the actions we perceive as free are, in fact, caused and determined by the brain",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Can you deserve blame?",
+      "text": "Suppose hard determinism is true. Should we empty the prisons?\n\nNot necessarily. There are two kinds of reasons to hold people responsible. One looks **back**: this person deserves it. The other looks **forward**: it keeps others safe, or helps the person change. Hard determinism threatens the first kind. The second kind could stay.\n\nEveryday life already sorts causes into better and worse excuses. A seizure excuses you completely. A rough childhood may soften how we judge you. Being in a bad mood barely counts. All three are causes. So \"it had a cause\" can't be what makes something an excuse, or everything would be one.\n\nThat's a strong point for compatibilists. What we seem to care about is whether the act came from the person's own ability to respond to reasons.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "All caused, not all excused",
+        "rows": [
+         [
+          "Cause",
+          "How much of an excuse?"
+         ],
+         [
+          "A seizure",
+          "Complete"
+         ],
+         [
+          "A gun to the head",
+          "Nearly complete"
+         ],
+         [
+          "A hard childhood",
+          "Some, people disagree"
+         ],
+         [
+          "A bad mood",
+          "Very little"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A judge learns that a brain tumor caused a person's violent behavior. Many people blame them less. If all behavior comes from the brain, why should a tumor matter?",
+        "rows": [
+         [
+          "A tumor can bypass the person's ability to weigh reasons, and ordinary brain activity is that ability. A hard determinist would say the difference is smaller than we think."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "Within many legal systems, a person is not considered culpable if the action taken was forced",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+        "title": "6.4 Free Will - Introduction to Philosophy | OpenStax",
+        "quote": "due to the nature of freedom and our lack of control concerning our actions, we cannot be held culpable for our actions",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Are you the same person you were?",
+      "text": "Praise and blame assume that the person who did it is still here. So what makes you the same person as the child in your old photos?\n\nIt isn't your matter. The **Ship of Theseus** has every plank replaced over the years until nothing original is left. Is it the same ship? Much of your body gets replaced over time as well.\n\n**John Locke** said that what counts is **consciousness**, especially memory. Imagine a prince and a cobbler whose memories were swapped. Locke says the prince goes where his memories go, even if he wakes up in the cobbler's body.\n\nMemory has gaps, though. If you've forgotten being three, were you never that child? Later thinkers patched this with chains: you remember being ten, and at ten you remembered being three.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Six drawings of one sailboat, with its old parts replaced by new ones step by step",
+        "note": "By the last drawing, every part is new. At which step did it become a different ship?",
+        "src": "img/theseus.png",
+        "credit": "Yosemite and Belbury",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ship_of_Theseus.svg"
+       },
+       {
+        "kind": "guess",
+        "text": "Now collect all the old planks and build a second ship out of them. Which one is the Ship of Theseus?",
+        "rows": [
+         [
+          "There is no agreed answer. The first has the unbroken history. The second has the original material. The puzzle shows that we normally use both tests and never notice, since they usually agree."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "We are tempted to conceptualize identity in terms of persistence",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "our memories and our ability to reflect upon our memories constitute identity for Locke",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Maybe there is no single \"you\"",
+      "text": "**David Hume** tried looking inside for his self. He found a feeling of warmth, a sound, a memory, a worry. He never found the owner of them all.\n\nSo he concluded that a self is a **bundle**: a stream of experiences linked by similarity and cause. He compared the mind to a theater with one scene after another, and warned that we don't even know what the stage is made of.\n\nMore than two thousand years ago, **Buddhist** thinkers reached a similar view, called **no-self** or **anatman**. They drew a practical lesson from it: clinging to a fixed self causes suffering. You'll meet that idea again in the Eastern philosophy lesson.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "What Hume found when he looked",
+        "rows": [
+         [
+          "A sound"
+         ],
+         [
+          "A bit of hunger"
+         ],
+         [
+          "A memory of school"
+         ],
+         [
+          "A worry about tomorrow"
+         ],
+         [
+          "...but no \"me\" holding them"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "table",
+        "title": "What makes you, you?",
+        "rows": [
+         [
+          "View",
+          "Answer"
+         ],
+         [
+          "Soul",
+          "Something in you that never changes"
+         ],
+         [
+          "Locke",
+          "Linked memories"
+         ],
+         [
+          "Hume",
+          "A bundle, with no owner"
+         ],
+         [
+          "Buddhism",
+          "No fixed self; let go of the idea"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "What would you say to Hume if you wanted to defend the self?",
+        "rows": [
+         [
+          "One reply: somebody was doing the looking. Hume could answer that the looking was just one more experience in the bundle."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "a bundle or collection of different perceptions, which succeed each other with inconceivable rapidity",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "Buddhist philosophy rejects the concept of an eternal soul",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Frankfurt: you can lack alternatives and still act freely, if you want what you want to want.",
+     "Libet's results are interesting, but they don't settle the question of free will.",
+     "Having a cause isn't the same as having an excuse.",
+     "Locke ties identity to memory. Hume and Buddhist thinkers doubt there is a fixed self at all."
+    ],
+    "practice": "Name one want you have that you wish you didn't, and one you're glad about. Which feels more like \"you\"? What does that say about Frankfurt's idea?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Which person would Frankfurt call unfree?",
+      "options": [
+       "Someone who has only one option and likes it",
+       "Someone who gives in to a want they hate having",
+       "Someone whose wants were shaped by their parents",
+       "Someone who wants dessert and is glad to want it"
+      ],
+      "answer": 1,
+      "why": "The clash between the two levels is what matters. Having only one option isn't enough to make you unfree."
+     },
+     {
+      "question": "Which is a fair criticism of reading Libet's study as \"no free will\"?",
+      "options": [
+       "It showed that people always act on good reasons",
+       "It found no brain activity before people moved",
+       "Moving a wrist for no reason isn't like a real decision",
+       "It was only ever tested on people who were asleep"
+      ],
+      "answer": 2,
+      "why": "The task was tiny and had no reasons attached, so it may tell us little about choices that we think through."
+     },
+     {
+      "question": "Why can't \"it had a cause\" be what makes something an excuse?",
+      "options": [
+       "Then no act could have a cause",
+       "Because courts ignore all causes",
+       "Because most acts have no cause",
+       "Then every act would be excused"
+      ],
+      "answer": 3,
+      "why": "Seizures and bad moods both have causes, and we treat them very differently. Something else must make the difference."
+     },
+     {
+      "question": "The prince's memories move to the cobbler's body. Where is the prince, according to Locke?",
+      "options": [
+       "In both of the bodies",
+       "In the prince's body",
+       "In neither of the bodies",
+       "In the cobbler's body"
+      ],
+      "answer": 3,
+      "why": "Locke ties the person to consciousness and memory, so the prince goes where the memories go."
+     }
+    ]
+   }
+  },
+  {
+   "title": "A good life: what makes one go well?",
+   "goal": "Compare three theories of well-being, and decide if you would plug into a perfect fake life",
+   "minutes": 15,
+   "main": {
+    "sections": [
+     {
+      "heading": "Theory 1: it's about feeling good",
+      "text": "Ask why you want something, then ask why you want that. Money for a vacation, a vacation to relax, relaxing because it feels good. **Hedonists** say the chain always ends there. Pleasure is the one thing good for its own sake, and pain is the one thing bad for its own sake.\n\nThis isn't a call to party. **Epicurus**, the most famous Greek hedonist, thought the best life was calm: simple food, good friends, time to think and few fears. Wild pleasures often bring more pain later. The goal was **ataraxia**, peace of mind.\n\nIt's odd that \"epicurean\" now means someone who loves fancy food.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Marble bust of Epicurus with a long face and curly beard",
+        "note": "Epicurus. A Roman copy of a lost Greek original.",
+        "src": "img/epicurus.jpg",
+        "credit": "Unknown Roman artist",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "What people think he said",
+        "rows": [
+         [
+          "Rumor",
+          "What he taught"
+         ],
+         [
+          "Eat and drink all you can",
+          "Tame the wants that never end"
+         ],
+         [
+          "Only the body matters",
+          "Peace of mind matters most"
+         ],
+         [
+          "Live for yourself",
+          "Friends are the best thing in life"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Why might a careful hedonist skip dessert?",
+        "rows": [
+         [
+          "Because they add up pleasure over a whole life. A small treat that costs a bad night or worse health may not be worth it, by their own standard."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "He taught that a life of moderation, virtue, and philosophy would be the most pleasurable",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "for Epicurus, the best thing in life was having good friends who want to discuss philosophy",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Would you plug in?",
+      "text": "In 1974 **Robert Nozick** imagined an **experience machine**. It gives you any life you like: fame, love, a great discovery. It feels completely real, and once you're in, you won't know it's a machine. Would you plug in for life?\n\nIf pleasure is all that matters, you should. The machine gives you more of it than real life ever will.\n\nMost people hesitate. They want to actually write the book, not only feel as if they did. They want friends who are really there. If you agree, then something besides pleasure matters to you.",
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "Would philosophers go in?",
+        "unit": "%",
+        "rows": [
+         [
+          "No",
+          76.9
+         ],
+         [
+          "Yes",
+          13.3
+         ]
+        ],
+        "note": "Share who accept or lean toward each view. From the 2020 PhilPapers Survey of professional philosophers, survey2020.philpeople.org. The rest gave other answers."
+       },
+       {
+        "kind": "guess",
+        "text": "Flip it. You learn that you've been in the machine all along. You can unplug and go to a real life you know nothing about. Do you?",
+        "rows": [
+         [
+          "Many people say no, or aren't sure. That suggests that part of the \"no\" to plugging in is that we like to keep the life we have, and not only that we love reality."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "For Nozick, it is not a good life because it is not real",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "they would experience everything as real even though it would all be an illusion",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Theory 2: getting what you want",
+      "text": "Maybe a good life is one where you get what you want. This is called **satisfactionism**, or the desire theory. It explains the machine: you want to really have friends, and in there you wouldn't.\n\nIt also respects differences. A quiet life in a cabin could be great for you and awful for your cousin.\n\nThe trouble is that we're often wrong about what we want. Someone dreams of being an astronaut and then finds they can't stand months of isolation. So many defenders count only **informed** desires, the ones you'd have if you knew what you were getting into.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Wanting, with better information",
+        "rows": [
+         [
+          "I want to be an astronaut"
+         ],
+         [
+          "I learn what it's really like",
+          "Months cooped up, far from home"
+         ],
+         [
+          "Do I still want it?",
+          "If yes, getting it is good for me"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Someone's fully informed, lifelong wish is to count every blade of grass in the park. They do it. Was that a good life for them?",
+        "rows": [
+         [
+          "The desire theory says yes. If that feels wrong, you may think some things are worth wanting and others aren't, which is the next theory."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "Well-being is satisfying one’s desires",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "only the satisfaction of informed desires leads to happiness",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Theory 3: some things are just good for you",
+      "text": "The third theory gives a list. **Objective goods** are things that make your life better even if you don't care about them. Common picks are health, knowledge, friendship and virtue.\n\n**Aristotle** gave a famous version. He said the goal of life is **eudaimonia**, usually translated as happiness. \"Flourishing\" is closer. A plant flourishes when it grows the way that kind of plant should. People flourish when they use what is best in them, especially reason and good character.\n\nIt isn't a mood. You can't be flourishing for ten minutes. It describes how a whole life is going.\n\nThe obvious worry: who gets to write the list?",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Three theories at a glance",
+        "rows": [
+         [
+          "Theory",
+          "Good life means",
+          "Weak spot"
+         ],
+         [
+          "Pleasure",
+          "Feeling good",
+          "The machine"
+         ],
+         [
+          "Desire",
+          "Getting what you want",
+          "Silly or bad wants"
+         ],
+         [
+          "List",
+          "Having what is good",
+          "Who decides?"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A brilliant musician quits to watch TV all day and is perfectly content. Has their life gotten worse?",
+        "rows": [
+         [
+          "A hedonist and a desire theorist may say no. Someone with a list, or Aristotle, can say yes: an important ability is going to waste. Your gut answer shows your leaning."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "It describes one’s life as a whole, not just how one feels",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "Unlike desire-based concepts of well-being, objective goods can argue against personal preferences",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "What if there is no recipe?",
+      "text": "All three theories look for an answer that is already out there. **Existentialists** doubt there is one.\n\nA knife is made to cut, so we know what a good knife is. Nobody made you for a job, they say. You exist first, and then you become someone through what you choose. **Jean-Paul Sartre** summed it up: **existence precedes essence**.\n\nThat can feel empty or freeing. It also comes with a heavy load. If nothing assigns your life a meaning, then you're responsible for the one you give it. Saying \"I had no choice\" is often a way to hide from that.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Aristotle and Sartre disagree",
+        "rows": [
+         [
+          "",
+          "Aristotle",
+          "Sartre"
+         ],
+         [
+          "Do people have a purpose?",
+          "Yes, in our nature",
+          "No, we make one"
+         ],
+         [
+          "A good life",
+          "Fulfills your nature",
+          "Owns its choices"
+         ],
+         [
+          "Which comes first?",
+          "What you are",
+          "That you are"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "If you make your own meaning, can you be wrong about it?",
+        "rows": [
+         [
+          "It's a hard question for existentialists. One reply is that you can fail by lying to yourself, for example by pretending your choices were made for you."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/12-3-continental-philosophys-challenge-to-enlightenment-theories",
+        "title": "12.3 Continental Philosophy’s Challenge to Enlightenment Theories - Introduction to Philosophy | OpenStax",
+        "quote": "the making of meaning",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/12-3-continental-philosophys-challenge-to-enlightenment-theories",
+        "title": "12.3 Continental Philosophy’s Challenge to Enlightenment Theories - Introduction to Philosophy | OpenStax",
+        "quote": "From human freedom comes the responsibility to engage the world and shape it as one sees fit to",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Hedonism: a good life is one with more pleasure and less pain, and that may be a calm one.",
+     "The experience machine suggests that we care about more than how life feels.",
+     "Desire theories say it's getting what you want, if you know what you're getting.",
+     "List theories say some things are good for you anyway. Aristotle's goal was flourishing.",
+     "Existentialists say there is no ready-made meaning, so you make it."
+    ],
+    "practice": "Write down three things you want this year. For each one, ask why until you can't go further. Do your chains end in pleasure, in something real, or in the kind of person you want to be?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What is the experience machine meant to show?",
+      "options": [
+       "Machines will never be able to make us happy",
+       "Pleasure is the only thing that anyone wants",
+       "We value more than how life feels from inside",
+       "We can't tell what is real from what is fake"
+      ],
+      "answer": 2,
+      "why": "If pleasure were everything, plugging in would be the obvious choice. Not wanting to suggests that something else counts."
+     },
+     {
+      "question": "Which would Epicurus recommend?",
+      "options": [
+       "A feast every night of the week",
+       "Giving up pleasure completely",
+       "A life of fame and public power",
+       "A quiet dinner with close friends"
+      ],
+      "answer": 3,
+      "why": "He was a hedonist who thought calm, simple pleasures and friendship beat wild ones."
+     },
+     {
+      "question": "Why do desire theorists talk about informed desires?",
+      "options": [
+       "People often want things that turn out badly for them",
+       "People with more education have better desires",
+       "It is wrong to want something without a reason",
+       "Uninformed people don't have any real desires"
+      ],
+      "answer": 0,
+      "why": "The would-be astronaut wanted a picture of the job, not the job. Better information fixes that."
+     },
+     {
+      "question": "Why is \"flourishing\" a better translation of eudaimonia than \"happiness\"?",
+      "options": [
+       "It is about luck more than character",
+       "It is about pleasure more than virtue",
+       "It describes a whole life, not a feeling",
+       "It describes a feeling, not a whole life"
+      ],
+      "answer": 2,
+      "why": "You can feel happy for an hour. Eudaimonia is about how your life as a whole is going."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "A good life: what makes one go well?",
+   "title": "Deeper: A good life: what makes one go well?",
+   "goal": "Ask if some pleasures are better, how much luck matters, and what friends are for",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Is a happy pig better off than a sad Socrates?",
+      "text": "If pleasure is what counts, is a life of video games and snacks as good as a life of music and learning, as long as the total pleasure is equal?\n\n**Bentham** was ready to add up pleasures no matter where they came from. Mill wasn't. He said pleasures differ in **quality** as well as amount. **Higher pleasures** use our mind and imagination. **Lower** ones are about the body, such as food and rest.\n\nHis test was to ask people who know both. He thought they'd never trade away the higher kind entirely, even for endless amounts of the lower.\n\nThere's a catch. If higher pleasures are better for a reason other than how pleasant they are, is Mill still a hedonist?",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two ways to compare pleasures",
+        "rows": [
+         [
+          "Bentham",
+          "Mill"
+         ],
+         [
+          "How strong? How long?",
+          "Also: what kind?"
+         ],
+         [
+          "One scale",
+          "Higher and lower"
+         ],
+         [
+          "Snacks can beat poetry",
+          "Enough snacks never do"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "What could be wrong with asking only people who know both kinds?",
+        "rows": [
+         [
+          "The people who learned to love poetry may be biased by their upbringing, or they may be snobs. And in practice, plenty of people who know both still choose TV after work."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "It is better to be a human being dissatisfied than a pig satisfied",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "He realized that pleasures differ both quantitatively and qualitatively",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How much is luck?",
+      "text": "Can a good person live a good life if everything goes wrong?\n\n**Aristotle** said not fully. Virtue is at the center, but you also need some luck: health, friends, enough to live on. Someone who is kind and wise and loses everyone in a war isn't flourishing.\n\nThe **Stoics** disagreed. They said virtue is enough. Money, health and reputation can be taken from you at any time. Your character can't. So a good person can live well even in chains.\n\nStoics came from every level of society. **Epictetus** had been enslaved, and **Marcus Aurelius** was emperor of Rome. Both taught the same habit: sort what is up to you from what isn't, and put your effort into the first.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Marble bust of Marcus Aurelius with curly hair and a beard, wearing a cloak",
+        "note": "Marcus Aurelius ruled Rome and wrote Stoic notes to himself.",
+        "src": "img/aurelius.jpg",
+        "credit": "Daniel Martin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Sort it like a Stoic",
+        "rows": [
+         [
+          "Up to you",
+          "Not up to you"
+         ],
+         [
+          "How hard you study",
+          "What the test asks"
+         ],
+         [
+          "How you treat people",
+          "What they think of you"
+         ],
+         [
+          "What you do next",
+          "What already happened"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Who is easier to believe: the Stoics or Aristotle?",
+        "rows": [
+         [
+          "Aristotle fits common sense, since tragedy really does seem to damage a life. The Stoics offer something he can't: a good life nobody can take away. Critics ask if that comes at the price of caring less."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "ancient Stoics believed that virtue was sufficient for flourishing",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-4-virtue-ethics",
+        "title": "9.4 Virtue Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "Aristotle thought things like success, friendships, and other external goods contributed to eudaimonia",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Three kinds of friends",
+      "text": "Aristotle gave two of the ten books of his Ethics to friendship. He saw three kinds.\n\nFriends of **use** help each other, like people who share rides to work. Friends of **pleasure** have fun together. Both can be real and pleasant. But they tend to end when the use or the fun ends.\n\nFriends of **character** like each other for who they are. They want good things for each other for the other person's sake. These are rare, and they take time.\n\nA friend like this also makes you better. They see you clearly, and you grow by living alongside someone you admire.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "What happens when things change?",
+        "rows": [
+         [
+          "Use",
+          "You change jobs, the rides stop"
+         ],
+         [
+          "Pleasure",
+          "You stop playing, you drift apart"
+         ],
+         [
+          "Character",
+          "You both change, and it lasts"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Can an online friend you've never met be a friend of character?",
+        "rows": [
+         [
+          "Aristotle thought it took a shared life, so he might doubt it. But if you know each other's character and want each other's good, the main ingredients are there. What would be missing?"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+        "title": "8.4 Well-Being - Introduction to Philosophy | OpenStax",
+        "quote": "These types of friends recognize what is good in each other as people and want what is good for each other",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-4-virtue-ethics",
+        "title": "9.4 Virtue Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "a “certain training in virtue arises also from the company of the good”",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Freedom inside a situation",
+      "text": "Existentialists say we make ourselves by choosing. But do we all get the same choices?\n\n**Simone de Beauvoir** pressed this point. In her 1949 book The Second Sex, she argued that women are taught from childhood how a woman is supposed to be, and then told that it's simply their nature. If a role is learned, it can be changed.\n\nHer work adds something to the idea of a free life. We choose, but always from inside a **situation**: laws, money, other people's expectations. So a person who cares about freedom can't only look after their own. They also have to care about the conditions that let others choose.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Black and white photograph of Simone de Beauvoir wearing a patterned headscarf",
+        "note": "Simone de Beauvoir, philosopher and novelist.",
+        "src": "img/beauvoir.jpg",
+        "credit": "Moshe Milner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "How a role can pass for nature",
+        "rows": [
+         [
+          "Children are taught a role"
+         ],
+         [
+          "Adults act it out"
+         ],
+         [
+          "People say, \"That's just how they are\""
+         ],
+         [
+          "The next children are taught it"
+         ]
+        ],
+        "text": "loop"
+       },
+       {
+        "kind": "guess",
+        "text": "Name something people say is \"just natural\" for a group. How could you check whether it's learned?",
+        "rows": [
+         [
+          "Look at other times and places. If it changes a lot from one society to another, it is probably at least partly learned."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-6-feminist-theories-of-ethics",
+        "title": "9.6 Feminist Theories of Ethics - Introduction to Philosophy | OpenStax",
+        "quote": "femininity is not something given, but something learned, a social construct",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/12-3-continental-philosophys-challenge-to-enlightenment-theories",
+        "title": "12.3 Continental Philosophy’s Challenge to Enlightenment Theories - Introduction to Philosophy | OpenStax",
+        "quote": "the belief in human freedom",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Mill: pleasures differ in quality. Critics ask if that is still hedonism.",
+     "Aristotle thought a good life needs some luck. The Stoics said virtue is enough.",
+     "Aristotle's best friendships are about character, not use or fun.",
+     "Beauvoir: we choose from inside a situation, and roles that seem natural may be learned."
+    ],
+    "practice": "Think of three people you spend time with. Which of Aristotle's kinds is each friendship? Then pick one worry you have and sort it into the parts that are up to you and the parts that aren't.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What did Mill add to Bentham's view?",
+      "options": [
+       "Pleasure doesn't matter for a good life",
+       "Only the amount of pleasure should count",
+       "Some kinds of pleasure are better than others",
+       "Animals can't feel any pleasure at all"
+      ],
+      "answer": 2,
+      "why": "Quality counts along with quantity. That is why he says a dissatisfied human is better off than a satisfied pig."
+     },
+     {
+      "question": "A kind, wise person loses their home and family. Who says they can still be living well?",
+      "options": [
+       "Aristotle",
+       "All of them",
+       "Bentham",
+       "The Stoics"
+      ],
+      "answer": 3,
+      "why": "For the Stoics, virtue is enough. Aristotle thought a disaster like that does damage a life."
+     },
+     {
+      "question": "Two coworkers get along because they swap shifts. What would Aristotle call this?",
+      "options": [
+       "A friendship of use",
+       "A friendship of pleasure",
+       "No friendship at all",
+       "A friendship of character"
+      ],
+      "answer": 0,
+      "why": "It is based on what each gets. It isn't bad, but it will probably end when the shifts do."
+     },
+     {
+      "question": "What does Beauvoir's work add to the idea that we choose who we become?",
+      "options": [
+       "Choices don't matter if society has expectations",
+       "Only a few people are able to make choices at all",
+       "Our choices are shaped by a situation we didn't pick",
+       "Our choices are fixed by nature before we are born"
+      ],
+      "answer": 2,
+      "why": "She keeps freedom but puts it in the real world, where people don't all start with the same options."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Eastern philosophy: Buddha, Confucius and the Dao",
+   "goal": "Explain how four Asian traditions answer one question: how should we live when the world is a mess?",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "The Buddha: let go of the grip",
+      "text": "\"Eastern philosophy\" is a loose label for many traditions that often disagree. We'll start in India.\n\nThe Buddha's teaching begins with the **four noble truths**. The first is often translated \"life is **suffering**,\" or dukkha. That includes pain, but also something quieter: things change, and we keep wanting them to stay.\n\nWhere does it come from? **Craving**. We hold on to things, opinions and ideas of who we are, as if they'd last. The third truth says suffering can end when the grip loosens. The fourth is the path that gets you there, called the **Eightfold Path**.\n\nCompare this with the desire theory of a good life. That theory says to get what you want. The Buddha says to look hard at the wanting itself.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Giant Buddha statue carved into a sandstone cliff",
+        "note": "A Buddha carved at Yungang in northern China about 1,500 years ago. The teaching began in India and spread across Asia.",
+        "src": "img/yungang.jpg",
+        "credit": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:61292-Yungang-Grottoes_(28498548881).jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "Four noble truths, like a doctor's visit",
+        "rows": [
+         [
+          "What is wrong?",
+          "Life involves suffering"
+         ],
+         [
+          "What causes it?",
+          "Craving and holding on"
+         ],
+         [
+          "Can it be cured?",
+          "Yes, by letting go"
+         ],
+         [
+          "What is the treatment?",
+          "The Eightfold Path"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Your new phone thrills you for a week. Then it's just your phone, and you want the next one. How would a Buddhist explain that?",
+        "rows": [
+         [
+          "The pleasure was always going to fade. Expecting it to last, and chasing the next one, is craving at work. The phone was never the problem."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "The third noble truth teaches that the way to awakening (nirvana) is through a letting go of the cravings",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "Through our attachments, we lose sight of the impermanence not only of the self but of all things",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Confucius: fix your relationships",
+      "text": "Now to China, where the old order was breaking down. **Confucius** (551 to 479 BCE) thought you repair a society from the ground up, starting with how people treat each other.\n\nHis central virtue is **ren**: humanity, or kindness. You practice it through **li**, the rituals and good manners that show respect. Bowing, sharing a meal and mourning properly all train you. But li without ren is empty.\n\nYou aren't an isolated individual here. You are someone's child, friend, student. Each role comes with duties, and even a ruler owes something to the people below.\n\nThe goal is to become a **junzi**, a person of such good character that others want to follow. If that reminds you of Aristotle, it should. Both are forms of virtue ethics.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "White line drawing on black of Confucius standing in long robes with his hands together",
+        "note": "Confucius, in a rubbing taken from a carved stone.",
+        "src": "img/confucius.jpg",
+        "credit": "Wu Daozi, 685-758, Tang Dynasty.",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty,_black_print.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Aristotle and Confucius",
+        "rows": [
+         [
+          "",
+          "Aristotle",
+          "Confucius"
+         ],
+         [
+          "Ideal person",
+          "The virtuous person",
+          "The junzi"
+         ],
+         [
+          "How you get there",
+          "Habit",
+          "Ritual and practice"
+         ],
+         [
+          "Main stress",
+          "Reason",
+          "Relationships"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You say \"thank you\" to a cashier out of pure habit. Is that worth anything to Confucius?",
+        "rows": [
+         [
+          "It's a start. Small rituals train us to notice other people. But if there is no goodwill behind it, he would say that something important is missing."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "what can he do with li [ritual]? If a man is not ren, what can he do with music?",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "That which you do not desire, do not do to others",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Mozi: care for everyone equally",
+      "text": "**Mozi** lived soon after Confucius and thought he had made a serious mistake. If you care more for your own family and your own state, he said, you get feuds and wars. That was exactly what was tearing China apart.\n\nHis answer was **impartial care**: treat other people's families and cities as you would your own. He judged actions by whether they benefit everyone, which makes him a consequentialist two thousand years before Bentham.\n\nHe was practical about it. He condemned wars of conquest, and also costly funerals and grand concerts paid for by taxing the poor.\n\nConfucians answered that caring for all people equally isn't natural. Someone who feels no more for their own father than for a stranger is missing something.",
+      "visuals": [
+       {
+        "kind": "timeline",
+        "title": "Thinkers in a hard age",
+        "rows": [
+         [
+          "551 BCE",
+          "Confucius is born"
+         ],
+         [
+          "about 475 BCE",
+          "The Warring States period begins"
+         ],
+         [
+          "400s BCE",
+          "Mozi teaches impartial care"
+         ],
+         [
+          "300s BCE",
+          "Mencius and Zhuangzi"
+         ],
+         [
+          "221 BCE",
+          "Qin conquers the rest and unites China"
+         ]
+        ]
+       },
+       {
+        "kind": "table",
+        "title": "Who gets your care?",
+        "rows": [
+         [
+          "Confucius",
+          "Mozi"
+         ],
+         [
+          "Family first, then outward",
+          "Everyone equally"
+         ],
+         [
+          "Love comes in degrees",
+          "Favoritism causes conflict"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You can give $500 to your brother, who wants a better laptop, or to a stranger who needs medicine. What would each thinker say?",
+        "rows": [
+         [
+          "Mozi says the stranger, since the benefit is far greater. A Confucian would say you owe your brother more in general, but could still agree that medicine beats a laptop."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+        "title": "9.2 Consequentialism - Introduction to Philosophy | OpenStax",
+        "quote": "we should treat everyone impartially and that we shouldn’t give preference to some people’s welfare over others",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "heaven values every individual human being with exactly the same worth",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Daoism: stop forcing it",
+      "text": "The **Daoists** thought both sides were trying too hard. More rules, more duties and more striving were part of the disease.\n\nThe **dao**, or way, is the natural flow of everything. It can't be pinned down in words. The Daodejing, a short book credited to **Laozi**, says so in its opening lines. We may not even be able to say for certain that Laozi was one real person.\n\nThe advice is **wu wei**, often translated \"non-action.\" It doesn't mean lying on the couch. It means acting without strain, going with how things are. A good swimmer uses the current. A skilled cook lets the knife find the joints.\n\nThe favorite image is water. It is soft, seeks the low places, and wears away stone.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Ink painting of an old man riding a water buffalo",
+        "note": "Laozi riding an ox, painted by Zhang Lu in the Ming dynasty. In legend he wrote the book as he left China for good.",
+        "src": "img/laozi.jpg",
+        "credit": "Zhang Lu",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Hard and soft",
+        "rows": [
+         [
+          "Forcing it",
+          "Wu wei"
+         ],
+         [
+          "Swim against the current",
+          "Use the current"
+         ],
+         [
+          "Try hard to fall asleep",
+          "Let sleep come"
+         ],
+         [
+          "Win the argument",
+          "Leave room to listen"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "When have you done something better by trying less?",
+        "rows": [
+         [
+          "Falling asleep, playing music you know well and shooting free throws are common answers. In each one, watching yourself try gets in the way."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-5-daoism",
+        "title": "9.5 Daoism - Introduction to Philosophy | OpenStax",
+        "quote": "Practicing wu wei, in contrast, suggests a natural way of acting that is spontaneous or immediate",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-5-daoism",
+        "title": "9.5 Daoism - Introduction to Philosophy | OpenStax",
+        "quote": "Instead of acting against the current of the stream, you move easily with the flow of the waters",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Buddhism: suffering comes from craving, and it can end by letting go.",
+     "Confucius: a good society grows from good people in good relationships.",
+     "Mozi: care for everyone equally, and judge actions by who benefits.",
+     "Daoism: stop forcing things and move with the way they naturally go."
+    ],
+    "practice": "Pick a problem that is bothering you. Write one line of advice from each: the Buddha, Confucius, Mozi and Laozi. Which would help most, and why?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What do the four noble truths name as the cause of suffering?",
+      "options": [
+       "Craving things as if they would last",
+       "Thinking too little about ourselves",
+       "Breaking the rules of the community",
+       "Bad luck that we could not avoid"
+      ],
+      "answer": 0,
+      "why": "We hold on to what is always changing. The way out is loosening that grip."
+     },
+     {
+      "question": "How do Confucius and Mozi differ most?",
+      "options": [
+       "On whether society needed any fixing at all",
+       "On whether kindness to others is important",
+       "On whether people can improve themselves",
+       "On whether to care more for those close to you"
+      ],
+      "answer": 3,
+      "why": "Both want kindness and order. Confucius starts with family and works outward, and Mozi wants equal care for all."
+     },
+     {
+      "question": "Which is the best example of wu wei?",
+      "options": [
+       "A manager who controls every small detail",
+       "A runner who pushes through an injury",
+       "A skilled dancer moving without overthinking",
+       "A person who refuses to get out of bed"
+      ],
+      "answer": 2,
+      "why": "Wu wei is action without strain or forcing. It isn't the same as doing nothing."
+     },
+     {
+      "question": "Why does Mozi sound like a utilitarian?",
+      "options": [
+       "He thought rituals were good in themselves",
+       "He said family should always come first",
+       "He believed each person should seek pleasure",
+       "He judged actions by how much everyone benefits"
+      ],
+      "answer": 3,
+      "why": "Benefit for all, counted impartially, is the core of consequentialism."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Eastern philosophy: Buddha, Confucius and the Dao",
+   "title": "Deeper: Eastern philosophy: Buddha, Confucius and the Dao",
+   "goal": "Follow the arguments inside these traditions about human nature, family, the self and knowledge",
+   "minutes": 17,
+   "main": {
+    "sections": [
+     {
+      "heading": "Are people born good?",
+      "text": "You see a small child about to fall into a well. Before you think at all, you feel alarm. **Mencius**, a follower of Confucius, built an argument on that feeling. You don't feel it to impress the parents or to win praise. It's simply there. So people have the beginnings of goodness inside them, like sprouts that need care.\n\n**Xunzi**, also a Confucian, said the opposite. Left alone, we follow our wants and hurt each other. Goodness is made, the way a craftsman shapes wood. That's why teaching and ritual matter so much.\n\nNotice that they agree on what to do: study, practice, become better. They disagree on what the practice does. It either grows what is already in you or builds what isn't.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painted portrait of Mencius in a black cap and white robe with a dark collar",
+        "note": "Mencius, painted long after his lifetime.",
+        "src": "img/mencius.jpg",
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Two Confucians",
+        "rows": [
+         [
+          "",
+          "Mencius",
+          "Xunzi"
+         ],
+         [
+          "We start out",
+          "Leaning toward good",
+          "Leaning toward trouble"
+         ],
+         [
+          "Virtue is",
+          "Grown",
+          "Built"
+         ],
+         [
+          "Learning is like",
+          "Watering a sprout",
+          "Shaping wood"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Does the child at the well prove that people are good?",
+        "rows": [
+         [
+          "It shows that we have some caring feelings. Xunzi could say we have selfish ones too, and they usually win unless we are trained. Both could be partly right."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "anyone in such a situation would have a feeling of alarm and compassion",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "they have the capacity to become good through artifice",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The stolen sheep",
+      "text": "A lord boasts to Confucius that people in his land are so honest that a man reported his own father for stealing a sheep. Confucius answers that where he comes from, honest people are different. Fathers cover for their sons, and sons for their fathers.\n\nIt's a shocking reply if you think honesty means the same rule for everyone. For Confucius, loyalty in the family is the root that other virtues grow from. Tear out the root to win one case, and you may lose the rest.\n\nPlato has a matching scene. Euthyphro is taking his own father to court over a death, and Socrates is astonished.\n\nMozi would side with the man who reported the sheep. You can see all the big theories pulling in different directions here.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Should the son report his father?",
+        "rows": [
+         [
+          "Thinker",
+          "Likely answer"
+         ],
+         [
+          "Confucius",
+          "No: family is the root"
+         ],
+         [
+          "Mozi",
+          "Yes: no special treatment"
+         ],
+         [
+          "Kant",
+          "At least, don't lie about it"
+         ],
+         [
+          "Care ethics",
+          "What does each person need?"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Would your answer change if it were a murder and not a sheep?",
+        "rows": [
+         [
+          "For most people it does. That suggests family loyalty is a real duty that can be outweighed, which is close to what Ross thought."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "Fathers cover up for their sons and sons cover up for their fathers",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+        "title": "3.3 Classical Chinese Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "the appropriate way to resolve the dilemma is to favor familial relations over relations with the state",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "No self, and everything connected",
+      "text": "Buddhism makes a bold claim about you: there's no fixed self at the center. This is **anatman**. It was a direct challenge to Hindu schools that taught an eternal self, or **atman**.\n\nWhat you call \"me\" is five kinds of process working together, such as sensations, perceptions and habits. All of them keep changing. Think of a river. It has a name, but the water is never the same.\n\nBehind this is **dependent origination**: nothing exists on its own. A flower needs rain, soil, sunlight and seeds. Take them away and there's no flower left over. People are like that too.\n\nThere's a famous problem here. If there is no lasting self, who is reborn, and who reaps the results of their actions? A traditional reply is a flame passed from candle to candle: connected, but not one thing that travels.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Three views of the self",
+        "rows": [
+         [
+          "Tradition",
+          "The self is"
+         ],
+         [
+          "Many Hindu schools",
+          "Eternal (atman)"
+         ],
+         [
+          "Buddhism",
+          "A changing process (anatman)"
+         ],
+         [
+          "Hume",
+          "A bundle of experiences"
+         ]
+        ]
+       },
+       {
+        "kind": "flow",
+        "title": "Nothing stands alone",
+        "rows": [
+         [
+          "Rain, soil and sun"
+         ],
+         [
+          "A flower"
+         ],
+         [
+          "Bees and fruit"
+         ],
+         [
+          "New seeds"
+         ]
+        ],
+        "text": "loop"
+       },
+       {
+        "kind": "guess",
+        "text": "Hume and the Buddhists agree that there is no fixed self. What is different about why they care?",
+        "rows": [
+         [
+          "Hume was mostly trying to describe the mind correctly. For Buddhists the point is practical: seeing it for yourself loosens craving and eases suffering."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "All things are caused by all other things, and in turn, all things are dependent upon other things",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+        "title": "6.2 Self and Identity - Introduction to Philosophy | OpenStax",
+        "quote": "One of many distinct features of Buddhism is the notion of anatman as the denial of the self",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The butterfly and the limits of words",
+      "text": "**Zhuangzi** is the funniest writer in this course. He argues with stories. He dreamed he was a butterfly, and when he woke he couldn't tell if he was a man who had dreamed of a butterfly or a butterfly now dreaming of a man.\n\nYou met this in the knowledge lesson as a skeptic's argument. But notice the difference in mood. Descartes wants to escape the doubt and find something certain. Zhuangzi seems happy to let it stand. If our sharp lines between things are something we draw ourselves, we can hold them more loosely.\n\nThe Daodejing uses **paradox** for the same purpose. The dao does nothing, it says, and yet nothing is left undone. If that makes your mind stumble, it's working. It's meant to loosen your grip on neat definitions.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Ink painting of a figure asleep by a rock under willow branches, with two butterflies above",
+        "note": "Zhuangzi asleep, with the butterflies above him. Painted by Lu Zhi in the 1500s.",
+        "src": "img/butterfly.jpg",
+        "credit": "Lu Zhi",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "The same doubt, two uses",
+        "rows": [
+         [
+          "Descartes",
+          "Zhuangzi"
+         ],
+         [
+          "Doubt is a problem",
+          "Doubt is a relief"
+         ],
+         [
+          "Find what is certain",
+          "Hold your views loosely"
+         ],
+         [
+          "\"I think, therefore I am\"",
+          "\"Which one am I?\""
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "\"The dao that can be spoken of isn't the real dao.\" Then why write a book about it?",
+        "rows": [
+         [
+          "One answer is that the words are pointers. A finger can point at the Moon without being the Moon. The mistake is staring at the finger."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+        "title": "7.4 Skepticism - Introduction to Philosophy | OpenStax",
+        "quote": "Confucius and you are both dreaming! And when I say you are dreaming, I am dreaming, too.",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-5-daoism",
+        "title": "9.5 Daoism - Introduction to Philosophy | OpenStax",
+        "quote": "in its regular course does nothing",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "India's logicians",
+      "text": "It's a myth that logic is Western and wisdom is Eastern. India had a long tradition of careful argument about knowledge.\n\nThe **Nyaya** school focused on method. It listed four trustworthy ways to know something: **perception**, **inference**, **comparison** and **testimony**. They thought clear knowledge was the way out of suffering, so getting logic right was serious business.\n\nTheir standard example of inference is smoke on a hill. Where there's smoke, there's fire. There's smoke on that hill. So there's a fire there. It's the same kind of step you practiced in the first lesson.\n\nDharmakirti's mirage came out of these same debates, more than a thousand years before Gettier.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Four ways to know, according to Nyaya",
+        "rows": [
+         [
+          "Way",
+          "Example"
+         ],
+         [
+          "Perception",
+          "You see smoke"
+         ],
+         [
+          "Inference",
+          "So there is a fire"
+         ],
+         [
+          "Comparison",
+          "\"It looks like a cow\": you spot a wild ox"
+         ],
+         [
+          "Testimony",
+          "A reliable person tells you"
+         ]
+        ]
+       },
+       {
+        "kind": "flow",
+        "title": "Smoke on the hill",
+        "rows": [
+         [
+          "Where there is smoke, there is fire"
+         ],
+         [
+          "There is smoke on the hill"
+         ],
+         [
+          "So there is fire on the hill"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Is the smoke argument valid? Is it sound?",
+        "rows": [
+         [
+          "It's valid: the conclusion follows. Whether it's sound depends on the first premise. Fog, dust or a smoke machine could fool you, and Indian logicians argued about cases just like that."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy",
+        "title": "3.2 Classical Indian Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "perception, inference, comparison, and testimony",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy",
+        "title": "3.2 Classical Indian Philosophy - Introduction to Philosophy | OpenStax",
+        "quote": "Practitioners seek liberation from suffering through right knowledge",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Mencius thought we start with sprouts of goodness. Xunzi thought goodness is built.",
+     "Confucius put family loyalty ahead of reporting a crime. Mozi would not.",
+     "Buddhism: no fixed self, and nothing exists on its own.",
+     "Zhuangzi uses doubt to loosen our grip, where Descartes tries to defeat it.",
+     "India's Nyaya school worked out four reliable ways to know."
+    ],
+    "practice": "Look back over all five subjects. Choose the one idea that changed how you think, state it as an argument with premises and a conclusion, and then write the best objection you can.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What do Mencius and Xunzi agree on?",
+      "options": [
+       "People need practice and learning to become good",
+       "Rituals do nothing to improve a person",
+       "People are born selfish and can't change",
+       "People are born good and stay that way"
+      ],
+      "answer": 0,
+      "why": "They split on where we start. Both think self-improvement takes work."
+     },
+     {
+      "question": "Why does Confucius approve of the son who covers for his father?",
+      "options": [
+       "Lying is fine whenever it is useful",
+       "Stealing a sheep isn't really a crime",
+       "Fathers should never be judged by anyone",
+       "Family loyalty is the root of the other virtues"
+      ],
+      "answer": 3,
+      "why": "He isn't saying theft is fine. He thinks breaking the family bond does deeper damage."
+     },
+     {
+      "question": "What does anatman mean?",
+      "options": [
+       "Only the self is real, nothing else",
+       "The self is the same as the brain",
+       "There is no fixed, lasting self",
+       "The self is eternal and never dies"
+      ],
+      "answer": 2,
+      "why": "It denies atman, the eternal self. What we call \"me\" is a changing process."
+     },
+     {
+      "question": "How do Zhuangzi and Descartes use the dream differently?",
+      "options": [
+       "One uses it as a joke, the other never mentions dreams",
+       "One proves we are awake, the other proves we are asleep",
+       "One thinks dreams are real, the other thinks they're not",
+       "One rests in the doubt, the other tries to defeat it"
+      ],
+      "answer": 3,
+      "why": "Descartes wants a certain foundation. Zhuangzi uses the doubt to hold his views more lightly."
+     }
+    ]
+   }
+  }
+ ],
+ "basedOn": [
+  {
+   "url": "https://openstax.org/details/books/introduction-philosophy",
+   "title": "Introduction to Philosophy | OpenStax (CC BY-NC-SA 4.0)"
+  }
+ ],
+ "rev": 1,
+ "cover": "img/socrates.jpg"
+}
