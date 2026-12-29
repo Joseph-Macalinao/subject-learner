@@ -1,0 +1,326 @@
+{
+ "id": "starter-learning",
+ "topic": "How to learn and remember",
+ "why": "",
+ "level": 1,
+ "title": "How to learn anything",
+ "overview": "A short, ready-made subject on how memory works and how to study so things stick. A good warm-up for everything else you learn here.",
+ "updated": 1,
+ "lessons": [
+  {
+   "title": "How something gets into your memory",
+   "goal": "Explain the three jobs memory does and why meaning helps",
+   "minutes": 8,
+   "main": {
+    "sections": [
+     {
+      "heading": "Memory does three jobs",
+      "text": "Psychologists describe memory as three jobs. **Encoding** gets information in. **Storage** keeps it. **Retrieval** gets it back out when you need it.\n\nThat gives you a useful way to look at forgetting. If you can't remember something, the trouble could be at any of the three steps.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Memory is the set of processes used to encode, store, and retrieve information over different periods of time",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Some things go in by themselves, others take work",
+      "text": "You can probably say what you had for lunch without ever having tried to memorize it. That is **automatic processing**.\n\nNew skills and new subjects are different. Learning to drive takes effort and attention at first. That is **effortful processing**, and it's what studying is.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Automatic processing is usually done without any conscious awareness",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "you have to put forth effort and attention to encode information about how to start a car",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Meaning beats looks and sounds",
+      "text": "You can take in a word by how it looks, how it sounds, or what it means. In experiments by Fergus Craik and Endel Tulving, people remembered words best when they had to think about the meaning.\n\nSo when you read, don't only look at the words. Ask what they mean, and what they have to do with you.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Words that had been encoded semantically were better remembered than those encoded visually or acoustically",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Memory has three jobs: encoding, storage and retrieval.",
+     "New subjects take effort and attention to get in.",
+     "Thinking about meaning helps you remember more than noticing how something looks or sounds."
+    ],
+    "practice": "Pick one idea from this lesson. Close the page and explain it out loud in your own words, using an example from your own life.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What is encoding?",
+      "options": [
+       "Getting information into memory",
+       "Keeping information over time",
+       "Bringing information back to mind",
+       "Losing information you once knew"
+      ],
+      "answer": 0,
+      "why": "Encoding is the input step. Keeping it is storage, and bringing it back is retrieval."
+     },
+     {
+      "question": "Which is an example of automatic processing?",
+      "options": [
+       "Studying vocabulary for a test",
+       "Learning to drive a car",
+       "Remembering what you had for lunch",
+       "Practicing a new piano piece"
+      ],
+      "answer": 2,
+      "why": "You take in things like what you ate without trying to. The others need effort and attention."
+     },
+     {
+      "question": "You want to remember a new word. What should help most?",
+      "options": [
+       "Noticing how many letters it has",
+       "Thinking about what it means",
+       "Saying whether it is in capitals",
+       "Hearing whether it rhymes"
+      ],
+      "answer": 1,
+      "why": "Words processed by meaning were remembered better than words processed by look or sound."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Why you forget",
+   "goal": "Tell apart never storing something and losing it, and know the limits of short-term memory",
+   "minutes": 8,
+   "main": {
+    "sections": [
+     {
+      "heading": "Short-term memory is small",
+      "text": "Information passes through a small, temporary space first. In 1956 George Miller put its size at about seven items, give or take two. The textbook notes that newer research suggests the real number is lower.\n\nEither way, it is easy to overload. That is why a page full of new facts seems to slide right off.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "people can retain between 5 and 9 items",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "It fades fast without practice",
+      "text": "Peterson and Peterson asked people to hold on to three-letter groups for a few seconds. After 3 seconds people remembered about 80% of them. After 18 seconds it was only 10%.\n\nRepeating information, called **rehearsal**, helps move it toward long-term memory.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Participants remembered about 80% of the trigrams after a 3-second delay, but only 10% after a delay of 18 seconds",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Rehearsal moves information from short-term memory to long-term memory",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Sometimes it never went in",
+      "text": "Often you didn't forget at all. You never stored it. This is called **encoding failure**, and it happens when you aren't paying attention or working with the information.\n\nRereading while thinking about something else is a common way to get there.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "We can’t remember something if we never stored it in our memory in the first place",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Short-term memory holds only a few things at once.",
+     "Without practice, new information can fade within seconds.",
+     "Encoding failure means it was never stored, usually because of a lack of attention or effort."
+    ],
+    "practice": "Next time you read a page, stop at the end and say what it was about. If you can't, it probably never went in, so read it again with a question in mind.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What is encoding failure?",
+      "options": [
+       "A memory changing over time",
+       "A memory that was never stored",
+       "A memory blocked by a similar one",
+       "A memory lost to old age"
+      ],
+      "answer": 1,
+      "why": "If it never got stored, there is nothing to bring back."
+     },
+     {
+      "question": "In the three-letter experiment, how much did people remember after 18 seconds?",
+      "options": [
+       "About 80%",
+       "About 50%",
+       "About 30%",
+       "About 10%"
+      ],
+      "answer": 3,
+      "why": "It fell from about 80% at 3 seconds to 10% at 18 seconds."
+     },
+     {
+      "question": "You read a page and remember none of it. What is the most likely first fix?",
+      "options": [
+       "Read it faster next time",
+       "Pay attention and work with the ideas",
+       "Wait a day and hope it returns",
+       "Read it in a different font"
+      ],
+      "answer": 1,
+      "why": "Storing something usually takes attention and active work with the information."
+     }
+    ]
+   }
+  },
+  {
+   "title": "How to study so it sticks",
+   "goal": "Build a simple study routine from methods in the research",
+   "minutes": 10,
+   "main": {
+    "sections": [
+     {
+      "heading": "Spread it out",
+      "text": "Short sessions across several days work better than one long cram. Psychologists call this **distributed practice**. Memories need time to settle, and spacing your study gives them that time.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Study across time in short durations rather than trying to cram it all in at once",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Connect it to what you know",
+      "text": "**Elaborative rehearsal** means thinking about what new information means and linking it to things you already know. Making it personal helps even more. Put notes in your own words and find an example from your life.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "a technique in which you think about the meaning of new information and its relation to knowledge already stored in your memory",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "it would be even more beneficial to make the material you are trying to memorize personally meaningful to you",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Break it into chunks and quiz yourself",
+      "text": "**Chunking** means grouping information into small pieces, like the way a phone number is split up. Then come back to it over time, and test yourself instead of only rereading.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "you organize information into manageable bits or chunks",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Organize and study your notes, and take practice quizzes/exams",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Sleep on it",
+      "text": "Your brain keeps working on what you learned while you sleep, so trading sleep for more study time can backfire.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "During sleep the brain organizes and consolidates information to be stored in long-term memory",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Study in short sessions spread over days.",
+     "Link new ideas to what you know, in your own words.",
+     "Chunk it, quiz yourself, and come back to it.",
+     "Protect your sleep."
+    ],
+    "practice": "Pick a subject you want to learn. Plan three 15-minute sessions this week on different days, and start each one by writing down what you remember from the last.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "You have two hours to study this week. Which plan fits the research best?",
+      "options": [
+       "Two hours the night before",
+       "Four 30-minute sessions on different days",
+       "One hour reading the same page twice",
+       "Two hours in the morning without a break"
+      ],
+      "answer": 1,
+      "why": "Spacing study across time gives memories time to consolidate."
+     },
+     {
+      "question": "Which is elaborative rehearsal?",
+      "options": [
+       "Repeating a definition word for word",
+       "Copying a chapter neatly",
+       "Linking a new idea to something you know",
+       "Highlighting every key sentence"
+      ],
+      "answer": 2,
+      "why": "It means thinking about meaning and connecting it to knowledge you already have."
+     },
+     {
+      "question": "What is chunking?",
+      "options": [
+       "Studying one subject all day",
+       "Grouping information into small pieces",
+       "Skipping the parts you know",
+       "Reading a chapter out loud"
+      ],
+      "answer": 1,
+      "why": "Splitting a phone number into parts is the classic example."
+     },
+     {
+      "question": "Why does sleep matter for learning?",
+      "options": [
+       "It clears out short-term memory",
+       "It stops you from forgetting names",
+       "The brain organizes and consolidates memories",
+       "It makes reading faster"
+      ],
+      "answer": 2,
+      "why": "The textbook describes the brain organizing and consolidating information during sleep."
+     }
+    ]
+   }
+  }
+ ],
+ "basedOn": [
+  {
+   "url": "https://openstax.org/books/psychology-2e/pages/8-introduction",
+   "title": "Psychology 2e, chapter 8 | OpenStax (CC BY-NC-SA 4.0)"
+  }
+ ]
+}
