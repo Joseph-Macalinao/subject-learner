@@ -41,14 +41,14 @@ async function ask(title, job) {
 
 // ---------- pages ----------
 function home() {
-  main.innerHTML = `<h1>What do you want to learn?</h1>
+  main.innerHTML = `<h1>What do you want to learn?</h1><div class="pair">
     <form class="card" id="new"><label>Subject <input id="topic" required maxlength="200" autocomplete="off" placeholder="Black holes, personal finance, the Roman Empire…"></label>
       <label>Why, if you have a reason <small>Optional. It helps pick what to cover.</small><input id="why" maxlength="300" autocomplete="off"></label>
       <div class="row"><button class="primary" value="test">Take a quick starter test</button><button value="new">I'm brand new, skip it</button></div></form>
-    ${data.courses.length ? `<h2>Your subjects</h2><div class="card">${[...data.courses].sort((a, b) => (b.updated || 0) - (a.updated || 0)).map(c => {
+    ${data.courses.length ? `<div class="card"><h2>Your subjects</h2>${[...data.courses].sort((a, b) => (b.updated || 0) - (a.updated || 0)).map(c => {
       const done = c.lessons.filter(l => l.score).length;
       return `<a class="item" href="#/s/${esc(c.id)}">${picture(c, 'thumb')}<span><b>${esc(c.title)}</b><small>${LEVELS[c.level]} · ${done} of ${c.lessons.length} lessons done</small></span></a>`;
-    }).join('')}</div>` : ''}`;
+    }).join('')}</div>` : ''}</div>`;
   $('new').onsubmit = e => {
     e.preventDefault();
     const c = { topic: $('topic').value.trim(), why: $('why').value.trim() };
@@ -91,9 +91,9 @@ async function build(c) {
 
 function subject(c) {
   const next = nextLesson(c), done = c.lessons.filter(l => l.score).length;
-  main.innerHTML = `<p class="muted"><a href="#/">All subjects</a></p><h1>${esc(c.title)}</h1>${picture(c, 'cover')}<p>${esc(c.overview)}</p>
+  main.innerHTML = `<p class="muted"><a href="#/">All subjects</a></p><h1>${esc(c.title)}</h1><div class="pair top">${picture(c, 'cover')}<div><p>${esc(c.overview)}</p>
     <p class="muted">${LEVELS[c.level]} · ${done} of ${c.lessons.length} done${c.cost ? ` · about ${money(c.cost)} so far` : ''}</p><progress max="${c.lessons.length}" value="${done}"></progress>
-    <div class="row">${next >= 0 ? `<a class="btn primary" href="#/s/${esc(c.id)}/${next}">${done ? 'Continue' : 'Start'}: ${esc(c.lessons[next].title)}</a>` : `<button class="primary" id="more">Keep going: ${LEVELS[Math.min(5, c.level + 1)].toLowerCase()} lessons</button>`}</div>
+    <div class="row">${next >= 0 ? `<a class="btn primary" href="#/s/${esc(c.id)}/${next}">${done ? 'Continue' : 'Start'}: ${esc(c.lessons[next].title)}</a>` : `<button class="primary" id="more">Keep going: ${LEVELS[Math.min(5, c.level + 1)].toLowerCase()} lessons</button>`}</div></div></div>
     <div class="card">${c.lessons.map((l, i) => `<a class="item ${l.score ? 'done' : ''}" href="#/s/${esc(c.id)}/${i}"><span class="n">${l.score ? '✓' : i + 1}</span><span><b>${esc(l.title)}</b><small>${esc(l.goal)}${l.score ? ` · quiz ${l.score.right}/${l.score.of}` : ''}</small></span></a>`).join('')}</div>
     ${c.basedOn?.length ? `<p class="muted">Order based on: ${c.basedOn.map(link).join(', ')}</p>` : ''}<button class="danger" id="del">Delete this subject</button>`;
   if ($('more')) $('more').onclick = async () => {
@@ -110,6 +110,12 @@ const sourcesOf = s => {
     <details class="src"><summary>${s.sources.length ? `${s.sources.length} source${s.sources.length > 1 ? 's' : ''}${ok ? ' · <span class="ok">quote checked</span>' : ''}` : 'No source'}</summary>
     ${s.sources.map(x => `<blockquote>“${esc(x.quote)}”<br>${link(x)} · <span class="${x.checked ? 'ok">found on the page' : 'no">wording not found on the page'}</span></blockquote>`).join('')}</details>`;
 };
+// On wide screens the first visual sits beside the text (a picture is tall, so the next one goes under the text) and the rest go in columns below. Pictures come first, also on phones.
+const body = s => {
+  const all = s.visuals ?? [], pics = all.filter(x => x.kind === 'image'), [lead, ...rest] = [...pics, ...all.filter(x => x.kind !== 'image')];
+  const side = lead ? `<div class="lead">${visuals([lead])}</div>` : '', words = `<div class="words">${prose(s.text)}${pics.length ? visuals(rest.splice(0, 1)) : ''}</div>`;
+  return `<div class="split">${pics.length ? side + words : words + side}</div>${rest.length ? `<div class="rest">${visuals(rest)}</div>` : ''}`;
+};
 function lesson(c, i, simple = false) {
   const l = c.lessons[i], v = simple && l.simpler ? l.simpler : l.main, here = `#/s/${c.id}/${i}`;
   const top = `<p class="muted"><a href="#/s/${esc(c.id)}">${esc(c.title)}</a> · lesson ${i + 1} of ${c.lessons.length}</p><h1>${esc(l.title)}</h1>`;
@@ -124,9 +130,9 @@ function lesson(c, i, simple = false) {
     return;
   }
   main.innerHTML = `${top}<p class="muted">${esc(l.goal)}</p>
-    ${v.sections.map(s => `<section class="card"><h2>${esc(s.heading)}</h2>${visuals(s.visuals?.filter(x => x.kind === 'image'))}${prose(s.text)}${visuals(s.visuals?.filter(x => x.kind !== 'image'))}${sourcesOf(s)}</section>`).join('')}
+    ${v.sections.map(s => `<section class="card"><h2>${esc(s.heading)}</h2>${body(s)}${sourcesOf(s)}</section>`).join('')}
     ${v.gaps?.length ? `<p class="warn"><b>Left out, no good source found:</b> ${esc(v.gaps.join('; '))}</p>` : ''}
-    <section class="card"><h2>Remember this</h2><ul>${v.keyPoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul>${v.practice ? `<h2>Try it</h2>${prose(v.practice)}` : ''}</section>
+    <section class="card pair"><div><h2>Remember this</h2><ul>${v.keyPoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul></div>${v.practice ? `<div><h2>Try it</h2>${prose(v.practice)}</div>` : ''}</section>
     <button id="simple">${simple ? 'Back to the full version' : 'Explain it simpler'}</button>
     <form class="card" id="quiz"><h2>Quick quiz</h2>${l.main.quiz.map((q, n) => `<fieldset><legend>${n + 1}. ${esc(q.question)}</legend>${q.options.map((o, k) => `<label class="opt"><input type="radio" name="q${n}" value="${k}" required><span>${esc(o)}</span></label>`).join('')}<p class="muted" data-why hidden></p></fieldset>`).join('') || '<p>No quiz for this one.</p>'}
       <button class="primary">${l.main.quiz.length ? 'Check my answers' : 'Mark as done'}</button></form>
@@ -163,7 +169,7 @@ function lesson(c, i, simple = false) {
 
 function settings() {
   const has = !!localStorage.getItem(KEY);
-  main.innerHTML = `<h1>Settings</h1>
+  main.innerHTML = `<h1>Settings</h1><div class="pair">
     <form class="card" id="set"><h2>Claude API key</h2>
       <p>New tests, paths and lessons are written by Claude, an AI you pay for by use. Saved lessons are free to reread.</p>
       <ol><li>Sign in at <a href="https://platform.claude.com/" target="_blank" rel="noopener noreferrer">platform.claude.com</a> and add a small amount of credit under Billing.</li><li>Set a low monthly spend limit there.</li><li>Create an API key and paste it here.</li></ol>
@@ -171,10 +177,10 @@ function settings() {
       <label>AI model <select id="model">${Object.entries(MODELS).map(([id, m]) => `<option value="${id}" ${id === data.model ? 'selected' : ''}>${m.name}</option>`).join('')}</select></label>
       <label>Extra sites you trust <small>One per line, like example.org. Lessons can use these plus the built-in list.</small><textarea id="sites" rows="3">${esc(data.sites.join('\n'))}</textarea></label>
       <details class="src"><summary>Built-in trusted sites (${TRUSTED.length})</summary><p>${TRUSTED.join(', ')}</p></details>
-      <div class="row"><button class="primary">Save</button>${has ? '<button type="button" class="danger" id="forget">Remove key</button>' : ''}</div><p id="said" role="status"></p></form>
+      <div class="row"><button class="primary">Save</button>${has ? '<button type="button" class="danger" id="forget">Remove key</button>' : ''}</div><p id="said" role="status"></p></form><div>
     <div class="card"><h2>Spent so far</h2><p>About ${data.spent ? money(data.spent) : '$0'} from this browser. Your Claude Console has the exact amount.</p></div>
     <div class="card"><h2>Backup</h2><p>Lessons are saved only in this browser. iPhones can clear them if you don't visit for a while, so download a copy now and then. It doesn't include your key.</p>
-      <div class="row"><button id="down">Download backup</button><button id="up">Restore a backup</button><input type="file" id="file" accept=".json,application/json" hidden></div></div>`;
+      <div class="row"><button id="down">Download backup</button><button id="up">Restore a backup</button><input type="file" id="file" accept=".json,application/json" hidden></div></div></div></div>`;
   $('set').onsubmit = async e => {
     e.preventDefault();
     const lines = $('sites').value.split('\n').filter(x => x.trim()), sites = lines.map(cleanDomain);
