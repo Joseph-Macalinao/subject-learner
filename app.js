@@ -1,4 +1,4 @@
-import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, placeLevel, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
+import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
 import { visuals, wire } from './visuals.js?v=3';
 
 const $ = id => document.getElementById(id), main = $('main');
@@ -40,53 +40,22 @@ async function ask(title, job) {
 }
 
 // ---------- pages ----------
+const plain = t => t.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
 function home() {
-  main.innerHTML = `<h1>What do you want to learn?</h1><div class="pair">
-    <form class="card" id="new"><label>Subject <input id="topic" required maxlength="200" autocomplete="off" placeholder="Black holes, personal finance, the Roman Empire…"></label>
-      <label>Why, if you have a reason <small>Optional. It helps pick what to cover.</small><input id="why" maxlength="300" autocomplete="off"></label>
-      <div class="row"><button class="primary" value="test">Take a quick starter test</button><button value="new">I'm brand new, skip it</button></div></form>
-    ${data.courses.length ? `<div class="card"><h2>Your subjects</h2>${[...data.courses].sort((a, b) => (b.updated || 0) - (a.updated || 0)).map(c => {
+  const all = [...data.courses].sort((a, b) => (b.updated || 0) - (a.updated || 0));
+  main.innerHTML = `<h1>Your subjects</h1>${all.length ? `<input type="search" id="find" aria-label="Search your subjects" placeholder="Search your subjects" autocomplete="off"><p class="muted" id="found" role="status"></p>
+    <div class="grid">${all.map(c => {
       const done = c.lessons.filter(l => l.score).length;
-      return `<a class="item" href="#/s/${esc(c.id)}">${picture(c, 'thumb')}<span><b>${esc(c.title)}</b><small>${LEVELS[c.level]} · ${done} of ${c.lessons.length} lessons done</small></span></a>`;
-    }).join('')}</div>` : ''}</div>`;
-  $('new').onsubmit = e => {
-    e.preventDefault();
-    const c = { topic: $('topic').value.trim(), why: $('why').value.trim() };
-    if (!c.topic) return;
-    if (e.submitter?.value === 'new') build({ ...c, level: 1 }); else starterTest(c);
+      return `<a class="box" href="#/s/${esc(c.id)}">${picture(c, 'cover')}<b>${esc(c.title)}</b><small>${LEVELS[c.level]} · ${done} of ${c.lessons.length} lessons done</small><progress max="${c.lessons.length}" value="${done}" aria-hidden="true"></progress></a>`;
+    }).join('')}</div>` : '<p>Nothing here yet. If you have a backup, you can restore it in <a href="#/settings">Settings</a>.</p>'}`;
+  if (all.length) $('find').oninput = () => {
+    const words = plain($('find').value).split(/\s+/).filter(Boolean); let n = 0;
+    main.querySelectorAll('.box').forEach((box, i) => { // lesson names count too, so "Rome" finds the history subject
+      const text = plain([all[i].title, all[i].topic, ...all[i].lessons.map(l => l.title)].join(' '));
+      box.hidden = !words.every(w => text.includes(w)); n += !box.hidden;
+    });
+    $('found').textContent = !words.length ? '' : n ? `${n} of ${all.length} subjects` : 'No subject matches that.';
   };
-}
-
-async function starterTest(c) {
-  const got = await ask('Writing your starter test', (ai, o) => ai.makeTest(c.topic, o));
-  if (!got) return;
-  const qs = got.result.map(q => shuffle(q)), answers = [];
-  const show = () => {
-    const i = answers.length, q = qs[i];
-    // two misses at one level settle it, so don't make them sit through harder ones
-    const over = !q || [1, 2, 3, 4].some(l => answers.filter(a => a.level === l && !a.right).length >= 2);
-    if (over) {
-      const level = placeLevel(answers);
-      main.innerHTML = `<h1>Start at: ${LEVELS[level]}</h1><p>You got ${answers.filter(a => a.right).length} of ${answers.length} right. Change the level if that feels off.</p>
-        <div class="card"><label>Starting level <select id="lvl">${LEVELS.slice(1).map((n, k) => `<option value="${k + 1}" ${k + 1 === level ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
-        <button class="primary" id="make">Build my path</button></div>`;
-      $('make').onclick = () => build({ ...c, level: +$('lvl').value });
-    } else {
-      main.innerHTML = `<p class="muted">${esc(c.topic)} · question ${i + 1} of up to ${qs.length}</p><progress max="${qs.length}" value="${i}"></progress><h1>${esc(q.question)}</h1>
-        ${q.options.map((o, k) => `<button class="choice" data-k="${k}">${esc(o)}</button>`).join('')}<button class="choice muted" data-k="-1">I don't know</button>`;
-      main.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { answers.push({ level: q.level, right: +b.dataset.k === q.answer }); show(); });
-    }
-    main.focus();
-  };
-  show();
-}
-
-async function build(c) {
-  const got = await ask('Planning your path', (ai, o) => ai.makePath(c, [], o));
-  if (!got) return;
-  const { title, overview, lessons, basedOn } = got.result;
-  const course = { ...c, id: crypto.randomUUID(), title: title || c.topic, overview, basedOn, lessons, cost: got.cost };
-  data.courses.push(course); touch(course); go(`#/s/${course.id}`);
 }
 
 function subject(c) {
@@ -171,7 +140,7 @@ function settings() {
   const has = !!localStorage.getItem(KEY);
   main.innerHTML = `<h1>Settings</h1><div class="pair">
     <form class="card" id="set"><h2>Claude API key</h2>
-      <p>New tests, paths and lessons are written by Claude, an AI you pay for by use. Saved lessons are free to reread.</p>
+      <p>New lessons are written by Claude, an AI you pay for by use. Saved lessons are free to reread.</p>
       <ol><li>Sign in at <a href="https://platform.claude.com/" target="_blank" rel="noopener noreferrer">platform.claude.com</a> and add a small amount of credit under Billing.</li><li>Set a low monthly spend limit there.</li><li>Create an API key and paste it here.</li></ol>
       <label>API key <small>${has ? 'A key is saved. Leave blank to keep it.' : 'Kept only in this browser and sent only to Claude. Don\'t add it on a shared computer.'}</small><input id="key" type="password" autocomplete="off" placeholder="${has ? '••••••••' : 'sk-ant-…'}"></label>
       <label>AI model <select id="model">${Object.entries(MODELS).map(([id, m]) => `<option value="${id}" ${id === data.model ? 'selected' : ''}>${m.name}</option>`).join('')}</select></label>
@@ -195,12 +164,12 @@ function settings() {
   if (has) $('forget').onclick = () => { localStorage.removeItem(KEY); settings(); };
   $('down').onclick = () => {
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ courses: data.courses })], { type: 'application/json' }));
-    a.download = 'subject-learner-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    a.download = 'dogear-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
   $('up').onclick = () => $('file').click();
   $('file').onchange = async () => {
     try { const { courses } = JSON.parse(await $('file').files[0].text()); if (!Array.isArray(courses)) throw 0; data.courses = mergeCourses(data.courses, courses); save(); alert('Backup restored.'); go('#/'); }
-    catch { alert("That file isn't a Subject Learner backup."); }
+    catch { alert("That file isn't a Dogear backup."); }
   };
 }
 
