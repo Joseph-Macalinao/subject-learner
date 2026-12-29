@@ -1,0 +1,410 @@
+{
+ "id": "ready-physics",
+ "topic": "Physics",
+ "why": "",
+ "level": 2,
+ "title": "Physics: the big picture",
+ "overview": "A map of the whole subject, then the two ideas the rest is built on: forces and energy. It starts past the basics, since you already know how objects move without friction or air.",
+ "updated": 1,
+ "lessons": [
+  {
+   "title": "The map of physics",
+   "goal": "Say what classical physics, relativity and quantum mechanics each cover, and name the four basic forces",
+   "minutes": 10,
+   "main": {
+    "sections": [
+     {
+      "heading": "What physics is for",
+      "text": "Physics looks for the basic rules behind how everything behaves, from a phone circuit to a planet.\n\nIts answers have to be testable. If no experiment could ever count against an idea, it falls outside science.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+        "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
+        "quote": "physics attempts to describe the basic mechanisms that make our universe behave the way it does",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+        "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
+        "quote": "A key requirement of any scientific explanation of a natural phenomenon is that it must be testable",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Classical physics covers everyday life",
+      "text": "**Classical physics** is what was worked out from the Renaissance to the end of the 1800s. It isn't exact, but it is an excellent approximation when three things are true:\n\n- Things move slower than about 1 percent of the speed of light.\n- They are big enough to see.\n- Gravity is weak, like Earth's.\n\nThat is nearly everything you will ever touch, which is why courses still start here.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+        "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
+        "quote": "Classical physics is not an exact description of the universe, but it is an excellent approximation",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Modern physics covers the extremes",
+      "text": "**Relativity** deals with the very fast and with strong gravity. It says time and distance can measure differently for different observers. That sounds unreal, but GPS relies on it: clocks on the satellites run slightly ahead of clocks on the ground and have to be corrected.\n\n**Quantum mechanics** deals with the very small, such as the particles inside atoms, which often don't behave the way everyday objects do.\n\nThe two haven't been fully joined into one theory. Fitting gravity in is still an open problem.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+        "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
+        "quote": "These theories deal with the very fast and the very small, respectively",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+        "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
+        "quote": "The very accurate clocks on global positioning satellites have to correct for this",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Four forces do everything",
+      "text": "Every push and pull known to science comes down to four **fundamental forces**:\n\n- **Gravity** pulls together anything with mass. It is by far the weakest.\n- **Electromagnetism** acts between charged things. It holds atoms and molecules together, and it is behind friction too.\n- The **strong nuclear force** holds the center of an atom together.\n- The **weak nuclear force** causes one kind of radioactive decay.\n\nGravity being weakest may sound wrong. But a small magnet can lift a nail while the entire Earth pulls down on it.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/23-1-the-four-fundamental-forces",
+        "title": "23.1 The Four Fundamental Forces - Physics | OpenStax",
+        "quote": "The four fundamental forces are gravity, electromagnetism, weak nuclear force, and strong nuclear force",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/23-1-the-four-fundamental-forces",
+        "title": "23.1 The Four Fundamental Forces - Physics | OpenStax",
+        "quote": "The entire mass of Earth is needed to hold an iron nail to the ground",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Classical physics works for everyday speeds, sizes and gravity.",
+     "Relativity handles the very fast and strong gravity. Quantum mechanics handles the very small.",
+     "All known forces come from four: gravity, electromagnetism, strong and weak.",
+     "Gravity is the weakest of the four."
+    ],
+    "practice": "Pick three things around you, like a light bulb, a chair holding you up and a falling key. For each, decide which of the four forces is doing the work.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Which job needs more than classical physics?",
+      "options": [
+       "Describing an electron in an atom",
+       "Timing a car over a mile",
+       "Working out how a bridge holds weight",
+       "Predicting where a thrown ball lands"
+      ],
+      "answer": 0,
+      "why": "An electron is far too small. The other three are everyday sizes and speeds, where classical physics works very well."
+     },
+     {
+      "question": "Why do GPS satellite clocks need correcting?",
+      "options": [
+       "Radio signals make the clocks skip",
+       "Their batteries lose power in orbit",
+       "Time runs at a different rate up there",
+       "Cold slows down their moving parts"
+      ],
+      "answer": 2,
+      "why": "Time passes a little more slowly near Earth's surface, so the satellite clocks get ahead."
+     },
+     {
+      "question": "Which fundamental force is behind friction?",
+      "options": [
+       "Gravity",
+       "The weak nuclear force",
+       "The strong nuclear force",
+       "Electromagnetism"
+      ],
+      "answer": 3,
+      "why": "Friction comes from electromagnetic interactions between surfaces, even though no magnet is involved."
+     },
+     {
+      "question": "What does a magnet picking up a nail show about gravity?",
+      "options": [
+       "It stops working on anything made of iron",
+       "It only acts on very large objects",
+       "It switches off close to a magnet",
+       "It is weak compared to electromagnetism"
+      ],
+      "answer": 3,
+      "why": "All of Earth pulls the nail down, and one small magnet still wins."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Forces: why things speed up",
+   "goal": "Use Newton's laws to explain everyday motion",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "A force changes motion",
+      "text": "You already know a puck on frictionless ice keeps going. That is Newton's first law: motion doesn't need a force to continue. A **change** in motion does.\n\nWhat matters is the **net force**, which is all the forces added together. In physics, **acceleration** means any change in velocity: speeding up, slowing down or turning.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+        "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
+        "quote": "only a nonzero net external force can cause a change in motion",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+        "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
+        "quote": "Note that acceleration can refer to slowing down or to speeding up",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How much it changes: F = ma",
+      "text": "Newton's second law puts a number on it: **net force = mass × acceleration**.\n\n- Push twice as hard on the same object and it accelerates twice as much.\n- Push equally hard on something with twice the mass and it accelerates half as much.\n\nFor example, a 10 newton push on a 2 kilogram box, with no friction, gives 10 ÷ 2 = 5 meters per second, every second.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+        "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
+        "quote": "the larger the mass (the inertia), the smaller the acceleration produced by a given force",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Why heavy and light things fall together",
+      "text": "This explains the answer you got right on the test. Weight is the pull of gravity on an object's mass. A ball with twice the mass is pulled twice as hard, but it is also twice as hard to accelerate. The two cancel.\n\nSo without air, everything near Earth's surface speeds up at the same rate, about 9.8 meters per second every second.\n\nWeight and mass are different things. On the moon your mass stays the same, but your weight drops because gravity there is weaker.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+        "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
+        "quote": "the net external force on a falling object is only the gravitational force",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+        "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
+        "quote": "Weight varies dramatically away from Earth’s surface",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Forces come in pairs",
+      "text": "Newton's third law: when you push on something, it pushes back on you just as hard, in the opposite direction.\n\nA swimmer pushes on the pool wall, and the wall pushes the swimmer away. Why don't the two forces cancel? They act on **different things**, one on the wall and one on the swimmer. Only forces on the same object can cancel each other.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+        "title": "4.4 Newton's Third Law of Motion - Physics | OpenStax",
+        "quote": "forces always occur in pairs, and one object cannot exert a force on another without experiencing the same strength force in return",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+        "title": "4.4 Newton's Third Law of Motion - Physics | OpenStax",
+        "quote": "they do not because they act on different systems",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "A net force changes motion. Steady motion doesn't need one.",
+     "Net force = mass × acceleration.",
+     "Without air, everything falls at the same rate because extra pull and extra mass cancel.",
+     "Force pairs are equal and opposite, but act on different objects."
+    ],
+    "practice": "Next time you're in a car, notice when you feel pushed or pulled. Each time, say whether the car was speeding up, slowing down or turning, and what was putting the force on you.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A car goes straight at a steady 60 mph. What is the net force on it?",
+      "options": [
+       "Backward, from the air",
+       "Zero",
+       "Forward, and growing",
+       "Forward, from the engine"
+      ],
+      "answer": 1,
+      "why": "Its velocity isn't changing, so the engine's push and the drag balance out exactly."
+     },
+     {
+      "question": "You push an empty cart, then push one with three times the mass just as hard. How does the second one accelerate?",
+      "options": [
+       "One ninth as much",
+       "Exactly the same",
+       "One third as much",
+       "Three times as much"
+      ],
+      "answer": 2,
+      "why": "With the same force, acceleration goes down by the same factor that mass goes up."
+     },
+     {
+      "question": "Which of these counts as acceleration in physics?",
+      "options": [
+       "A train going straight at a steady speed",
+       "A car rounding a curve at a steady speed",
+       "A puck gliding straight on perfect ice",
+       "A parked truck with its engine running"
+      ],
+      "answer": 1,
+      "why": "Turning changes the direction of motion, and velocity includes direction."
+     },
+     {
+      "question": "A swimmer pushes off a wall. Why don't the two equal forces cancel?",
+      "options": [
+       "They act on different objects",
+       "The wall's push is a little stronger",
+       "The swimmer's push comes first",
+       "Water takes away one of them"
+      ],
+      "answer": 0,
+      "why": "One force acts on the wall and the other on the swimmer. Only the wall's push affects how the swimmer moves."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Energy: the bookkeeping of the universe",
+   "goal": "Follow energy as it changes form, and explain why some of it always becomes less useful",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Work and energy",
+      "text": "In physics, **work** means using a force to move something over a distance in the direction of the force. **Energy** is the ability to do work.\n\nLifting a box is work. Holding it still over your head is not, however tired you get, because the box isn't moving.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+        "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics | OpenStax",
+        "quote": "energy can be defined as the ability to do work",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+        "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics | OpenStax",
+        "quote": "Work is application of force",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Moving energy and stored energy",
+      "text": "**Kinetic energy** is the energy of motion. It equals half the mass times the speed squared. The squared part is why you were right that doubling a car's speed quadruples its energy, and why stopping from high speed takes so much more road.\n\n**Potential energy** is stored energy. A roller coaster at the top of a hill has it because of its height.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+        "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics | OpenStax",
+        "quote": "Kinetic energy depends on the mass of an object and its velocity",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+        "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics | OpenStax",
+        "quote": "Gravitational potential energy is the stored energy an object has as a result of its position",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Energy changes form but the total stays the same",
+      "text": "As a roller coaster drops, stored energy turns into motion. Climbing the next hill turns motion back into stored energy.\n\nIn a **closed system**, where nothing gets in or out, the total never changes. This is the **law of conservation of energy**. A real coaster does slow down, but its energy isn't destroyed. Friction and air resistance turn some of it into heat.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+        "title": "9.2 Mechanical Energy and Conservation of Energy - Physics | OpenStax",
+        "quote": "in a closed system, total energy is conserved",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+        "title": "9.2 Mechanical Energy and Conservation of Energy - Physics | OpenStax",
+        "quote": "As the car descends the first slope, its PE is converted to KE",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Why you can't get it all back",
+      "text": "If energy is never destroyed, why do we run out of fuel? Because energy spreads out, and spread-out energy is harder to use. **Entropy** measures that spreading.\n\nThe **second law of thermodynamics** says total entropy never goes down on its own. Heat flows from hot to cold by itself, never the other way. A refrigerator can push heat backward, but only by using energy and raising the total entropy somewhere else. For the same reason, no engine can turn all its heat into work.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+        "title": "12.3 Second Law of Thermodynamics: Entropy - Physics | OpenStax",
+        "quote": "Entropy can be thought of as a measure of the dispersal of energy",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+        "title": "12.3 Second Law of Thermodynamics: Entropy - Physics | OpenStax",
+        "quote": "heat transfers energy spontaneously from higher- to lower-temperature objects, but never spontaneously in the reverse direction",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Energy is the ability to do work.",
+     "Kinetic energy grows with the square of speed.",
+     "In a closed system, energy changes form but the total stays the same.",
+     "Entropy rises overall, so some energy always ends up less useful."
+    ],
+    "practice": "Trace the energy in your last meal: where it came from before the food, and where it goes after you use it. See how many steps you can name in each direction.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A car goes from 20 to 60 mph. How does its kinetic energy change?",
+      "options": [
+       "It becomes three times as much",
+       "It becomes twice as much",
+       "It becomes six times as much",
+       "It becomes nine times as much"
+      ],
+      "answer": 3,
+      "why": "Speed tripled, and kinetic energy goes with speed squared: 3 × 3 = 9."
+     },
+     {
+      "question": "Where is a roller coaster's potential energy greatest?",
+      "options": [
+       "Where it is moving the fastest",
+       "Halfway down the first drop",
+       "At the top of the highest hill",
+       "At the bottom of the first drop"
+      ],
+      "answer": 2,
+      "why": "Gravitational potential energy depends on height. At the bottom, most of it has become motion."
+     },
+     {
+      "question": "You brake to a stop. What happened to the car's kinetic energy?",
+      "options": [
+       "It was destroyed by the brakes",
+       "It went back into the gas tank",
+       "It mostly became heat",
+       "It turned into extra mass"
+      ],
+      "answer": 2,
+      "why": "Friction in the brakes turns motion into heat, which spreads into the air."
+     },
+     {
+      "question": "A refrigerator moves heat from cold to hot. Why doesn't that break the second law?",
+      "options": [
+       "It destroys the heat it removes from food",
+       "It uses energy, and total entropy still rises",
+       "The law doesn't apply to sealed machines",
+       "Cold air holds more energy than warm air"
+      ],
+      "answer": 1,
+      "why": "Heat won't go that way on its own. Doing work can move it, and entropy rises more somewhere else."
+     }
+    ]
+   }
+  }
+ ],
+ "basedOn": [
+  {
+   "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
+   "title": "Physics, OpenStax and Texas Education Agency (CC BY 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "id": "ready-history",
+ "topic": "Ancient history: Greece, Rome and China",
+ "why": "",
+ "level": 2,
+ "title": "Ancient Greece, Rome and China",
+ "overview": "Three ancient worlds and one question they all faced: who should rule, and what gives them the right? BCE years count down, so 500 BCE comes before 400 BCE.",
+ "updated": 1,
+ "lessons": [
+  {
+   "title": "Greece: citizens, rivals and democracy",
+   "goal": "Compare Athens and Sparta, and explain how Athens gained and lost its power",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Many small states, two big rivals",
+      "text": "Ancient Greece wasn't one country. It was many independent city-states, each called a **polis**. Two stood out.\n\n**Sparta** was built around its army. Boys left home at seven for state training. Conquered people called **helots** were forced to farm the land, which freed Spartan men to be soldiers. It had two kings with limited power.\n\n**Athens** became the birthplace of democracy.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Athens was the birthplace of democracy, whereas Sparta was an oligarchy headed by two kings",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "At the age of seven, boys were separated from their families and raised by the state",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How Athenian democracy worked",
+      "text": "It grew step by step. In 594 BCE **Solon** canceled debts and banned selling Athenians into slavery over a loan. Near the end of that century **Cleisthenes** mixed people from different areas into new tribes, so they had to work together.\n\nIt was a **direct democracy**. Citizens voted on laws themselves instead of electing people to do it. Many posts were filled by lottery.\n\nBut only adult male citizens counted. Women, enslaved people and foreign residents were shut out.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Athens had developed a functioning direct democracy, which differs from modern republics in which citizens vote for representatives",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Women, enslaved people, and foreign residents could not participate",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "United against Persia",
+      "text": "The huge Persian Empire invaded twice. Athens won at **Marathon** in 490 BCE. Ten years later, most of the city-states joined together. A small, mostly Spartan force held the pass at **Thermopylae** long enough to buy time, and the Greek fleet destroyed the Persian ships at **Salamis**.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "most of the Greek city-states decided to unite as allies",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the allied Greek fleet led by Athens destroyed the Persian ships",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Then against each other",
+      "text": "After the wars, Athens led an alliance called the **Delian League**. Members paid for a shared fleet. Over time Athens treated them as subjects, and some of the money rebuilt its temples, including the **Parthenon**.\n\nSparta grew alarmed. The **Peloponnesian War** began in 431 BCE and ended in 404 BCE, when Athens surrendered. Fighting between the city-states went on for decades after that and left them all worn out.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the Delian League was no longer an alliance but an empire in which the subject city-states paid a steady flow of tribute",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "By 350 BCE, the Greek city-states were exhausted economically and politically after decades of constant warfare",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Greece was many city-states, not one country.",
+     "Athens had direct democracy, but only for adult male citizens.",
+     "The city-states united to beat Persia, then fought each other.",
+     "Athens turned an alliance into an empire, which helped bring on war with Sparta."
+    ],
+    "practice": "Imagine your town ran like Athens: every citizen could vote on each law, and many jobs were picked by lottery. Write down one thing that would get better and one that would get worse.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "How was Athenian democracy different from most democracies today?",
+      "options": [
+       "Every adult living there could vote",
+       "Citizens elected one leader for life",
+       "Citizens voted on laws themselves",
+       "Judges wrote laws without a vote"
+      ],
+      "answer": 2,
+      "why": "It was direct. Most countries today elect representatives to make laws."
+     },
+     {
+      "question": "What let Spartan men spend so much time as soldiers?",
+      "options": [
+       "Helots were forced to farm for them",
+       "Trade made them rich enough to retire",
+       "They hired farmers from other cities",
+       "Athens paid them to guard the seas"
+      ],
+      "answer": 0,
+      "why": "Helot labor supported the whole Spartan system."
+     },
+     {
+      "question": "Why did Sparta and its allies go to war with Athens in 431 BCE?",
+      "options": [
+       "Persia ordered them to attack Athens",
+       "Athens had given up its democracy",
+       "Athens's power had grown alarming",
+       "Athens refused to fight the Persians"
+      ],
+      "answer": 2,
+      "why": "Athens had become rich and powerful through the Delian League, and it moved against a Spartan ally."
+     },
+     {
+      "question": "What happened to the Delian League over time?",
+      "options": [
+       "It broke up right after Salamis",
+       "It became an Athenian empire",
+       "It merged with Sparta's alliance",
+       "It surrendered to the Persians"
+      ],
+      "answer": 1,
+      "why": "Members who tried to leave were forced back, and their payments became tribute."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Rome: from republic to emperor",
+   "goal": "Explain how the Roman Republic shared power and why it collapsed",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "A government without a king",
+      "text": "By tradition, the Romans threw out their last king in 509 BCE and set up a republic. The word comes from **res publica**, \"public thing.\"\n\nThe early stories, like Romulus and Remus founding the city, are legend, though some evidence fits parts of them. Historians think the Romans really did break from Etruscan rule around 500 BCE.\n\nPower was spread out. Assemblies elected officials every year, and the **Senate** controlled spending and foreign policy.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "signified that government happens in the open, for everyone to see",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the Senate decided how public money was to be spent and advised elected officials on their course of action",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Ordinary people push back",
+      "text": "At first only the **patricians**, the old elite, could hold office. The **plebeians**, everyone else, had one strong card: Rome needed them to fight, and they could refuse.\n\nThey won written laws, the **Twelve Tables**. They also won their own officials, called **tribunes**, who could stop a government action by saying **\"veto,\"** meaning \"I forbid.\"\n\nThe gains mostly helped plebeians who were already well off.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "plebeians could gain leverage with the patricians by refusing to fight until their demands were met",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "it gave well-off plebeians access to positions of power",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Winning an empire strained the republic",
+      "text": "Rome beat its great rival **Carthage** in the three **Punic Wars**, even after Hannibal marched elephants over the Alps. By 146 BCE nobody around the Mediterranean could challenge it.\n\nBut long wars pulled farmers off their land. Many lost their farms and moved to Rome with no work, while rich landowners ran big plantations with enslaved labor. The **Gracchi** brothers tried to help the poor with land and grain. Both died in clashes with the Senate.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "After 146 BCE, no power remained in the Mediterranean that could challenge Rome",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+        "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
+        "quote": "they increasingly looked to strong military leaders to address the problems",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Caesar, then Augustus",
+      "text": "Generals now had armies loyal to them personally. In 49 BCE **Julius Caesar** led his army across the **Rubicon** River toward Rome, which started a civil war. He won and was made dictator for life. Senators killed him in 44 BCE to save the Republic.\n\nIt didn't work. After more civil war, his heir Octavian came out on top and took the title **Augustus**. He kept the Senate and the old titles, but he held the real power. The Republic had become an empire.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-5-the-age-of-augustus",
+        "title": "6.5 The Age of Augustus - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the phrase “crossing the Rubicon” continues to mean “passing the point of no return.”",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-5-the-age-of-augustus",
+        "title": "6.5 The Age of Augustus - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Despite his claim that he had restored the Republic, he had in fact inaugurated the Empire",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "The Republic spread power among assemblies, elected officials and the Senate.",
+     "Plebeians won rights by refusing to fight.",
+     "Conquest made Rome powerful but left many of its farmers landless.",
+     "Augustus kept the look of a republic while ruling as emperor."
+    ],
+    "practice": "Augustus kept the old titles while changing who really had power. Think of a workplace, club or government where the official rules and the real power don't match.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What gave the plebeians power to bargain with the patricians?",
+      "options": [
+       "Rome needed them as soldiers",
+       "They controlled the Senate",
+       "Carthage was paying for their side",
+       "They owned most of the farmland"
+      ],
+      "answer": 0,
+      "why": "Refusing to fight while Rome was under threat got their demands met."
+     },
+     {
+      "question": "What could a tribune do?",
+      "options": [
+       "Choose who sat in the Senate",
+       "Command every Roman army",
+       "Serve as dictator for life",
+       "Block an action by saying \"veto\""
+      ],
+      "answer": 3,
+      "why": "The veto protected plebeians from harmful decisions."
+     },
+     {
+      "question": "How did Rome's wars weaken the Republic?",
+      "options": [
+       "Many small farmers lost their land",
+       "The Senate gave up its powers by choice",
+       "Carthage took over the city of Rome",
+       "Rome ran out of enemies to conquer"
+      ],
+      "answer": 0,
+      "why": "Landless, unhappy citizens turned to strong military leaders for help."
+     },
+     {
+      "question": "Why did Augustus keep the Senate and the old titles?",
+      "options": [
+       "Because he had no control of the army",
+       "To hand power back within a year",
+       "To look like the Republic still lived",
+       "Because the Senate had defeated him"
+      ],
+      "answer": 2,
+      "why": "Caesar was killed for looking like a king. Augustus kept the appearance of a republic."
+     }
+    ]
+   }
+  },
+  {
+   "title": "China: the right to rule",
+   "goal": "Explain the Mandate of Heaven, three rival ideas about order, and how China was first unified",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Heaven gives, and heaven takes away",
+      "text": "Around 1046 BCE the **Zhou** overthrew the **Shang** dynasty. A **dynasty** is a line of rulers from one family. The Zhou said the Shang had become cruel, so heaven had taken away their right to rule and passed it on.\n\nThis idea, the **Mandate of Heaven**, lasted for centuries. A ruler had to earn it by governing well. Floods, famine and rebellion were read as signs that heaven was withdrawing it.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "in order to govern, a ruling house must demonstrate morality and order to retain heaven’s favor",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "proof that the heavens had revoked the Shang’s right to rule",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Three answers to a violent age",
+      "text": "Zhou power slowly crumbled, ending in the **Warring States** period (475-256 BCE), when large armies fought for control. Thinkers argued about how to bring back order:\n\n- **Confucianism**: lead by good example. Respect family, duty and learning, and people will behave well.\n- **Daoism**: live in line with nature. The best rulers interfere least.\n- **Legalism**: people need clear, strict laws with rewards and punishments.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the best form of governance was a minimalist approach that avoided interfering in the lives of their subjects",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "governments drew power from a written legal code backed by an expansive system of rewards and punishments",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The first emperor",
+      "text": "The state of **Qin** chose Legalism. It promoted people more by merit than by birth and built a powerful army. In less than ten years its king beat the other states, and in 221 BCE he became **Shihuangdi**, \"first emperor.\"\n\nHe set one standard for writing, coins and law. He also ordered thousands of books destroyed. His workers joined older walls into an early Great Wall, though the famous walls you see in photos are mostly from the much later Ming dynasty. The **Terracotta Army** was made for his tomb.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the emperor standardized the writing system, coins, and the law throughout northern China",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "The walls commonly referred to as the Great Wall of China today are in fact Ming dynasty walls",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Harsh rule falls fast, but its system lasts",
+      "text": "The Qin collapsed soon after the emperor died in 210 BCE. Harsh laws had set off revolts. A commoner named **Liu Bang** won and founded the **Han** dynasty.\n\nThe Han lowered taxes but kept the Qin's central government and shared standards.\n\nBe careful with one famous story, that Shihuangdi buried hundreds of scholars alive. Much of what we know came from Han scholars, who had good reason to make the Qin look bad.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "provided the scaffolding for the Han’s greatness",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "questioning how much about his reign was distorted and exaggerated by the scholars of his successors",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "The Mandate of Heaven said rulers must govern well to keep their right to rule.",
+     "Confucians trusted example, Daoists trusted nature, Legalists trusted strict law.",
+     "The Qin unified China in 221 BCE with shared writing, coins and laws.",
+     "The Han softened Qin rule but kept its system."
+    ],
+    "practice": "You run a team where people keep breaking the rules. Write one sentence on what a Confucian, a Daoist and a Legalist would each tell you to do. Which would you pick?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A dynasty faces floods, famine and revolts. What would the Mandate of Heaven suggest?",
+      "options": [
+       "It must rule for longer",
+       "It has pleased heaven greatly",
+       "It is losing its right to rule",
+       "It should invade a neighbor"
+      ],
+      "answer": 2,
+      "why": "Disasters and unrest were read as heaven taking back its approval."
+     },
+     {
+      "question": "\"Set a good example and people will follow.\" Whose view is closest?",
+      "options": [
+       "Legalist",
+       "Confucian",
+       "Qin official",
+       "Daoist"
+      ],
+      "answer": 1,
+      "why": "Confucius taught that moral leaders create an orderly society. The Qin followed Legalism."
+     },
+     {
+      "question": "What did the first emperor standardize?",
+      "options": [
+       "Temples, art and festivals",
+       "Religion, music and food",
+       "Writing, coins and law",
+       "Family names and clothing"
+      ],
+      "answer": 2,
+      "why": "Shared standards helped tie the conquered states together."
+     },
+     {
+      "question": "Why should we be careful with stories about Shihuangdi's cruelty?",
+      "options": [
+       "They were all written during his own lifetime",
+       "He wrote most of them himself to scare rivals",
+       "Nobody in China could write at that time",
+       "Many came from the dynasty that replaced him"
+      ],
+      "answer": 3,
+      "why": "The Han gained from making the Qin look bad. Asking who wrote a source, and why, is a core history skill."
+     }
+    ]
+   }
+  }
+ ],
+ "basedOn": [
+  {
+   "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+   "title": "World History Volume 1, to 1500 | OpenStax (CC BY-NC-SA 4.0)"
+  }
+ ]
+}

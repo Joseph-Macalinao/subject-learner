@@ -202,7 +202,10 @@ function route() {
   scrollTo(0, 0);
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); });
-if (!data.starter) { // the ready-made subject, added once so deleting it sticks
-  try { const c = await (await fetch('starter.json?v=1')).json(); if (!courseOf(c.id)) data.courses.push(c); data.starter = true; save(); } catch { /* offline: try again next visit */ }
+// Ready-made subjects, each added once so deleting it sticks. New ones go at the end.
+const READY = ['starter', 'physics', 'psychology', 'history'];
+data.ready ??= data.starter ? ['starter'] : []; // data.starter: from when there was only one
+for (const name of READY.filter(n => !data.ready.includes(n))) {
+  try { const c = await (await fetch(`${name}.json?v=1`)).json(); if (!courseOf(c.id)) data.courses.push(c); data.ready.push(name); save(); } catch { /* offline: try again next visit */ }
 }
 route();

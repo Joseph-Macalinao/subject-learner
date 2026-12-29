@@ -28,7 +28,11 @@ assert.equal(costOf('claude-opus-5-6', { input_tokens: 1e6, output_tokens: 1e5, 
 assert.equal(nextLesson({ lessons: [{ score: { right: 0, of: 3 } }, {}] }), 1); assert.equal(nextLesson({ lessons: [{ score: {} }] }), -1);
 const c = (id, updated, n) => ({ id, updated, n, lessons: [] });
 assert.deepEqual(mergeCourses([c('a', 5, 1), c('b', 1, 1)], [c('a', 3, 2), c('b', 2, 2), c('d', 1, 2), { junk: 1 }]).map(x => x.id + x.n), ['a1', 'b2', 'd2']);
-// the ready-made subject
-const starter = JSON.parse(readFileSync(new URL('./starter.json', import.meta.url)));
-for (const l of starter.lessons) { assert.equal(goodQuestions(l.main.quiz).length, l.main.quiz.length); for (const s of l.main.sections) assert.ok(s.sources.length); }
+// the ready-made subjects
+const ids = ['starter', 'physics', 'psychology', 'history'].map(f => {
+  const s = JSON.parse(readFileSync(new URL(`./${f}.json`, import.meta.url)));
+  for (const l of s.lessons) { assert.ok(l.main.quiz.length); assert.equal(goodQuestions(l.main.quiz).length, l.main.quiz.length); for (const x of l.main.sections) assert.ok(x.sources.length && x.sources.every(y => y.checked && safeUrl(y.url))); }
+  return s.id;
+});
+assert.equal(new Set(ids).size, ids.length);
 console.log('all passed');

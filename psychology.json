@@ -1,0 +1,422 @@
+{
+ "id": "ready-psychology",
+ "topic": "Psychology: human behavior",
+ "why": "",
+ "level": 1,
+ "title": "Psychology: why people do what they do",
+ "overview": "How consequences shape habits, how the people around us change what we do, and how psychologists tell a real cause from a coincidence.",
+ "updated": 1,
+ "lessons": [
+  {
+   "title": "How consequences shape behavior",
+   "goal": "Tell reinforcement from punishment, and positive from negative",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Behavior follows its consequences",
+      "text": "If something you do turns out well, you're more likely to do it again. If it turns out badly, you're less likely to. Edward Thorndike called this the **law of effect**.\n\nB. F. Skinner built on it. Learning from the consequences of what you do is called **operant conditioning**.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "organisms learn to associate a behavior and its consequence",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "behaviors that are followed by consequences that are satisfying to the organism are more likely to be repeated",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Four words that don't mean what they sound like",
+      "text": "Here, positive and negative do **not** mean good and bad. Think of plus and minus signs:\n\n- **Positive**: something is added.\n- **Negative**: something is taken away.\n- **Reinforcement**: the behavior happens more.\n- **Punishment**: the behavior happens less.\n\nSo ask two questions. Was something added or taken away? Does the behavior go up or down?",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "positive means you are adding something, and negative means you are taking something away",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "Reinforcement means you are increasing a behavior, and punishment means you are decreasing a behavior",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The four combinations",
+      "text": "- **Positive reinforcement**: you get paid for a shift, so you keep showing up.\n- **Negative reinforcement**: the seatbelt alarm stops when you buckle up, so you buckle up more.\n- **Positive punishment**: a student is scolded for texting in class, so they text less.\n- **Negative punishment**: a child loses a favorite toy for misbehaving, so they misbehave less.\n\nThe seatbelt was the one on your starter test. A noise is **taken away**, and buckling up **increases**. That makes it negative reinforcement.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "The annoying sound stops when you exhibit the desired behavior, increasing the likelihood that you will buckle up in the future",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "reinforcement, even when it is negative, always increases a behavior",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "What works best",
+      "text": "Rewarding what you want usually beats punishing what you don't. Punishment can teach someone to fear the person giving it, and physical punishment is linked to more aggression in children.\n\nFor something hard, reward small steps along the way. This is called **shaping**. A child might be praised for putting away one toy, then five, then the whole room.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "The most effective way to teach a person or animal a new behavior is with positive reinforcement",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "in shaping, we reward successive approximations of a target behavior",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Consequences make a behavior more or less likely.",
+     "Positive means added. Negative means taken away.",
+     "Reinforcement increases a behavior. Punishment decreases it.",
+     "Rewarding small steps is a strong way to build a new behavior."
+    ],
+    "practice": "Pick a habit you have. Work out what keeps it going: do you gain something, or does something unpleasant go away? Then pick a habit you want and plan one small reward for the first step.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "You take a pain reliever, your headache goes away, and next time you reach for it sooner. What is this?",
+      "options": [
+       "Negative punishment",
+       "Positive reinforcement",
+       "Negative reinforcement",
+       "Positive punishment"
+      ],
+      "answer": 2,
+      "why": "The pain is taken away, and taking the medicine becomes more likely."
+     },
+     {
+      "question": "A teen breaks curfew, loses their phone for a week, and stops breaking curfew. What is this?",
+      "options": [
+       "Positive punishment",
+       "Positive reinforcement",
+       "Negative punishment",
+       "Negative reinforcement"
+      ],
+      "answer": 2,
+      "why": "Something pleasant is taken away, and the behavior goes down."
+     },
+     {
+      "question": "What does \"positive\" mean in operant conditioning?",
+      "options": [
+       "Something is added",
+       "Something good happens",
+       "The behavior improves",
+       "The person feels happy"
+      ],
+      "answer": 0,
+      "why": "It works like a plus sign. A scolding is \"positive\" too, because it is added."
+     },
+     {
+      "question": "You want to start running regularly. Which plan uses shaping?",
+      "options": [
+       "Read about running until you feel ready",
+       "Take away your TV time for each missed run",
+       "Reward yourself only after the first full 5K",
+       "Reward a 5-minute walk, then a jog, then a run"
+      ],
+      "answer": 3,
+      "why": "Shaping rewards small steps that get closer and closer to the goal."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Why we misjudge people",
+   "goal": "Spot the fundamental attribution error, and see how much situations and groups steer us",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Person or situation?",
+      "text": "Someone cuts you off in traffic. You might think \"what a jerk.\" That explains it by the **person**. Or you might think \"maybe it's an emergency.\" That explains it by the **situation**.\n\nWe lean toward the first. Blaming personality and underrating the situation is called the **fundamental attribution error**. \"Attribution\" just means the cause you give for something.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
+        "quote": "people tend to overemphasize internal factors as explanations",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
+        "quote": "underestimate the power of the situation on the behavior of others",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "We go easier on ourselves",
+      "text": "When you snap at someone, you know you slept badly. When someone else snaps, you only see the snapping. So we often explain other people by their character and ourselves by our circumstances. That is the **actor-observer bias**.\n\nHow strong all this is isn't settled. Some researchers think the fundamental attribution error has been overstated, and it seems to be weaker in cultures that focus more on the group than the individual.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
+        "quote": "attributing other people’s behavior to internal factors",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
+        "quote": "some researchers have suggested that the fundamental attribution error may not be as powerful as it is often portrayed",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Going along with the group",
+      "text": "In the 1950s, Solomon Asch asked people to match the lengths of lines. It was easy, but everyone else in the room was secretly working for him and gave the same wrong answer. About three in four people went along at least once.\n\nChanging what you do to match a group is **conformity**. Sometimes we do it to fit in. Other times we do it because we're unsure and think the group knows better. We conform more when we have to answer out loud, and less when we answer privately.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "76% of participants conformed to group pressure at least once by indicating the incorrect line",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "when responses are made privately (e.g., writing down the response), conformity is less likely",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Following orders",
+      "text": "Stanley Milgram told volunteers to give stronger and stronger electric shocks to another person. The shocks were fake, but the volunteers didn't know that. In his first study, 65% went all the way to the top.\n\nThe situation mattered a great deal. When the learner was in the same room, it fell to 40%. When orders came by phone, 23%. The setting changed, and so did what people were willing to do.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "65% of the participants continued the shock to the maximum voltage",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "When the researcher gave the orders by phone, the rate dropped to 23%",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "We tend to blame personality and overlook the situation.",
+     "We explain our own behavior by circumstances more than we do for others.",
+     "People conform to fit in, or because they think the group knows better.",
+     "Changing the situation can sharply change how many people obey."
+    ],
+    "practice": "The next time someone annoys you, come up with two situations that could explain it before you decide what kind of person they are.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A cashier is rude to you. Which thought is the fundamental attribution error?",
+      "options": [
+       "\"They're just a rude person\"",
+       "\"The line is long and they're rushed\"",
+       "\"Maybe they're near the end of a long shift\"",
+       "\"I wonder if something happened today\""
+      ],
+      "answer": 0,
+      "why": "It jumps to personality. The others all look for a cause in the situation."
+     },
+     {
+      "question": "You were late because of traffic, but your coworker was late because they're lazy. What is this?",
+      "options": [
+       "Obedience to authority",
+       "Negative reinforcement",
+       "Informational influence",
+       "Actor-observer bias"
+      ],
+      "answer": 3,
+      "why": "You explain yourself by the situation and the other person by their character."
+     },
+     {
+      "question": "What would most likely have lowered conformity in Asch's study?",
+      "options": [
+       "Having people answer out loud",
+       "Letting people write answers privately",
+       "Asking the volunteer to go last",
+       "Going from three to six in the majority"
+      ],
+      "answer": 1,
+      "why": "People conform less when others can't see their answer."
+     },
+     {
+      "question": "What do Milgram's different versions show best?",
+      "options": [
+       "Obedience is about the same everywhere",
+       "Only cruel people follow harmful orders",
+       "People refuse orders they disagree with",
+       "Obedience depends a lot on the situation"
+      ],
+      "answer": 3,
+      "why": "Small changes in the setup moved the result from 65% down to 23%."
+     }
+    ]
+   }
+  },
+  {
+   "title": "How psychologists know what causes what",
+   "goal": "Explain why a link between two things doesn't prove one causes the other",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "When two things move together",
+      "text": "A **correlation** means two things change together. Taller people tend to weigh more, so height and weight are correlated.\n\nIt can also run the other way. As hours of sleep go up, tiredness goes down. That is a **negative correlation**, and it is still a real link. No correlation would be something like sleep and shoe size.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "when two variables are correlated, it simply means that as one variable changes, so does the other",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "A negative correlation means that the variables move in opposite directions",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The hidden third thing",
+      "text": "On your starter test, ice cream sales and drownings rose together. They really are linked, but ice cream doesn't cause drowning. Hot weather sells ice cream **and** sends people swimming.\n\nThe textbook has the same puzzle with ice cream and crime, and the answer there is also temperature. A hidden factor that drives both is called a **confounding variable**.\n\nSo a correlation tells you two things are related. By itself, it can't tell you why.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "temperature is a confounding variable that could account for the relationship between the two variables",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "establishing the existence of a relationship tells us little about cause and effect",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How to find a cause: run an experiment",
+      "text": "Take two groups that are alike in every way you can manage. Change **one** thing for the first, the **experimental group**. Leave it alone for the second, the **control group**. If the results differ, that one change is the likely reason.\n\nExpectations can mess this up. People sometimes feel better just because they expect to, which is the **placebo effect**. In a **double-blind** study, neither the people taking part nor the researchers know who is in which group.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "The two groups are designed to be the same except for one difference",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "In a double-blind study, both the researchers and the participants are blind to group assignments",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Seeing links that aren't there",
+      "text": "Many people believe a full moon makes others act strangely. A review of nearly 40 studies found no such link.\n\nWhy does it feel true? Partly **confirmation bias**: we notice what fits our hunch and overlook what doesn't. You remember the wild night with a full moon, not the dozens of calm ones.",
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "the relationship between the moon and our behavior does not exist",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "ignoring evidence that would tell us our hunch is false; this is known as confirmation bias",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Correlation means two things change together, in the same or opposite directions.",
+     "A confounding variable can create a link where neither thing causes the other.",
+     "Experiments find causes by changing one thing and comparing groups.",
+     "Confirmation bias makes us see patterns that support what we already believe."
+    ],
+    "practice": "Find one headline this week that says something is \"linked to\" something else. Think of a third factor that could explain it.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Fires with more firefighters there tend to do more damage. What is the best explanation?",
+      "options": [
+       "Firefighters cause most of the damage",
+       "Damage makes firefighters less careful",
+       "Bigger fires bring both",
+       "There is no real link between them"
+      ],
+      "answer": 2,
+      "why": "Fire size is the confounding variable. The link is real, but one doesn't cause the other."
+     },
+     {
+      "question": "More exercise goes with lower stress in a survey. What can you say for sure?",
+      "options": [
+       "Low stress leads to exercise",
+       "The two are related",
+       "Exercise lowers stress",
+       "They aren't really connected"
+      ],
+      "answer": 1,
+      "why": "Either could cause the other, or something like free time could affect both. A survey alone can't tell."
+     },
+     {
+      "question": "What is the control group in an experiment?",
+      "options": [
+       "The people who run the experiment",
+       "The group that doesn't get the change",
+       "The people who drop out partway",
+       "The group that gets the new treatment"
+      ],
+      "answer": 1,
+      "why": "It shows what happens without the change, so you have something to compare against."
+     },
+     {
+      "question": "You believe a coworker is always late, so you notice it each time and forget the on-time days. What is this?",
+      "options": [
+       "Confirmation bias",
+       "A negative correlation",
+       "A double-blind study",
+       "The placebo effect"
+      ],
+      "answer": 0,
+      "why": "You keep the evidence that fits and lose the evidence that doesn't."
+     }
+    ]
+   }
+  }
+ ],
+ "basedOn": [
+  {
+   "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+   "title": "Psychology 2e | OpenStax (CC BY-NC-SA 4.0)"
+  }
+ ]
+}
