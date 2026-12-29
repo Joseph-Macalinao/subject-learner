@@ -120,7 +120,7 @@ ${about(c)}
 Path: ${c.lessons.map((x, i) => `${i + 1}. ${x.title}`).join(' | ')}
 This lesson: ${l.title}
 Goal: ${l.goal}
-${l.deeperThan ? `They finished "${l.deeperThan}" and asked to go deeper. Go a clear step beyond it. It covered: ${l.covered.join('; ')}\n` : ''}${missed.length ? `Quiz questions they recently missed, worth reinforcing if they fit: ${missed.join(' | ')}\n` : ''}
+${l.deeperThan ? `They finished "${l.deeperThan}" and asked to go deeper. Go a clear step beyond it. It covered: ${(l.covered ?? []).join('; ')}\n` : ''}${missed.length ? `Quiz questions they recently missed, worth reinforcing if they fit: ${missed.join(' | ')}\n` : ''}
 Search the trusted sites, open the 2 to 4 best pages, then write 3 to 5 sections a person can read in about 10 minutes. Give every section at least one source with an exact quote that backs its main claim. Add 3 to 5 key points, one practice idea and 4 to 5 quiz questions answerable from the lesson.`, opts, simpler ? 0 : 3, 4);
   return cleanLesson(out, pages);
 }

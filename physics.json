@@ -1005,6 +1005,472 @@
    }
   },
   {
+   "deeperThan": "Forces: why things speed up",
+   "title": "Deeper: Forces: why things speed up",
+   "goal": "Use friction, turning, gravity and momentum to explain braking, orbits and airbags",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Friction pushes back",
+      "text": "Forces rarely work alone. **Friction** resists surfaces sliding past each other. It comes in two kinds:\n\n- **Static friction** holds something still. It matches your push, up to a limit.\n- **Kinetic friction** acts once it is sliding. It is usually weaker.\n\nThat is why a heavy crate takes a big shove to start, then gets easier. A 100 kilogram crate might need about 440 newtons to get going, but only about 290 to keep moving. Friction isn't the enemy, though. Without it you couldn't walk.",
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "How much the grip varies (static friction)",
+        "unit": "",
+        "rows": [
+         [
+          "Rubber on dry concrete",
+          "1.0"
+         ],
+         [
+          "Rubber on wet concrete",
+          "0.7"
+         ],
+         [
+          "Wood on wood",
+          "0.5"
+         ],
+         [
+          "Waxed wood on wet snow",
+          "0.14"
+         ],
+         [
+          "Your joints, with their natural fluid",
+          "0.016"
+         ]
+        ],
+        "note": "This number is μ, the coefficient of friction. Bigger means more grip. From Table 5.2 on the source page."
+       },
+       {
+        "kind": "equation",
+        "title": "Static friction",
+        "text": "f_{s} ≤ μ_{s} N",
+        "rows": [
+         [
+          "f_{s}",
+          "static friction, in newtons"
+         ],
+         [
+          "μ_{s}",
+          "grip between the two surfaces when still"
+         ],
+         [
+          "N",
+          "how hard the surface pushes back up, in newtons"
+         ]
+        ],
+        "note": "The ≤ means \"at most.\" It can be anything up to that limit."
+       },
+       {
+        "kind": "equation",
+        "title": "Kinetic friction",
+        "text": "f_{k} = μ_{k} N",
+        "rows": [
+         [
+          "f_{k}",
+          "kinetic friction, in newtons"
+         ],
+         [
+          "μ_{k}",
+          "grip between the two surfaces when sliding"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "guess",
+        "text": "That crate needs 440 N to start sliding. You push with 300 N and it doesn't move. How big is the friction?",
+        "rows": [
+         [
+          "300 N. Static friction only pushes back as hard as you do, until it reaches its limit."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/5-4-inclined-planes",
+        "title": "5.4 Inclined Planes - Physics | OpenStax",
+        "quote": "the kinetic friction force is less than the static friction force",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/5-4-inclined-planes",
+        "title": "5.4 Inclined Planes - Physics | OpenStax",
+        "quote": "Static friction is a responsive force that increases to be equal and opposite to whatever force is exerted, up to its maximum limit",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Turning takes a force too",
+      "text": "A car going around a bend at a steady speed is still accelerating, because its direction keeps changing. So something has to push it, and that push points toward the **center** of the curve. For a car, it comes from friction between the tires and the road.\n\nWhat about the feeling of being thrown outward? Nothing is pushing you out. Your body is trying to keep going straight while the car turns underneath you.\n\nSpeed matters most here. Take the same bend twice as fast and you need **four times** the force.",
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Force needed to turn",
+        "text": "F_{c} = {m v^{2}}/{r}",
+        "rows": [
+         [
+          "F_{c}",
+          "force toward the center, in newtons"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "v",
+          "speed, in meters per second"
+         ],
+         [
+          "r",
+          "radius of the curve, in meters"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "line",
+        "title": "Grip a 1,000 kg car needs on a bend",
+        "xUnit": "meters per second",
+        "unit": " N",
+        "rows": [
+         [
+          "0",
+          "0"
+         ],
+         [
+          "5",
+          "250"
+         ],
+         [
+          "10",
+          "1000"
+         ],
+         [
+          "15",
+          "2250"
+         ],
+         [
+          "20",
+          "4000"
+         ],
+         [
+          "25",
+          "6250"
+         ],
+         [
+          "30",
+          "9000"
+         ]
+        ],
+        "note": "Calculated from the equation above for a bend with a 100 meter radius. 30 m/s is about 67 mph."
+       },
+       {
+        "kind": "guess",
+        "text": "You swing a ball in a circle on a string and the string snaps. Which way does the ball go?",
+        "rows": [
+         [
+          "Straight ahead, in the direction it was moving at that moment. It doesn't fly directly outward, because nothing was ever pushing it out."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion",
+        "title": "6.2 Uniform Circular Motion - Physics | OpenStax",
+        "quote": "an object undergoing uniform circular motion is always accelerating, even though the magnitude of its velocity is constant",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion",
+        "title": "6.2 Uniform Circular Motion - Physics | OpenStax",
+        "quote": "This isn’t an actual force that is acting on you",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion",
+        "title": "6.2 Uniform Circular Motion - Physics | OpenStax",
+        "quote": "the acceleration is four times greater when you take a curve at 100 km/h than at 50 km/h",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "An orbit is falling and missing",
+      "text": "Newton saw that the force pulling an apple down is the same one that holds the moon in its path. Every object attracts every other object. The pull depends on just two things: their masses and the distance between them.\n\nThe moon is falling toward Earth all the time. But it also moves sideways fast enough that it keeps missing. Gravity is the center-pointing force that bends its path into an orbit.\n\nThis also clears up a common mix-up. Astronauts in orbit don't float because gravity is gone. About 400 kilometers up, it is still roughly 90 percent as strong as on the ground. They float because they and their ship are falling together.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "The International Space Station above the blue curve of Earth",
+        "note": "The space station is falling around Earth the whole time.",
+        "src": "img/iss.jpg",
+        "credit": "NASA/Crew of STS-132",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "Newton's law of gravitation",
+        "text": "F = G {m M}/{r^{2}}",
+        "rows": [
+         [
+          "G",
+          "the gravitational constant, 6.67 × 10⁻¹¹ N·m²/kg²"
+         ],
+         [
+          "m, M",
+          "the two masses, in kilograms"
+         ],
+         [
+          "r",
+          "distance between their centers, in meters"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "line",
+        "title": "Earth's pull fades with distance",
+        "xUnit": "Earth radii from the center",
+        "unit": " m/s²",
+        "rows": [
+         [
+          "1",
+          "9.80"
+         ],
+         [
+          "1.5",
+          "4.36"
+         ],
+         [
+          "2",
+          "2.45"
+         ],
+         [
+          "2.5",
+          "1.57"
+         ],
+         [
+          "3",
+          "1.09"
+         ],
+         [
+          "4",
+          "0.61"
+         ],
+         [
+          "5",
+          "0.39"
+         ],
+         [
+          "6",
+          "0.27"
+         ]
+        ],
+        "note": "Calculated from the law above. 1 is standing on the surface."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
+        "title": "7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity - Physics | OpenStax",
+        "quote": "it depends only on the masses involved and the distance between them",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
+        "title": "7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity - Physics | OpenStax",
+        "quote": "show that it could explain both falling bodies and astronomical motions",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion",
+        "title": "6.2 Uniform Circular Motion - Physics | OpenStax",
+        "quote": "the force of Earth’s gravity on the Moon",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Momentum and how to survive a crash",
+      "text": "**Momentum** is mass times velocity. It tells you how hard something is to stop. In the textbook's example, a 110 kilogram football player jogging at 8 meters per second has about 86 times the momentum of a thrown football.\n\nTo stop, you have to lose all your momentum. You can lose it quickly with a huge force, or slowly with a gentler one. The total change is the same either way.\n\nAirbags, crumple zones and bending your knees when you land all use the same trick: they stretch out the time.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Inflated airbags in front of both front seats of a car",
+        "note": "An airbag doesn't change how much momentum you lose. It gives you more time to lose it.",
+        "src": "img/airbag.jpg",
+        "credit": "Janipewter",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Peugeot_306_airbags_deployed.jpg"
+       },
+       {
+        "kind": "play",
+        "title": "Try it: how long does the stop take?",
+        "text": "crash"
+       },
+       {
+        "kind": "equation",
+        "title": "Momentum",
+        "text": "p = m v",
+        "rows": [
+         [
+          "p",
+          "momentum, in kg·m/s"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "v",
+          "velocity, in meters per second"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "equation",
+        "title": "Force and momentum",
+        "text": "F = {Δp}/{Δt}",
+        "rows": [
+         [
+          "Δp",
+          "how much the momentum changes"
+         ],
+         [
+          "Δt",
+          "how long the change takes, in seconds"
+         ]
+        ],
+        "note": "This is Newton's second law again, closer to the way he first wrote it."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse",
+        "title": "8.1 Linear Momentum, Force, and Impulse - Physics | OpenStax",
+        "quote": "the force that brings the occupant to a stop will be much less if it acts over a larger time",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse",
+        "title": "8.1 Linear Momentum, Force, and Impulse - Physics | OpenStax",
+        "quote": "the momentum of the player is about 86 times greater than the momentum of the football",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Momentum never disappears",
+      "text": "When two things collide, one gains exactly as much momentum as the other loses. That follows from force pairs: equal pushes, opposite directions, for the same length of time.\n\nSo if nothing outside pushes on the group, the **total** stays the same. This holds for car crashes, explosions and rockets.\n\nIt even holds when it doesn't look like it. Run into a goalpost and you bounce back, while the whole Earth recoils the other way. Earth is so massive that nobody could notice.",
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Conservation of momentum",
+        "text": "p_{1} + p_{2} = p′_{1} + p′_{2}",
+        "rows": [
+         [
+          "p",
+          "momentum before the collision"
+         ],
+         [
+          "p′",
+          "momentum after it (\"p prime\")"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Two skaters stand still, then push off each other. One is 50 kg and leaves at 4 m/s. The other is 100 kg. How fast do they go?",
+        "rows": [
+         [
+          "2 m/s the other way. The total started at zero and has to stay zero: 50 × 4 = 200 one way, and 100 × 2 = 200 the other."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum",
+        "title": "8.2 Conservation of Momentum - Physics | OpenStax",
+        "quote": "for an isolated system with any number of objects in it, the total momentum is conserved",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum",
+        "title": "8.2 Conservation of Momentum - Physics | OpenStax",
+        "quote": "Earth also recoils—conserving momentum",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Static friction matches your push up to a limit. Sliding friction is usually weaker.",
+     "Turning needs a force toward the center, and twice the speed needs four times the force.",
+     "Objects in orbit are falling, but moving sideways fast enough to keep missing.",
+     "Stretching out the time of a stop cuts the force. Total momentum in a collision stays the same."
+    ],
+    "practice": "Next time you ride in a car, notice one gentle turn and one gentle stop. For each, say what is pushing the car and which way the push points. Then explain why you lean the way you do.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "You take the same curve at 60 mph that you usually take at 30. How much more grip do the tires need?",
+      "options": [
+       "The same amount",
+       "Four times as much",
+       "Half as much",
+       "Twice as much"
+      ],
+      "answer": 1,
+      "why": "The force depends on speed squared, and two squared is four."
+     },
+     {
+      "question": "Why do astronauts float inside the space station?",
+      "options": [
+       "There is no gravity that far from Earth",
+       "The station spins to cancel out gravity",
+       "Air pressure inside holds them up",
+       "They and the station are falling together"
+      ],
+      "answer": 3,
+      "why": "Gravity up there is still about 90 percent as strong as at the surface."
+     },
+     {
+      "question": "How does an airbag protect you?",
+      "options": [
+       "It reduces your mass in the crash",
+       "It pushes you back into the seat",
+       "It lowers your total momentum change",
+       "It makes the stop take longer"
+      ],
+      "answer": 3,
+      "why": "You lose the same momentum either way. More time means less force."
+     },
+     {
+      "question": "Why is a heavy box easier to keep sliding than to start sliding?",
+      "options": [
+       "Friction disappears as soon as it moves",
+       "The box gets lighter once it is moving",
+       "Sliding friction is weaker than static friction",
+       "Gravity starts to help it along the floor"
+      ],
+      "answer": 2,
+      "why": "Friction is still there once it moves, just less of it."
+     }
+    ]
+   }
+  },
+  {
    "title": "Energy: the bookkeeping of the universe",
    "goal": "Follow energy as it changes form, and explain why some of it always becomes less useful",
    "minutes": 12,
@@ -1330,6 +1796,412 @@
      }
     ]
    }
+  },
+  {
+   "deeperThan": "Energy: the bookkeeping of the universe",
+   "title": "Deeper: Energy: the bookkeeping of the universe",
+   "goal": "Explain what machines trade, how heat moves, why engines waste energy and what E = mc² means",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Machines trade force for distance",
+      "text": "A ramp, a crowbar and a pulley all make a job feel easier. None of them give you free energy. They let you push with **less force over a longer distance**, and the work comes out the same.\n\nThe number of times a machine multiplies your force is its **mechanical advantage**. A crowbar with a long handle and a short tip can have a large one. With pulleys, just count the ropes holding up the load.\n\nReal machines do a little worse than the math says, because friction turns some of your work into heat.",
+      "visuals": [
+       {
+        "kind": "play",
+        "title": "Try it: lift a 400 N rock with a lever",
+        "text": "lever"
+       },
+       {
+        "kind": "equation",
+        "title": "Mechanical advantage",
+        "text": "IMA = {F_{r}}/{F_{e}} = {d_{e}}/{d_{r}}",
+        "rows": [
+         [
+          "IMA",
+          "ideal mechanical advantage (no friction)"
+         ],
+         [
+          "F_{r}, F_{e}",
+          "force on the load, and force you use"
+         ],
+         [
+          "d_{e}, d_{r}",
+          "distance you push, and distance the load moves"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "table",
+        "title": "Simple machines around you",
+        "rows": [
+         [
+          "Machine",
+          "Where you see it"
+         ],
+         [
+          "Lever",
+          "Crowbar, wheelbarrow"
+         ],
+         [
+          "Ramp",
+          "Wheelchair ramp, sloping road"
+         ],
+         [
+          "Wedge",
+          "Knife, axe"
+         ],
+         [
+          "Screw",
+          "Wood screw"
+         ],
+         [
+          "Wheel and axle",
+          "Anything you crank"
+         ],
+         [
+          "Pulley",
+          "Flagpole, crane"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+        "title": "9.3 Simple Machines - Physics | OpenStax",
+        "quote": "they do not decrease the amount of work you have to do",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+        "title": "9.3 Simple Machines - Physics | OpenStax",
+        "quote": "Simply count the number of ropes supporting the load",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+        "title": "9.3 Simple Machines - Physics | OpenStax",
+        "quote": "some of the applied work always ends up as wasted heat due to friction between moving parts",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Temperature isn't the same as heat",
+      "text": "**Temperature** tells you how fast the tiny particles in something are moving, on average. **Heat** is energy passing from a hotter thing to a colder one.\n\nThe same heat doesn't warm everything equally. Water is stubborn. It takes about five times as much heat to warm a kilogram of water by one degree as a kilogram of glass. That number is called **specific heat**.\n\nIt works in both directions. Water is slow to warm up and slow to cool down, which is why a pond freezes later than the field next to it.",
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "Heat needed to warm 1 kg by 1 °C",
+        "unit": " J",
+        "rows": [
+         [
+          "Water",
+          "4186"
+         ],
+         [
+          "Human body",
+          "3500"
+         ],
+         [
+          "Aluminum",
+          "900"
+         ],
+         [
+          "Glass",
+          "840"
+         ],
+         [
+          "Copper",
+          "387"
+         ],
+         [
+          "Gold",
+          "129"
+         ]
+        ],
+        "note": "Specific heats from Table 11.2 on the source page."
+       },
+       {
+        "kind": "equation",
+        "title": "Heat and temperature change",
+        "text": "Q = m c ΔT",
+        "rows": [
+         [
+          "Q",
+          "heat, in joules"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "c",
+          "specific heat of the material"
+         ],
+         [
+          "ΔT",
+          "change in temperature, in °C"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "guess",
+        "text": "At noon on a sunny beach, the sand burns your feet but the sea is cool. Both got the same sunshine. Why?",
+        "rows": [
+         [
+          "Water has a much higher specific heat, so the same energy raises its temperature far less."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+        "title": "11.2 Heat, Specific Heat, and Heat Transfer - Physics | OpenStax",
+        "quote": "it takes five times as much heat to raise the temperature of 1 kg of water than to raise the temperature of 1 kg of glass",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+        "title": "11.2 Heat, Specific Heat, and Heat Transfer - Physics | OpenStax",
+        "quote": "The field will reach 0 °C first because of soil’s lower specific heat",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Heat has three ways to travel",
+      "text": "Heat always flows from hot to cold, in one of three ways:\n\n- **Conduction**: through direct contact. A pan on a stove.\n- **Convection**: carried by a moving liquid or gas. Hot air rising.\n- **Radiation**: carried by light, including infrared light you can't see. It needs nothing in between, so it is how the sun's heat reaches us.\n\nYour skin is a poor thermometer. It mostly notices how fast heat is **leaving** you.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "A campfire uses all three",
+        "rows": [
+         [
+          "Way",
+          "At the fire"
+         ],
+         [
+          "Conduction",
+          "A metal poker gets hot along its length"
+         ],
+         [
+          "Convection",
+          "Hot air and smoke rise"
+         ],
+         [
+          "Radiation",
+          "Your face feels warm from across the fire"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "In bare feet, a tile floor feels colder than the carpet beside it. Which one has the lower temperature?",
+        "rows": [
+         [
+          "Neither. They are in the same room at the same temperature. Tile just pulls heat out of your foot faster."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+        "title": "11.2 Heat, Specific Heat, and Heat Transfer - Physics | OpenStax",
+        "quote": "The tile material removes heat from your skin at a greater rate than the carpeting, which makes it feel colder",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+        "title": "11.2 Heat, Specific Heat, and Heat Transfer - Physics | OpenStax",
+        "quote": "Convection is heat transfer by the movement of a fluid",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+        "title": "11.2 Heat, Specific Heat, and Heat Transfer - Physics | OpenStax",
+        "quote": "Radiation is the only method of heat transfer where no medium is required",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Why every engine wastes heat",
+      "text": "A **heat engine** turns heat into motion. Car engines, jet engines and steam turbines all work this way. Heat flows from something hot to something cold, and the engine skims off part of it as work.\n\nOnly part. The second law of thermodynamics says some heat must always be dumped at the cold end. The textbook's coal power station turns about 41 percent of its heat into useful work.\n\nRun the idea backward and you get a refrigerator or a **heat pump**. It spends a little energy to move a lot of heat. A heat pump can deliver at least twice as much energy as it uses, because it is moving heat instead of making it.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Blue streamlined steam locomotive parked outside a museum",
+        "note": "Mallard, a record-setting steam locomotive. Steam engines are heat engines, and much of their heat goes up the chimney.",
+        "src": "img/steam.jpg",
+        "credit": "PTG Dudva",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "Efficiency of an engine",
+        "text": "Eff = {W}/{Q_{h}}",
+        "rows": [
+         [
+          "Eff",
+          "efficiency, where 1 would be perfect"
+         ],
+         [
+          "W",
+          "useful work you get out, in joules"
+         ],
+         [
+          "Q_{h}",
+          "heat taken from the hot side, in joules"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "bars",
+        "title": "Where a coal station's heat goes",
+        "unit": "%",
+        "rows": [
+         [
+          "Useful work",
+          "41"
+         ],
+         [
+          "Dumped as heat",
+          "59"
+         ]
+        ],
+        "note": "From the worked example on the source page, rounded."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators",
+        "title": "12.4 Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators - Physics | OpenStax",
+        "quote": "heat engines cannot have perfect conversion of heat into work",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators",
+        "title": "12.4 Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators - Physics | OpenStax",
+        "quote": "at least twice as much energy is transferred to the heated space as is used to run the heat pump",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Mass is energy too",
+      "text": "Einstein added one more entry to the books: mass itself is a form of energy. That is what **E = mc²** says. Because c² is an enormous number, a tiny amount of mass is worth a huge amount of energy.\n\nThis is what powers the sun. Reactions in its core turn a little mass into energy, which reaches us as sunlight. Nuclear power stations do it on a much smaller scale.\n\nSo the bookkeeping still balances. You just have to count mass as part of the total.",
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Rest energy",
+        "text": "E_{0} = m c^{2}",
+        "rows": [
+         [
+          "E_{0}",
+          "energy of an object at rest, in joules"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "c",
+          "the speed of light, about 300,000,000 m/s"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Guess how much energy is in one gram of mass, about the weight of a paper clip.",
+        "rows": [
+         [
+          "About 90 trillion joules: 0.001 kg × (300,000,000)². That is close to what the coal station above delivers in a whole day."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
+        "title": "10.2 Consequences of Special Relativity - Physics | OpenStax",
+        "quote": "the source of the energy is the conversion of a small amount of mass into a large amount of energy",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
+        "title": "10.2 Consequences of Special Relativity - Physics | OpenStax",
+        "quote": "Most of this energy is generated by nuclear reactions in the sun",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Machines don't save work. They trade less force for more distance.",
+     "Heat is energy on the move. Temperature is how fast particles are moving on average.",
+     "Heat travels by conduction, convection and radiation, always from hot to cold.",
+     "No engine turns all its heat into work, and mass counts as energy: E = mc²."
+    ],
+    "practice": "Walk through your kitchen and find one example each of conduction, convection and radiation. Then find one simple machine, and say what it trades.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "A ramp lets you use one third of the force to raise a box. What is the catch, ignoring friction?",
+      "options": [
+       "You do three times the work",
+       "The box gets three times heavier",
+       "You push it three times as far",
+       "The box ends up a third as high"
+      ],
+      "answer": 2,
+      "why": "Force times distance stays the same, so less force means more distance."
+     },
+     {
+      "question": "A metal bench and a wooden bench have sat outside all night. Why does the metal feel colder?",
+      "options": [
+       "It draws heat from you faster",
+       "Its temperature is lower",
+       "Wood makes its own heat",
+       "Metal gives off cold"
+      ],
+      "answer": 0,
+      "why": "They are at the same temperature. Your skin notices how fast it loses heat."
+     },
+     {
+      "question": "How does the sun's heat get to Earth?",
+      "options": [
+       "All three equally",
+       "Radiation",
+       "Convection",
+       "Conduction"
+      ],
+      "answer": 1,
+      "why": "Space is almost empty, and radiation is the only way that needs nothing in between."
+     },
+     {
+      "question": "Someone sells an engine that turns 100 percent of its heat into work. What should you think?",
+      "options": [
+       "It would work if friction were removed",
+       "It is possible, but only in very cold weather",
+       "It is just a heat pump running backward",
+       "It breaks the second law of thermodynamics"
+      ],
+      "answer": 3,
+      "why": "Even a frictionless engine has to dump some heat at the cold end."
+     }
+    ]
+   }
   }
  ],
  "basedOn": [
@@ -1338,6 +2210,6 @@
    "title": "Physics, OpenStax and Texas Education Agency (CC BY 4.0)"
   }
  ],
- "rev": 3,
+ "rev": 4,
  "cover": "img/launch.jpg"
 }

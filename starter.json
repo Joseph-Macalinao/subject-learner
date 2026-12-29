@@ -179,6 +179,257 @@
    }
   },
   {
+   "deeperThan": "How something gets into your memory",
+   "title": "Deeper: How something gets into your memory",
+   "goal": "Name the kinds of long-term memory, the brain parts behind them, and three ways to get a memory back",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "You have more than one kind of memory",
+      "text": "Long-term memory isn't one big box. It has two main parts.\n\n**Explicit memory** is what you can put into words. It includes **episodic** memories, things that happened to you, and **semantic** memories, facts you know.\n\n**Implicit memory** shows up in what you do. Riding a bike is an example, and that kind is called **procedural** memory. You can do it without being able to explain how.\n\nThis matters for learning. Reading about a skill builds one kind of memory. Practicing it builds another.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Sort your own memories",
+        "rows": [
+         [
+          "Kind",
+          "Example"
+         ],
+         [
+          "Episodic",
+          "Your last birthday"
+         ],
+         [
+          "Semantic",
+          "Paris is the capital of France"
+         ],
+         [
+          "Procedural",
+          "Tying your shoes"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Try to explain in words exactly how you keep your balance on a bike. Why is it so hard?",
+        "rows": [
+         [
+          "That knowledge is procedural. Your body has it, but it was never stored as words."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Explicit memories are those we consciously try to remember, recall, and report",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "it is the memory for skilled actions, such as brushing your teeth, riding a bicycle, or driving a car",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The man who couldn't make new memories",
+      "text": "A patient known as **H. M.** had parts of his brain removed to stop his seizures, including both **hippocampi**. Afterward he could remember his past, but he couldn't form new memories of facts or events. He would read the same magazine again and again, and it was always new to him.\n\nBut when he did the same puzzle several days in a row, he got faster, while having no memory of ever seeing it.\n\nThat taught scientists two things. The hippocampus helps turn new experiences into lasting memories, and skills are stored some other way.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Who does what in the brain",
+        "rows": [
+         [
+          "Part",
+          "Main job in memory"
+         ],
+         [
+          "Hippocampus",
+          "New facts and events"
+         ],
+         [
+          "Cerebellum",
+          "Skills, like playing the piano"
+         ],
+         [
+          "Amygdala",
+          "Emotion, especially fear"
+         ],
+         [
+          "Prefrontal cortex",
+          "Working with meaning"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Could someone like H. M. learn to play a new song on the piano?",
+        "rows": [
+         [
+          "Probably, with practice. His skill memory still worked. But each day he might insist he had never played it."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "his speed at solving it became faster each day",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory",
+        "title": "8.2 Parts of the Brain Involved with Memory - Psychology 2e | OpenStax",
+        "quote": "He lost the ability to form new memories, yet he could still remember information and events that had occurred prior to the surgery",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Strong feelings make strong memories, but not perfect ones",
+      "text": "Big emotional events stick. Ten years after the 9/11 attacks, 97 percent of Americans who were at least 8 at the time said they could remember the moment they heard. A memory like that is called a **flashbulb memory**.\n\nIt feels like a photo. It isn't. Your brain stores the pieces in different places and puts them back together each time you remember, and each time a mistake can slip in. People can be very sure of a detail and still be wrong.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Remembering is rebuilding",
+        "rows": [
+         [
+          "Something happens"
+         ],
+         [
+          "The pieces are stored apart",
+          "Sights, sounds, feelings"
+         ],
+         [
+          "You remember it",
+          "The brain puts the pieces together"
+         ],
+         [
+          "Small errors can slip in"
+         ]
+        ],
+        "text": ""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory",
+        "title": "8.2 Parts of the Brain Involved with Memory - Psychology 2e | OpenStax",
+        "quote": "Memory is not like a video recording",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory",
+        "title": "8.2 Parts of the Brain Involved with Memory - Psychology 2e | OpenStax",
+        "quote": "97% can recall the moment they learned of this event, even a decade after it happened",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Three ways to get it back",
+      "text": "- **Recall**: you pull it out with no hints. An essay question.\n- **Recognition**: you spot it when you see it. A multiple-choice question.\n- **Relearning**: you pick it up again faster than the first time.\n\nRecognition is easier, and that can fool you. When you reread your notes, everything looks familiar, so you feel ready. Then the page is gone and you can't recall it. Test yourself with the book closed.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Same fact, three tests",
+        "rows": [
+         [
+          "Way",
+          "What it looks like"
+         ],
+         [
+          "Recall",
+          "What is the capital of Australia?"
+         ],
+         [
+          "Recognition",
+          "Is it Sydney, Canberra or Perth?"
+         ],
+         [
+          "Relearning",
+          "You learned it years ago, and one look brings it back"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You haven't used your school Spanish in years and think it is all gone. Is it?",
+        "rows": [
+         [
+          "Probably not. If you study again it will likely come back faster than the first time. That is relearning."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "it means you can access information without cues",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
+        "quote": "Recognition happens when you identify information that you have previously learned after encountering it again",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Explicit memory can be put into words. Implicit memory shows in what you do.",
+     "The hippocampus helps make new memories of facts and events. Skills are stored differently.",
+     "Vivid memories can still be wrong, because the brain rebuilds them each time.",
+     "Recognizing something is easier than recalling it, so test yourself without looking."
+    ],
+    "practice": "Close this page and say out loud the four brain parts and what each does. Then check. Which ones did you only recognize, and which could you recall?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Knowing how to type without looking is which kind of memory?",
+      "options": [
+       "Episodic",
+       "Semantic",
+       "Procedural",
+       "Flashbulb"
+      ],
+      "answer": 2,
+      "why": "It is a skill you do, not a fact or an event."
+     },
+     {
+      "question": "What did H. M.'s case show?",
+      "options": [
+       "Skills and facts are stored differently",
+       "Puzzles can repair the hippocampus",
+       "All memory sits in a single place",
+       "Surgery wipes out old memories first"
+      ],
+      "answer": 0,
+      "why": "He got better at a puzzle he couldn't remember ever seeing."
+     },
+     {
+      "question": "Your notes look very familiar. What does that prove?",
+      "options": [
+       "You can recall them",
+       "You have stored them forever",
+       "You are ready for the test",
+       "You can recognize them"
+      ],
+      "answer": 3,
+      "why": "Recognition is easier than recall. Close the book and see what you can say."
+     }
+    ]
+   }
+  },
+  {
    "title": "Why you forget",
    "goal": "Tell apart never storing something and losing it, and know the limits of short-term memory",
    "minutes": 8,
@@ -317,6 +568,268 @@
       ],
       "answer": 1,
       "why": "Storing something usually takes attention and active work with the information."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Why you forget",
+   "title": "Deeper: Why you forget",
+   "goal": "Explain the forgetting curve, why memories block each other, and how a memory can change without you noticing",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "The forgetting curve",
+      "text": "In 1885 **Hermann Ebbinghaus** memorized lists of nonsense syllables and tested himself later, from 20 minutes to 30 days. He found that forgetting is fastest right at the start, then levels off.\n\nThe textbook puts it at about half gone after 20 minutes and 70 percent after a day. Those numbers are for meaningless syllables. Things that mean something to you last longer.\n\nThe lesson is about timing: the first review matters most when it comes **soon**.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Old portrait photo of Hermann Ebbinghaus with a full beard and glasses",
+        "note": "Hermann Ebbinghaus. He was his own test subject.",
+        "src": "img/ebbinghaus.jpg",
+        "credit": "Unknown photographer",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg"
+       },
+       {
+        "kind": "bars",
+        "title": "Nonsense syllables still remembered",
+        "unit": "%",
+        "rows": [
+         [
+          "Right after learning",
+          "100"
+         ],
+         [
+          "After 20 minutes",
+          "50"
+         ],
+         [
+          "After 1 day",
+          "30"
+         ]
+        ],
+        "note": "Based on the losses given on the source page."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "an average person will lose 50% of the memorized information after 20 minutes and 70% of the information after 24 hours",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "Your memory for new information decays quickly and then eventually levels out",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Memories that get in each other's way",
+      "text": "Sometimes the memory is there but another one blocks it. This is **interference**:\n\n- **Proactive**: old gets in the way of new. In January you still write last year.\n- **Retroactive**: new gets in the way of old. You learn a new password and can't remember the old one.\n\nThen there is the feeling that a name is **on the tip of your tongue**. That is called **blocking**. It is stored, but you can't reach it just now.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Which one is it?",
+        "rows": [
+         [
+          "What happens",
+          "Type"
+         ],
+         [
+          "You call your new partner by your ex's name",
+          "Proactive"
+         ],
+         [
+          "After a week of Spanish, your French is shaky",
+          "Retroactive"
+         ],
+         [
+          "\"I know this actor! Give me a second.\"",
+          "Blocking"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You have two similar subjects to study tonight. What could you do to cut down on interference?",
+        "rows": [
+         [
+          "Put a break or a very different task between them, or study them on different days."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "when old information hinders the recall of newly learned information",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "Retroactive interference happens when information learned more recently hinders the recall of older information",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "A question can change what you remember",
+      "text": "Elizabeth Loftus and John Palmer showed students films of car accidents, then asked how fast the cars were going when they **smashed** into each other. Others heard **contacted** instead. The \"smashed\" group guessed much higher speeds.\n\nA week later they were asked about broken glass. There had been none. The \"smashed\" group was more than twice as likely to remember seeing some.\n\nThis is the **misinformation effect**. It has real consequences. Mistaken eyewitnesses are a leading cause of wrongful convictions.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How a false memory forms",
+        "rows": [
+         [
+          "You see an accident"
+         ],
+         [
+          "Someone asks a loaded question",
+          "\"How fast when they smashed?\""
+         ],
+         [
+          "The hint blends in"
+         ],
+         [
+          "You remember broken glass",
+          "There was none"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "A friend asks, \"What did that angry man say to you?\" You hadn't thought he was angry. What is the risk?",
+        "rows": [
+         [
+          "You may now remember him as angry. A neutral question would be, \"What did he say?\""
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "were more than twice as likely to indicate that they did remember seeing glass",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "eyewitness misidentification is a leading cause of wrongful convictions",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Seven ways memory lets you down",
+      "text": "Psychologist Daniel Schacter sorted memory's failures into seven kinds. Three are about **forgetting**, three are about memories getting **twisted**, and one is about a memory that **won't leave**.\n\nNone of them means something is wrong with you. They happen to everyone, and knowing the type points you to a fix. If you keep losing your keys, you don't need a better memory. You need to pay attention for one second when you put them down.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "The seven, with everyday examples",
+        "rows": [
+         [
+          "Name",
+          "Example"
+         ],
+         [
+          "Fading over time",
+          "You forget the plot of a book"
+         ],
+         [
+          "Absentmindedness",
+          "\"Did I lock the door?\""
+         ],
+         [
+          "Blocking",
+          "A name on the tip of your tongue"
+         ],
+         [
+          "Wrong source",
+          "\"You told me that.\" \"No, I didn't.\""
+         ],
+         [
+          "Suggestion",
+          "A loaded question changes what you recall"
+         ],
+         [
+          "Bias",
+          "\"I knew it all along\""
+         ],
+         [
+          "Persistence",
+          "A bad moment that keeps replaying"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "lapses in memory caused by breaks in attention or our focus being somewhere else",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+        "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+        "quote": "your feelings and view of the world can actually distort your memory of past events",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Forgetting is fastest right after learning, so review soon.",
+     "Old and new memories can block each other.",
+     "The wording of a question can change what someone remembers.",
+     "Feeling sure about a memory doesn't make it accurate."
+    ],
+    "practice": "Think of a family story that two people tell differently. Which of the seven failures could explain it? Next time you ask someone what happened, try to use only neutral words.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "When is a first review most useful?",
+      "options": [
+       "A month later",
+       "Only right before the test",
+       "After you have forgotten it all",
+       "Soon after learning"
+      ],
+      "answer": 3,
+      "why": "Most forgetting happens early, so an early review saves the most."
+     },
+     {
+      "question": "You moved last month but keep giving out your old address. What is it?",
+      "options": [
+       "Proactive interference",
+       "The misinformation effect",
+       "Retroactive interference",
+       "A flashbulb memory"
+      ],
+      "answer": 0,
+      "why": "Old information is getting in the way of new."
+     },
+     {
+      "question": "Which question is least likely to change a witness's memory?",
+      "options": [
+       "Why was he running away?",
+       "How badly was the car wrecked?",
+       "What did you see?",
+       "What color was the thief's hat?"
+      ],
+      "answer": 2,
+      "why": "The others all slip in details: a wreck, a hat, running away."
      }
     ]
    }
@@ -518,6 +1031,236 @@
      }
     ]
    }
+  },
+  {
+   "deeperThan": "How to study so it sticks",
+   "title": "Deeper: How to study so it sticks",
+   "goal": "Use memory tricks, your voice and exercise, and combine everything into a weekly routine",
+   "minutes": 12,
+   "main": {
+    "sections": [
+     {
+      "heading": "Give your brain a hook",
+      "text": "A **mnemonic** is a trick that gives plain information a shape you can hold on to. It works best for lists, steps and names.\n\nA good one is short, a bit silly and made by you. It doesn't help you understand anything, though. Use it for things you simply have to know by heart.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Kinds of memory tricks",
+        "rows": [
+         [
+          "Kind",
+          "Example",
+          "What it gives you"
+         ],
+         [
+          "Acronym",
+          "HOMES",
+          "The Great Lakes: Huron, Ontario, Michigan, Erie, Superior"
+         ],
+         [
+          "Sentence",
+          "My Very Educated Mother Just Served Us Nachos",
+          "The planets in order"
+         ],
+         [
+          "Rhyme",
+          "i before e, except after c",
+          "A spelling hint, with exceptions"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Make your own: the four fundamental forces are gravity, electromagnetism, strong and weak. What could GESW stand for?",
+        "rows": [
+         [
+          "One idea: \"Good Eggs Smell Wonderful.\" Yours will stick better, because you made it."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Mnemonic devices are memory aids that help us organize information for encoding",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "They are especially useful when we want to recall larger bits of information such as steps, stages, phases, and parts of a system",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Say it out loud",
+      "text": "Saying a word aloud helps you remember it, because it makes that word stand out. In a series of studies, memory for the words improved by more than 10 percent. Just moving your lips worked too, so you can do it in a library.\n\nGo one step further and explain the idea in your own words, as if to a friend. You will quickly notice the parts you can't explain. Those are the ones to study.",
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Look away and explain \"mnemonic\" out loud in one sentence. Then check above.",
+        "rows": [
+         [
+          "Something like: a trick that gives plain information a shape that is easy to remember. If you got stuck, you just found something worth a second look."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "saying a word out loud improves your memory for the word because it increases the word’s distinctiveness",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "increased participants’ memory for the words by more than 10%",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Move your body",
+      "text": "Regular **aerobic exercise**, anything that gets your heart beating faster, is linked to better memory. Research suggests it helps new brain cells grow in the hippocampus, the area that helps make new memories.\n\nIt doesn't have to be a hard workout. The key word is regular.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Why a walk counts as studying",
+        "rows": [
+         [
+          "Get your heart rate up"
+         ],
+         [
+          "New cells grow in the hippocampus",
+          "So research suggests"
+         ],
+         [
+          "Memory benefits"
+         ]
+        ],
+        "text": ""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Aerobic exercise promotes neurogenesis: the growth of new brain cells in the hippocampus",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Put it all together",
+      "text": "Here is a routine for one lesson on this site that uses everything so far. It takes about half an hour, spread over a week.\n\nThe important part is step two. Trying to remember **before** you look feels harder than rereading. That effort is what makes it work.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "A pile of printed flash cards, the top one reading pig",
+        "note": "Flash cards make you recall the answer, not just recognize it.",
+        "src": "img/flashcards.jpg",
+        "credit": "bfishadow",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Flash_cards_for_language_learning.jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "One lesson, one week",
+        "rows": [
+         [
+          "Day 1: read and take the quiz",
+          "Write notes in your own words"
+         ],
+         [
+          "Day 2: close the page",
+          "Say what you remember, then check"
+         ],
+         [
+          "Day 4: retake the quiz",
+          "Study only what you missed"
+         ],
+         [
+          "Day 7: teach it to someone",
+          "Or to an empty chair"
+         ]
+        ],
+        "text": "loop"
+       },
+       {
+        "kind": "guess",
+        "text": "Two people study for one hour in total. One rereads for an hour on Sunday. The other does four 15-minute self-tests across the week. Who remembers more a month later?",
+        "rows": [
+         [
+          "Most likely the second. That person spread it out and had to recall it, and both of those help."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Study across time in short durations rather than trying to cram it all in at once",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+        "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
+        "quote": "Organize and study your notes, and take practice quizzes/exams",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Memory tricks help with lists and names, not with understanding.",
+     "Saying things aloud makes them easier to remember.",
+     "Regular exercise supports memory.",
+     "Recall first, then check, and spread it over the week."
+    ],
+    "practice": "Pick one lesson you have finished here. Without opening it, write down everything you remember. Then open it and mark what you missed. That is your day 2.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "What is a mnemonic best for?",
+      "options": [
+       "Solving a problem you have never seen",
+       "Judging whether a source is good",
+       "Understanding why something happens",
+       "Remembering the order of a list"
+      ],
+      "answer": 3,
+      "why": "It gives you a hook for facts. Understanding takes other work."
+     },
+     {
+      "question": "You are in a quiet library. How can you still use the \"say it aloud\" trick?",
+      "options": [
+       "Mouth the words silently",
+       "Copy the page by hand",
+       "Read the page faster",
+       "Highlight every line"
+      ],
+      "answer": 0,
+      "why": "Moving your lips worked about as well as speaking."
+     },
+     {
+      "question": "What should you do first on day 2?",
+      "options": [
+       "Move straight on to a new subject",
+       "Try to recall it with the page closed",
+       "Look at the answers to the quiz",
+       "Reread the whole lesson from the top"
+      ],
+      "answer": 1,
+      "why": "Recall first, then check. The effort of remembering is what strengthens it."
+     }
+    ]
+   }
   }
  ],
  "basedOn": [
@@ -526,6 +1269,6 @@
    "title": "Psychology 2e, chapter 8 | OpenStax (CC BY-NC-SA 4.0)"
   }
  ],
- "rev": 2,
+ "rev": 3,
  "cover": "img/study.svg"
 }

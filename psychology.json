@@ -246,6 +246,343 @@
    }
   },
   {
+   "deeperThan": "How consequences shape behavior",
+   "title": "Deeper: How consequences shape behavior",
+   "goal": "Explain why slot machines hook people, how fears are learned and unlearned, and how we learn by watching",
+   "minutes": 15,
+   "main": {
+    "sections": [
+     {
+      "heading": "When the reward comes matters",
+      "text": "Rewarding a behavior every single time teaches it fastest. But once it is learned, rewarding only **some** of the time makes it last longer.\n\nThere are four common patterns. A **ratio** schedule counts what you do. An **interval** schedule counts time. Either can be **fixed**, so you can predict it, or **variable**, so you can't.\n\nVariable ratio is the strongest. Slot machines use it: the next pull might always be the one. Reward patterns probably aren't the whole story of gambling addiction, though. Studies in rats didn't back up the idea that the schedule alone causes it, and brain chemistry seems to matter too.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Row of slot machines along a wall",
+        "note": "Slot machines pay out after an unpredictable number of plays.",
+        "src": "img/slots.jpg",
+        "credit": "Alexis Jazz",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_Nevada_-_Silver_Sevens_slot_machines_upstairs.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Four ways to time a reward",
+        "rows": [
+         [
+          "Schedule",
+          "Example",
+          "What people do"
+         ],
+         [
+          "Fixed ratio",
+          "Paid for every pair of glasses sold",
+          "Work fast, short pauses"
+         ],
+         [
+          "Variable ratio",
+          "Slot machine",
+          "Fast and steady, hard to stop"
+         ],
+         [
+          "Fixed interval",
+          "Pain medicine allowed once an hour",
+          "Long pause, then try again"
+         ],
+         [
+          "Variable interval",
+          "Surprise inspections with a bonus",
+          "Slow and steady"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A parent usually ignores tantrums but gives in once in a while. Does that weaken the tantrums?",
+        "rows": [
+         [
+          "No, it makes them very hard to stop. Giving in now and then works like a slot machine."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "variable ratio is the most productive and the most resistant to extinction",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "This reinforcement schedule is the quickest way to teach someone a behavior",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "failed to support Skinner’s idea that training on variable-ratio schedules alone causes pathological gambling",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Learning that two things go together",
+      "text": "Not all learning comes from consequences. Ivan Pavlov was studying digestion when he noticed his dogs drooling at the sound of footsteps, before any food arrived. So he tested it. He sounded a tone just before feeding them, over and over. Soon the tone alone made them drool.\n\nThis is **classical conditioning**: learning that one thing predicts another. The difference is simple. In operant conditioning you do something and get a result. In classical conditioning, something happens to you and your body reacts.\n\nIt happens to people too. Some cancer patients feel sick just walking into the clinic where they had chemotherapy, long after the treatment is over.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How a sound becomes a signal",
+        "rows": [
+         [
+          "Food",
+          "The dog drools. Nobody taught it that."
+         ],
+         [
+          "Tone, then food, many times",
+          "The dog learns that the tone means food"
+         ],
+         [
+          "Tone alone",
+          "The dog drools"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "table",
+        "title": "The technical names",
+        "rows": [
+         [
+          "Name",
+          "In Pavlov's lab"
+         ],
+         [
+          "Unconditioned stimulus",
+          "Food"
+         ],
+         [
+          "Unconditioned response",
+          "Drooling at food"
+         ],
+         [
+          "Conditioned stimulus",
+          "The tone, after training"
+         ],
+         [
+          "Conditioned response",
+          "Drooling at the tone"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Your phone makes the same buzz for everyone, but yours makes your heart jump. What is the conditioned stimulus?",
+        "rows": [
+         [
+          "The buzz. It meant nothing at first, until it was paired again and again with messages that mattered to you."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+        "title": "6.2 Classical Conditioning - Psychology 2e | OpenStax",
+        "quote": "a process by which we learn to associate stimuli and, consequently, to anticipate events",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+        "title": "6.2 Classical Conditioning - Psychology 2e | OpenStax",
+        "quote": "Pavlov came to his conclusions about how learning occurs completely by accident",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Unlearning, and why it comes back",
+      "text": "If the tone keeps sounding and food never comes, the drooling fades. That is **extinction**. It is how many learned reactions weaken: the signal keeps appearing and nothing follows.\n\nBut the learning isn't wiped out. After a rest, the old reaction can pop up again. Pavlov called this **spontaneous recovery**. So if an old habit or fear returns one day, it doesn't mean you failed. It is a normal part of the process.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "The life of a learned reaction",
+        "rows": [
+         [
+          "It is learned",
+          "Tone and food together"
+         ],
+         [
+          "It fades",
+          "Tone, but no food"
+         ],
+         [
+          "A rest"
+         ],
+         [
+          "It comes back",
+          "Usually needs fading out again"
+         ]
+        ],
+        "text": ""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+        "title": "6.2 Classical Conditioning - Psychology 2e | OpenStax",
+        "quote": "the return of a previously extinguished conditioned response following a rest period",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+        "title": "6.2 Classical Conditioning - Psychology 2e | OpenStax",
+        "quote": "Extinction is the decrease in the conditioned response when the unconditioned stimulus is no longer presented with the conditioned stimulus",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Learning by watching",
+      "text": "You don't have to be rewarded yourself. In the 1960s Albert Bandura had children watch an adult hit and kick an inflatable **Bobo doll**. When the adult was praised or simply ignored, the children copied it, even the words. When the adult was punished, they copied it less.\n\nThis is **observational learning**. Bandura said it takes four steps, and if one is missing it doesn't work.\n\nIt cuts both ways. Children copy kindness and reading as well as shouting. They tend to copy what you do, not what you say.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Bandura's four steps",
+        "rows": [
+         [
+          "Attention",
+          "You notice what they do"
+         ],
+         [
+          "Retention",
+          "You remember it"
+         ],
+         [
+          "Reproduction",
+          "You are able to do it"
+         ],
+         [
+          "Motivation",
+          "You have a reason to"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "You watch a gymnast do a perfect backflip, remember every move and badly want to do one. You can't. Which step is missing?",
+        "rows": [
+         [
+          "Reproduction. Your body can't do it yet, so watching isn't enough."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling",
+        "title": "6.4 Observational Learning (Modeling) - Psychology 2e | OpenStax",
+        "quote": "When the teacher was praised or ignored (and not punished for her behavior), the children imitated what she did",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling",
+        "title": "6.4 Observational Learning (Modeling) - Psychology 2e | OpenStax",
+        "quote": "children tend to copy what you do instead of what you say",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Learning you can't see yet",
+      "text": "Edward Tolman let hungry rats wander a maze with no reward. They seemed to learn nothing. Then he put food at the end, and they ran straight to it, just as well as rats that had been fed all along.\n\nThey had built a **cognitive map**, a picture of the maze in their heads. They just had no reason to show it. This is **latent learning**.\n\nIt mattered because strict behaviorists said only visible behavior counted. Tolman showed that something was going on inside.",
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "A child has been driven to school every day for a year. One morning they bike there alone without a wrong turn. When did they learn the way?",
+        "rows": [
+         [
+          "On all those car rides. Nobody saw it because they never needed to use it."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "learning that occurs but is not observable in behavior until there is a reason to demonstrate it",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+        "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "quote": "organisms can learn even if they do not receive immediate reinforcement",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Unpredictable rewards make a behavior last longest.",
+     "Classical conditioning links two things together, so one comes to predict the other.",
+     "Learned reactions fade, but they can come back after a rest.",
+     "People learn by watching, and can learn things they don't show until there is a reason."
+    ],
+    "practice": "Pick an app you check too often. What is the reward, and does it come every time or unpredictably? Then think of one sound or smell that changes your mood, and work out what it was paired with.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Which is a variable ratio schedule?",
+      "options": [
+       "A free coffee after every ten",
+       "A paycheck every second Friday",
+       "A bus that comes every half hour",
+       "A lottery ticket that sometimes wins"
+      ],
+      "answer": 3,
+      "why": "The number of tries before a win can't be predicted. The coffee card is a fixed ratio."
+     },
+     {
+      "question": "A child gets a painful shot from a nurse in a white coat. Later, a white coat alone makes them cry. What is the coat now?",
+      "options": [
+       "A negative reinforcement",
+       "A conditioned stimulus",
+       "An unconditioned stimulus",
+       "A fixed interval reward"
+      ],
+      "answer": 1,
+      "why": "The coat meant nothing until it was paired with the pain of the shot."
+     },
+     {
+      "question": "You stopped fearing dogs last year. Today you jump at one. What is the most likely explanation?",
+      "options": [
+       "Spontaneous recovery",
+       "Latent learning",
+       "Positive reinforcement",
+       "Observational learning"
+      ],
+      "answer": 0,
+      "why": "Faded reactions can return after a break. The first learning was never erased."
+     },
+     {
+      "question": "What did Tolman's rats show?",
+      "options": [
+       "Animals cannot remember where they have been",
+       "Rewards always make animals run slower",
+       "Rats learn only when they are punished",
+       "Learning can happen without a reward"
+      ],
+      "answer": 3,
+      "why": "They learned the maze unrewarded and showed it once there was a reason to."
+     }
+    ]
+   }
+  },
+  {
    "title": "Why we misjudge people",
    "goal": "Spot the fundamental attribution error, and see how much situations and groups steer us",
    "minutes": 12,
@@ -462,6 +799,316 @@
       ],
       "answer": 3,
       "why": "Small changes in the setup moved the result from 65% down to 23%."
+     }
+    ]
+   }
+  },
+  {
+   "deeperThan": "Why we misjudge people",
+   "title": "Deeper: Why we misjudge people",
+   "goal": "Explain how we protect our self-image, how others persuade us, and how groups and expectations bend our judgment",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "We change our minds to feel consistent",
+      "text": "You think smoking is bad, and you smoke. That clash feels uncomfortable. Leon Festinger called it **cognitive dissonance**.\n\nYou can fix it by changing what you do. Often it's easier to change what you believe: \"It can't be that bad.\"\n\nEffort plays into it too. In one experiment, students joined a discussion group that was made boring on purpose. Those who had gone through a difficult initiation liked it **more** than the rest. After working that hard, it is uncomfortable to admit it wasn't worth it.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How the discomfort gets settled",
+        "rows": [
+         [
+          "Belief and behavior clash",
+          "\"Smoking is bad\" and \"I smoke\""
+         ],
+         [
+          "It feels uncomfortable"
+         ],
+         [
+          "Something has to give",
+          "Quit, or decide it isn't so bad"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "A friend waited three hours in line for a restaurant. The food was average. What will they probably tell you?",
+        "rows": [
+         [
+          "That it was worth it. Admitting otherwise would mean they wasted three hours."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+        "title": "12.3 Attitudes and Persuasion - Psychology 2e | OpenStax",
+        "quote": "psychological discomfort arising from holding two or more inconsistent attitudes, behaviors, or cognitions",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+        "title": "12.3 Attitudes and Persuasion - Psychology 2e | OpenStax",
+        "quote": "liked the group more than students in other conditions due to the justification of effort",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Two roads to persuasion",
+      "text": "Persuasion takes one of two routes:\n\n- **Central route**: facts and reasons. It works when you are paying attention, and the change tends to last.\n- **Peripheral route**: good feelings, attractive people, famous names. It takes little thought, and it usually fades sooner.\n\nWatch for one old sales trick, the **foot in the door**. Get someone to agree to something small and they are more likely to agree to something big. People who had put a small sign in their yard were more willing to put up a large one later. We like to act in line with what we did before.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Which route is it?",
+        "rows": [
+         [
+          "The ad says",
+          "Route"
+         ],
+         [
+          "\"40 miles per gallon and top crash scores\"",
+          "Central"
+         ],
+         [
+          "A celebrity smiling in the car",
+          "Peripheral"
+         ],
+         [
+          "\"Nine in ten repairs cost under $100\"",
+          "Central"
+         ],
+         [
+          "Sunset, music, happy family",
+          "Peripheral"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "A charity asks you to wear a free pin. A week later it asks for $50. What is going on?",
+        "rows": [
+         [
+          "Foot in the door. Wearing the pin makes you feel like a supporter, and supporters give."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+        "title": "12.3 Attitudes and Persuasion - Psychology 2e | OpenStax",
+        "quote": "relies on association with positive characteristics such as positive emotions and celebrity endorsement",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+        "title": "12.3 Attitudes and Persuasion - Psychology 2e | OpenStax",
+        "quote": "were more likely to agree to put a large sign in their yard than people who did not first receive the small request",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Groups can make smart people decide badly",
+      "text": "Three things can go wrong when people work together:\n\n- **Groupthink**: keeping the peace starts to matter more than getting it right, so doubts go unspoken.\n- **Group polarization**: after talking it over, the group ends up more extreme than its members were at the start.\n- **Social loafing**: people put in less effort when nobody can tell who did what.\n\nAll three can be reduced. Ask for outside opinions, vote in private, have the leader speak last, and make each person's part visible.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Spot it, fix it",
+        "rows": [
+         [
+          "Problem",
+          "What you hear",
+          "What helps"
+         ],
+         [
+          "Groupthink",
+          "\"We all agree, right?\"",
+          "Private votes, outside views"
+         ],
+         [
+          "Polarization",
+          "\"And another thing!\"",
+          "Invite the other side"
+         ],
+         [
+          "Social loafing",
+          "\"Someone will do it\"",
+          "Name who does what"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "maintaining group harmony may become more important to the group than making sound decisions",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "the strengthening of an original group attitude after the discussion of views within a group",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+        "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "quote": "Because each individual's efforts are not evaluated, individuals can become less motivated to perform well",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Expectations that make themselves true",
+      "text": "A **stereotype** is a belief about a person based only on the group they belong to. **Prejudice** is a negative feeling about them for the same reason, and **discrimination** is acting on it.\n\nStereotypes survive partly because they can create their own proof. Expect someone to be cold and you act cold to them. They pull back, and you think you were right. This is a **self-fulfilling prophecy**. Confirmation bias helps it along, because you notice what fits and miss what doesn't.\n\nWe also favor our own groups. That is **in-group bias**, and when things go badly it can turn into blaming outsiders.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How an expectation proves itself",
+        "rows": [
+         [
+          "You expect someone to be unfriendly"
+         ],
+         [
+          "You act distant",
+          "Short answers, little eye contact"
+         ],
+         [
+          "They pull back"
+         ],
+         [
+          "\"See? Unfriendly.\""
+         ]
+        ],
+        "text": "loop"
+       },
+       {
+        "kind": "guess",
+        "text": "In the loop above, where is the easiest place to break it?",
+        "rows": [
+         [
+          "Your own behavior. It is the only step you control. Act as if they will be friendly and see what comes back."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination",
+        "title": "12.5 Prejudice and Discrimination - Psychology 2e | OpenStax",
+        "quote": "a specific belief or assumption about individuals based solely on their membership in a group",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination",
+        "title": "12.5 Prejudice and Discrimination - Psychology 2e | OpenStax",
+        "quote": "we tend to pay attention to information that is consistent with our stereotypic expectations and ignore information that is inconsistent",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "What brings people together",
+      "text": "It isn't all bad news. Social psychologists also study why people become friends. The strongest factor is plain: **being around each other**. You are more likely to befriend whoever lives or works near you.\n\nNext comes **similarity**. The textbook says there is no evidence that opposites attract. Then comes give and take, including opening up about yourself.\n\nThis has a side effect. If we only spend time with people like us, we hear fewer other points of view, and that feeds the problems above.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How a friendship usually grows",
+        "rows": [
+         [
+          "You keep running into each other",
+          "Being nearby"
+         ],
+         [
+          "You find things in common",
+          "Similarity"
+         ],
+         [
+          "You help and share",
+          "Give and take"
+         ],
+         [
+          "You open up",
+          "Trust grows"
+         ]
+        ],
+        "text": ""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-7-prosocial-behavior",
+        "title": "12.7 Prosocial Behavior - Psychology 2e | OpenStax",
+        "quote": "there is no evidence that opposites attract",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-7-prosocial-behavior",
+        "title": "12.7 Prosocial Behavior - Psychology 2e | OpenStax",
+        "quote": "you are more likely to become friends with people who live in your dorm, your apartment building, or your immediate neighborhood",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "When beliefs and actions clash, we often change the belief.",
+     "Facts persuade more lastingly. Good feelings and small first steps persuade more easily.",
+     "Groups can silence doubts, grow more extreme, and let people coast.",
+     "Expectations can create the behavior they predict."
+    ],
+    "practice": "Think of something you paid a lot for or worked hard for. If you had got it for free, would you rate it the same? Then pick one ad you see today and decide which route it uses.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Someone buys an expensive phone, finds problems with it, then argues it is the best phone made. What best explains it?",
+      "options": [
+       "Being persuaded by the facts",
+       "Slipping into social loafing",
+       "Settling cognitive dissonance",
+       "Giving in to group polarization"
+      ],
+      "answer": 2,
+      "why": "\"I paid a lot\" and \"it isn't good\" clash. Praising the phone settles it."
+     },
+     {
+      "question": "A team leader wants honest opinions. What should they do?",
+      "options": [
+       "Share their own view last",
+       "Ask everyone to agree quickly",
+       "Share their own view first",
+       "Keep outside experts away"
+      ],
+      "answer": 0,
+      "why": "When leaders state a view early, people are less likely to disagree with it."
+     },
+     {
+      "question": "Which ad uses the peripheral route?",
+      "options": [
+       "A price comparison",
+       "An athlete drinking a soda",
+       "A list of safety features",
+       "A chart of test results"
+      ],
+      "answer": 1,
+      "why": "The athlete gives you a good feeling about the soda, not a reason to buy it."
+     },
+     {
+      "question": "A teacher expects a student to do badly, calls on them less, and the student falls behind. What is this?",
+      "options": [
+       "A self-fulfilling prophecy",
+       "Latent learning",
+       "A foot in the door",
+       "Justification of effort"
+      ],
+      "answer": 0,
+      "why": "The expectation changed the teacher's behavior, which produced the result."
      }
     ]
    }
@@ -688,6 +1335,366 @@
      }
     ]
    }
+  },
+  {
+   "deeperThan": "How psychologists know what causes what",
+   "title": "Deeper: How psychologists know what causes what",
+   "goal": "Judge whether a study deserves your trust by checking its method, its sample, its luck and whether others repeated it",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Every method has a blind spot",
+      "text": "Experiments are the way to show causes, but they can't answer everything. You can't ethically assign children to be neglected. So researchers use other tools too:\n\n- **Case study**: one person or a few, in great detail.\n- **Naturalistic observation**: watch quietly in the real setting.\n- **Survey**: ask many people.\n- **Archival research**: use records that already exist.\n\nEach can show links. None of them alone can prove a cause.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Jane Goodall smiling at an event",
+        "note": "Jane Goodall spent nearly five decades watching chimpanzees in the wild. That is naturalistic observation.",
+        "src": "img/goodall.jpg",
+        "credit": "U.S. Department of State",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg"
+       },
+       {
+        "kind": "table",
+        "title": "What each method gives you",
+        "rows": [
+         [
+          "Method",
+          "Good for",
+          "Watch out for"
+         ],
+         [
+          "Case study",
+          "Rare cases, rich detail",
+          "May not apply to others"
+         ],
+         [
+          "Observation",
+          "Natural behavior",
+          "People act differently when watched"
+         ],
+         [
+          "Survey",
+          "Lots of people, quickly",
+          "People lie or misremember"
+         ],
+         [
+          "Archives",
+          "Cheap, covers many years",
+          "You can't choose what was recorded"
+         ],
+         [
+          "Experiment",
+          "Finding causes",
+          "Can feel artificial"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+        "title": "2.2 Approaches to Research - Psychology 2e | OpenStax",
+        "quote": "correlational data cannot be used to make claims about cause-and-effect relationships",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+        "title": "2.2 Approaches to Research - Psychology 2e | OpenStax",
+        "quote": "many of the questions that psychologists would like to answer cannot be pursued through experimental research because of ethical concerns",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Who was studied, and who went where",
+      "text": "Two steps sound alike but do different jobs.\n\n**Random sampling** decides **who gets into** the study. If everyone in the population has an equal chance, the results are more likely to hold for that population.\n\n**Random assignment** decides **which group** each person joins. It spreads out all the other differences, such as age, mood and motivation, so the groups start out alike. That is what lets an experiment point to a cause.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "From everyone to an answer",
+        "rows": [
+         [
+          "Population",
+          "Everyone you want to learn about"
+         ],
+         [
+          "Random sample",
+          "Each person has an equal chance to be picked"
+         ],
+         [
+          "Random assignment",
+          "Chance decides who goes in which group"
+         ],
+         [
+          "Compare the groups"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "A gym lets members choose between a new class and the old one. After a month, the new class is fitter. Did the class cause it?",
+        "rows": [
+         [
+          "You can't tell. Keener members may have picked the new class. Chance should have decided, not the members."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "a subset of a larger population in which every member of the population has an equal chance of being selected",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "random assignment makes it unlikely that there are systematic differences between the groups",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Could it just be luck?",
+      "text": "Flip two coins ten times each and they won't match exactly, yet nothing is different about them. Two groups in a study will differ a little by chance too.\n\nSo researchers ask: if there were really no difference, how often would we see a gap this big? If the answer is less than 5 percent, they call the result **statistically significant**.\n\nThat isn't proof. It also doesn't mean the effect is large or important. And if you run enough tests, some will pass by luck alone.",
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "The usual cutoff",
+        "text": "p < 0.05",
+        "rows": [
+         [
+          "p",
+          "the chance of seeing a gap at least this big if nothing were really going on"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "line",
+        "title": "Run more tests, get more false alarms",
+        "xUnit": "tests run",
+        "unit": "%",
+        "rows": [
+         [
+          "1",
+          "5"
+         ],
+         [
+          "2",
+          "10"
+         ],
+         [
+          "5",
+          "23"
+         ],
+         [
+          "10",
+          "40"
+         ],
+         [
+          "15",
+          "54"
+         ],
+         [
+          "20",
+          "64"
+         ],
+         [
+          "30",
+          "79"
+         ],
+         [
+          "40",
+          "87"
+         ]
+        ],
+        "note": "The chance of at least one \"significant\" result when nothing is really going on. Calculated as 1 − 0.95 multiplied by itself once per test."
+       },
+       {
+        "kind": "guess",
+        "text": "A headline says a study tested 20 foods and found that one \"significantly\" affects mood. Are you convinced?",
+        "rows": [
+         [
+          "You shouldn't be yet. With 20 tests, there is about a 64% chance that at least one passes by luck."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "less than a five percent chance of observing them if the groups did not actually differ from one another",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Science checks its own work",
+      "text": "Before a study is published in a good journal, other experts look for flaws. That is **peer review**. It helps, but it misses things.\n\nThe stronger test is **replication**: someone else repeats the study. If they keep getting the same answer, trust grows. In recent years some famous psychology findings have failed this test, which is often called the **replication crisis**.\n\nA well-known case is the claim that vaccines cause autism. Large studies found no such link, and several of the original papers were withdrawn. The lead researcher had a financial interest in the claim.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How a finding earns trust",
+        "rows": [
+         [
+          "Someone publishes a study",
+          "After peer review"
+         ],
+         [
+          "Others repeat it"
+         ],
+         [
+          "It holds up, or it doesn't"
+         ],
+         [
+          "Trust goes up or down",
+          "Bad papers can be withdrawn"
+         ]
+        ],
+        "text": "loop"
+       },
+       {
+        "kind": "guess",
+        "text": "One new study says coffee causes a disease. Twenty older ones found nothing. Which should you lean toward?",
+        "rows": [
+         [
+          "The twenty, for now. One study is a reason to look again, not to change your mind."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "repeated failures tend to cast doubt on the legitimacy of the original article",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "vaccinations are not responsible for causing autism",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Steady isn't the same as right",
+      "text": "A measurement can fail in two ways. It is **reliable** if it gives the same answer every time. It is **valid** if it measures what it is supposed to.\n\nThe textbook's example is a kitchen scale that is set wrong. It gives you the same number every time, so it is reliable. The number is still wrong.\n\nThe same goes for tests of people. A quiz could give you a steady \"intelligence\" score that mostly reflects how fast you read.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Weighing the same 50 g of cereal three times",
+        "rows": [
+         [
+          "Scale",
+          "Readings",
+          "Reliable?",
+          "Valid?"
+         ],
+         [
+          "A",
+          "50, 50, 50",
+          "Yes",
+          "Yes"
+         ],
+         [
+          "B",
+          "60, 60, 60",
+          "Yes",
+          "No"
+         ],
+         [
+          "C",
+          "38, 61, 47",
+          "No",
+          "No"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Someone measures how honest people are by asking, \"Are you honest?\" What is the problem?",
+        "rows": [
+         [
+          "Validity. Dishonest people will say yes too, so the question doesn't measure honesty."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+        "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "quote": "While any valid measure is by necessity reliable, the reverse is not necessarily true",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Only experiments can show causes, but every method has something it does well.",
+     "Random sampling picks who is studied. Random assignment picks who goes in which group.",
+     "Significant means unlikely to be luck alone, not proven or important.",
+     "Trust findings that other people have repeated."
+    ],
+    "practice": "Find one health or psychology headline today. Ask four questions: What method did they use? Who was studied? Could it be luck? Has anyone repeated it? How many can you answer from the article?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Why do experiments use random assignment?",
+      "options": [
+       "So people can choose their own group",
+       "So the study can use fewer people",
+       "So the groups are alike at the start",
+       "So everyone gets the same treatment"
+      ],
+      "answer": 2,
+      "why": "If the groups start out alike, a later difference points to the treatment."
+     },
+     {
+      "question": "What does \"statistically significant\" tell you?",
+      "options": [
+       "The effect is large and important",
+       "The gap is unlikely to be chance alone",
+       "The result has been proven true",
+       "The study was repeated by others"
+      ],
+      "answer": 1,
+      "why": "A tiny, unimportant effect can still be significant if enough people are studied."
+     },
+     {
+      "question": "A bathroom scale always reads exactly 5 pounds too heavy. What is it?",
+      "options": [
+       "Both reliable and valid",
+       "Neither of the two",
+       "Reliable but not valid",
+       "Valid but not reliable"
+      ],
+      "answer": 2,
+      "why": "It is steady, so it is reliable. It is wrong, so it isn't valid."
+     },
+     {
+      "question": "A striking finding fails when five other teams repeat it. What should you do?",
+      "options": [
+       "Doubt the original finding",
+       "Trust it because it came first",
+       "Average it with your own hunch",
+       "Decide science can't be trusted"
+      ],
+      "answer": 0,
+      "why": "Repeated failures are a strong reason for doubt. This is the system working as it should."
+     }
+    ]
+   }
   }
  ],
  "basedOn": [
@@ -696,6 +1703,6 @@
    "title": "Psychology 2e | OpenStax (CC BY-NC-SA 4.0)"
   }
  ],
- "rev": 2,
+ "rev": 3,
  "cover": "img/dog.jpg"
 }

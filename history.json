@@ -241,6 +241,363 @@
    }
   },
   {
+   "deeperThan": "Greece: citizens, rivals and democracy",
+   "title": "Deeper: Greece: citizens, rivals and democracy",
+   "goal": "Follow Greek ideas from Socrates to Alexander, and see how they outlived the city-states",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Asking for reasons",
+      "text": "While the city-states were fighting, some Greeks were trying something new: explaining the world with reasons instead of myths. **Democritus** suggested that everything is made of tiny particles he called atoms. **Herodotus** and **Thucydides** looked for the causes of past events, and they are often called the first true historians.\n\n**Socrates** asked powerful people in Athens what they meant by words like good and right, and made many of them look foolish. In 399 BCE a jury sentenced him to death for impiety and corrupting the young.\n\nHe wrote nothing down. We know him mostly through his student **Plato**. Plato's student **Aristotle** disagreed with his teacher and turned to studying the natural world.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Painting of philosophers talking under grand arches",
+        "note": "Raphael painted this imagined meeting of Greek thinkers around 1510. Plato and Aristotle are in the center.",
+        "src": "img/athens.jpg",
+        "credit": "Raphael",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Teacher to student",
+        "rows": [
+         [
+          "Thinker",
+          "Big idea"
+         ],
+         [
+          "Socrates",
+          "Question everything, and test beliefs with reason"
+         ],
+         [
+          "Plato",
+          "What we see is only a shadow of a deeper reality"
+         ],
+         [
+          "Aristotle",
+          "Ideas can't be separated from the material world, so study it"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Athens was a democracy. How could it execute a man for asking questions?",
+        "rows": [
+         [
+          "A jury of citizens voted for it. Direct democracy put power in the hands of the majority, and it had few protections for someone the majority disliked."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "He wanted to base values on reason instead of on unchallenged traditional beliefs",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+        "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
+        "quote": "an Athenian jury court found Socrates guilty of impiety and corrupting the youth",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "A kingdom in the north takes over",
+      "text": "Decades of war left the city-states weak. To the north, King **Philip II** turned Macedon into a great power. He trained ordinary farmers into a strong infantry, backed them with aristocrats on horseback, and gained access to precious metals to pay for it.\n\nAthens and Thebes, old rivals, finally joined forces against him. It was too late. In 338 BCE he crushed them at **Chaeronea**.\n\nPhilip wanted to lead the Greeks against Persia next. In 336 BCE he was assassinated. His son **Alexander** was twenty.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How the city-states lost their freedom",
+        "rows": [
+         [
+          "They fight each other for decades",
+          "And wear each other out"
+         ],
+         [
+          "Macedon grows strong",
+          "New army, new money"
+         ],
+         [
+          "They unite too late"
+         ],
+         [
+          "Defeat at Chaeronea",
+          "338 BCE"
+         ]
+        ],
+        "text": ""
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "He recruited common farmers and developed them into a formidable infantry, with trained aristocrats as cavalry",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Athens and Thebes finally put decades of conflict aside to ally against the rising power of Macedon",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Alexander and the limits of our sources",
+      "text": "In about ten years Alexander conquered the Persian Empire and marched as far as the Indus River, in modern Pakistan. There his exhausted troops refused to go on. He died in Babylon in 323 BCE, still in his early thirties, with no plan for who came next.\n\nOne episode shows how historians work. In 330 BCE his army burned **Persepolis**, the most beautiful city in Persia. Why? Several ancient writers describe a drunken party that got out of hand. **Arrian**, who used sources from people who knew Alexander, says it was planned revenge for Persia's invasion of Greece.\n\nAll of these accounts were written centuries later. We may never know.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Damaged mosaic of Alexander on horseback charging at the Persian king in his chariot",
+        "note": "Alexander, on the left, charges at the Persian king Darius III. This Roman floor mosaic was found in Pompeii.",
+        "src": "img/issus.jpg",
+        "credit": "Unknown Roman artist",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "Alexander's short career",
+        "rows": [
+         [
+          "336 BCE",
+          "Becomes king at twenty"
+         ],
+         [
+          "333 BCE",
+          "Beats the Persian king at Issus"
+         ],
+         [
+          "331 BCE",
+          "Founds Alexandria in Egypt"
+         ],
+         [
+          "330 BCE",
+          "Burns Persepolis"
+         ],
+         [
+          "326 BCE",
+          "His troops refuse to go farther"
+         ],
+         [
+          "323 BCE",
+          "Dies in Babylon"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Two sources disagree about the fire. What would you want to know about each writer before you believed one?",
+        "rows": [
+         [
+          "When they wrote, who they got it from, and what they might gain. A writer with sources close to the event usually deserves more weight, but even they may have had a reason to make Alexander look good."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "In 326 BCE, his exhausted troops mutinied and refused to advance to the Ganges River",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the earliest was penned centuries after the actual events",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Arrian of Nicomedia makes no mention of Thaïs or a night of heavy drinking",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "One empire becomes several",
+      "text": "Alexander's generals fought over his empire, and by the mid-200s BCE it had settled into large kingdoms ruled by their families. Greek language, theaters and temples spread as far as modern Afghanistan and mixed with local ways. Historians call this the **Hellenistic** period, meaning \"Greek-like.\"\n\nIts greatest city was **Alexandria** in Egypt, which grew to about a million people. Its kings paid for a research center called the **Museon**, where we get the word \"museum,\" and gathered the largest library of the ancient world.\n\nThe last ruler of that family was the famous **Cleopatra**, Cleopatra VII. When she fell, Rome took over.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Drawing of scholars and shelves of scrolls inside a tall columned hall",
+        "note": "The Library of Alexandria as a 19th-century artist imagined it.",
+        "src": "img/library.jpg",
+        "credit": "O. Von Corven",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Who got what",
+        "rows": [
+         [
+          "Family",
+          "Where they ruled"
+         ],
+         [
+          "Antigonids",
+          "Macedon and much of Greece"
+         ],
+         [
+          "Ptolemies",
+          "Egypt"
+         ],
+         [
+          "Seleucids",
+          "Asia Minor to central Asia"
+         ]
+        ]
+       },
+       {
+        "kind": "bars",
+        "title": "People living in the biggest Hellenistic cities",
+        "unit": "",
+        "rows": [
+         [
+          "Alexandria",
+          "1000000"
+         ],
+         [
+          "Antioch",
+          "500000"
+         ]
+        ],
+        "note": "Rough figures from the source page."
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the largest Hellenistic city, with a population that reached one million",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "they assembled the largest collection of books in the ancient world",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How to live when you can't vote",
+      "text": "Most Greek cities now belonged to a king. Without politics to argue about, many people turned to a more personal question: how can I be happy?\n\n- **Stoics** said to accept what you can't control and not be ruled by fear or anger.\n- **Epicureans** said to avoid pain in body and mind. For them that was what pleasure meant, more than wild living.\n\nOther people joined new religions that promised eternal life. All of this later flowed into the Roman world.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Your flight is canceled",
+        "rows": [
+         [
+          "",
+          "What they might say"
+         ],
+         [
+          "Stoic",
+          "You can't control the airline. You can control how you react."
+         ],
+         [
+          "Epicurean",
+          "Skip the shouting. Find a quiet seat and call a friend."
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Why would these ideas catch on now, and not in the days of the Athenian Assembly?",
+        "rows": [
+         [
+          "Citizens of a free city could change things by voting. Under a distant king, the one thing you could still govern was yourself."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "learning how to cope with life and accepting fate while avoiding extreme negative emotions such as fear and anger",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+        "title": "6.3 The Hellenistic Era - World History Volume 1, to 1500 | OpenStax",
+        "quote": "no longer focused on politics and diplomacy but turned to the search for personal happiness",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Greek thinkers began explaining the world with reasons instead of myths.",
+     "The worn-out city-states lost their independence to Macedon in 338 BCE.",
+     "Alexander's empire broke apart, but it spread Greek culture from Egypt to central Asia.",
+     "Ancient sources often disagree, so ask who wrote them, when, and why."
+    ],
+    "practice": "Think of something annoying that happened this week. Write one sentence a Stoic would say about it and one an Epicurean would say. Which helps you more?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Why did Macedon beat the Greek city-states?",
+      "options": [
+       "Persia sent its whole navy to help Philip",
+       "Years of fighting each other had worn them out",
+       "The Greeks had never fought a land battle",
+       "Sparta and Athens refused to have armies"
+      ],
+      "answer": 1,
+      "why": "They united only at the last moment, against a well-trained new army."
+     },
+     {
+      "question": "What does \"Hellenistic\" describe?",
+      "options": [
+       "Greek culture mixed with local cultures",
+       "A religion started by Alexander the Great",
+       "Greece before the city-states existed",
+       "The rule of Sparta over all of Greece"
+      ],
+      "answer": 0,
+      "why": "It means \"Greek-like,\" for the blend that spread after Alexander."
+     },
+     {
+      "question": "Why should we be careful with stories about the burning of Persepolis?",
+      "options": [
+       "Every ancient writer told the same story",
+       "Alexander wrote all of the accounts himself",
+       "Nobody has ever found where the city stood",
+       "The surviving accounts came centuries later"
+      ],
+      "answer": 3,
+      "why": "They were also written by people who disagreed about the reason."
+     },
+     {
+      "question": "Who would say, \"Don't waste anger on things you can't control\"?",
+      "options": [
+       "A Stoic",
+       "A sophist",
+       "A Ptolemy",
+       "An Epicurean"
+      ],
+      "answer": 0,
+      "why": "Stoics aimed to accept fate and not be ruled by strong negative feelings."
+     }
+    ]
+   }
+  },
+  {
    "title": "Rome: from republic to emperor",
    "goal": "Explain how the Roman Republic shared power and why it collapsed",
    "minutes": 12,
@@ -514,6 +871,339 @@
    }
   },
   {
+   "deeperThan": "Rome: from republic to emperor",
+   "title": "Deeper: Rome: from republic to emperor",
+   "goal": "Describe daily life, slavery, trade and religion in the empire, and explain what nearly broke it",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Family, house and favors",
+      "text": "A Roman household was run by its oldest man, the **paterfamilias**. By tradition he had power of life and death over everyone in it, though in practice he was expected to talk things over.\n\nGirls often married between fourteen and eighteen, usually to an older man. Women ran the household, and many outside the elite also worked in trade, medicine or farming.\n\nWealth and politics met at the front door. Every morning a rich man, the **patron**, received less powerful people, his **clients**. He helped them, and they gave him their loyalty.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Drawing of a Roman house above its floor plan, with numbered rooms around an open hall",
+        "note": "A typical atrium house. Clients waited in the atrium (3). Rainwater from the roof ran into the pool there (4).",
+        "src": "img/domus.png",
+        "credit": "Tobias Langhammer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Domusitalica.svg"
+       },
+       {
+        "kind": "flow",
+        "title": "How patronage worked",
+        "rows": [
+         [
+          "The client asks for help",
+          "A job, money, legal trouble"
+         ],
+         [
+          "The patron helps"
+         ],
+         [
+          "The client owes loyalty",
+          "Votes, support, respect"
+         ]
+        ],
+        "text": "loop"
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-1-the-daily-life-of-a-roman-family",
+        "title": "7.1 The Daily Life of a Roman Family - World History Volume 1, to 1500 | OpenStax",
+        "quote": "this patriarch had the power of life and death over all his dependents",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-1-the-daily-life-of-a-roman-family",
+        "title": "7.1 The Daily Life of a Roman Family - World History Volume 1, to 1500 | OpenStax",
+        "quote": "he would receive a number of clients in his home who sought his aid in exchange for loyalty",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "An economy built on slavery",
+      "text": "Slavery was everywhere in Rome: in homes, workshops, farms and mines. People were enslaved through war, piracy or debt, by being abandoned as babies, or by being born to an enslaved mother. They could be beaten, abused or sold at any time.\n\nSome were freed, which was called **manumission**. Freed people still owed duties to their old master and had limited rights, but their children were full citizens.\n\nPeople also fought back. In 73 BCE the gladiator **Spartacus** escaped and raised an army of more than 70,000. It beat several Roman armies before it was crushed in 71 BCE.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Marble statue of a standing man with crossed arms holding a sword",
+        "note": "Spartacus, carved by Denis Foyatier in 1830. Later generations made him a symbol of freedom.",
+        "src": "img/spartacus.jpg",
+        "credit": "Carole Raddato from FRANKFURT, Germany",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%CE%A3%CF%80%CE%AC%CF%81%CF%84%CE%B1%CE%BA%CE%BF%CF%82_Spartacus,Espartaco_marble_statue_in_Louvre_%22%CE%9C%CE%B1%CE%B9%CE%B4%CE%BF%CE%B9_clan_-Meadow%22_slave_macedon-greek.jpg"
+       },
+       {
+        "kind": "guess",
+        "text": "Freed people's children became full citizens. How might that have helped the system last?",
+        "rows": [
+         [
+          "It gave people hope of a better life inside the system, which made rebellion less tempting. It was not kindness alone."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-2-slavery-in-the-roman-empire",
+        "title": "7.2 Slavery in the Roman Empire - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Slavery was a fundamental part of Roman daily life",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-2-slavery-in-the-roman-empire",
+        "title": "7.2 Slavery in the Roman Empire - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Spartacus eventually raised an army of more than seventy thousand and defeated a number of armies sent by the Roman Senate",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Bread, ships and taxes",
+      "text": "Rome's roads are famous, but moving goods by **sea** was much cheaper. So ports mattered enormously. Grain came from Egypt, copper from Spain, tin from Britain and silk from China.\n\nThe government handed out grain to people in the city of Rome, a program called the **annona**. It kept people fed, and it kept them grateful to the emperor.\n\nTaxes paid for it all, and the biggest bill was the army. Under Augustus there were 28 legions of about 5,000 soldiers each.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "What came from where",
+        "rows": [
+         [
+          "Goods",
+          "From"
+         ],
+         [
+          "Grain, linen, papyrus",
+          "Egypt"
+         ],
+         [
+          "Wine, olive oil, pottery",
+          "Italy"
+         ],
+         [
+          "Copper",
+          "Spain"
+         ],
+         [
+          "Tin",
+          "Britain"
+         ],
+         [
+          "Silk",
+          "China and India"
+         ]
+        ]
+       },
+       {
+        "kind": "equation",
+        "title": "Legion soldiers to pay under Augustus",
+        "text": "28 × 5,000 = 140,000",
+        "rows": [],
+        "note": "Approximate. It leaves out the extra troops who fought alongside the legions."
+       },
+       {
+        "kind": "guess",
+        "text": "What would happen to an emperor if the ships from Egypt stopped coming?",
+        "rows": [
+         [
+          "The city would go hungry and people would blame him. Whoever held Egypt held a lever over Rome, which is one reason Augustus kept it under close control."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-3-the-roman-economy-trade-taxes-and-conquest",
+        "title": "7.3 The Roman Economy: Trade, Taxes, and Conquest - World History Volume 1, to 1500 | OpenStax",
+        "quote": "shipping by sea was considerably less expensive",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-3-the-roman-economy-trade-taxes-and-conquest",
+        "title": "7.3 The Roman Economy: Trade, Taxes, and Conquest - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Grain-producing Egypt functioned as the empire’s breadbasket",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-3-the-roman-economy-trade-taxes-and-conquest",
+        "title": "7.3 The Roman Economy: Trade, Taxes, and Conquest - World History Volume 1, to 1500 | OpenStax",
+        "quote": "The annona kept the populace fed but was also a political tool",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Gods, emperors and Christians",
+      "text": "Romans had many gods and easily added more. Religion was about doing the right things, above all **sacrifice**, to keep the gods on your side. It was public and political.\n\nPopular emperors were declared gods after they died. It became so routine that the emperor Vespasian is said to have joked on his deathbed: \"Alas! I think I am becoming a god!\"\n\nThat is why **Christians** stood out. They would not sacrifice to the gods or worship emperors. To many Romans that didn't look like a private belief. It looked disloyal.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "The Colosseum in Rome, a huge round stone arena with rows of arches",
+        "note": "The Colosseum. The emperor Vespasian ordered it built to entertain the people of Rome.",
+        "src": "img/colosseum.jpg",
+        "credit": "FeaturedPics",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+       },
+       {
+        "kind": "guess",
+        "text": "Rome was happy to accept foreign gods such as Isis. Why was Christianity harder to accept?",
+        "rows": [
+         [
+          "Followers of Isis could keep honoring Rome's gods as well. Christians refused, so they seemed to be turning down their public duty."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-4-religion-in-the-roman-empire",
+        "title": "7.4 Religion in the Roman Empire - World History Volume 1, to 1500 | OpenStax",
+        "quote": "I think I am becoming a god!",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-4-religion-in-the-roman-empire",
+        "title": "7.4 Religion in the Roman Empire - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Christians generally disapproved of animal sacrifice and worship of the emperor",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "Nearly broken, then remade",
+      "text": "A big empire needs a big army, and a big army needs money, which pushed Rome toward more conquest. In the 200s it all came apart. Between 235 and 284 CE at least 26 men claimed the throne, most of them backed by soldiers. Coins lost their value and prices shot up. This is the **Crisis of the Third Century**.\n\n**Diocletian** steadied things by splitting the job among four rulers. Civil war came back, and **Constantine** won it. He favored Christianity and in 330 made the city of **Constantinople** a new capital in the east.\n\nOver the next two centuries, western Rome broke up into Germanic kingdoms. The eastern half carried on as what we now call the **Byzantine Empire**.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Dark red stone carving of four crowned men in armor holding on to each other",
+        "note": "Diocletian and his three co-rulers, carved to look alike and hold on to each other. The message was unity.",
+        "src": "img/tetrarchs.jpg",
+        "credit": "Nino Barbieri",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Venice_%E2%80%93_The_Tetrarchs_03.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "From crisis to a new capital",
+        "rows": [
+         [
+          "235 CE",
+          "The crisis begins"
+         ],
+         [
+          "284 CE",
+          "Diocletian takes power"
+         ],
+         [
+          "301 CE",
+          "He sets maximum prices to slow inflation"
+         ],
+         [
+          "312 CE",
+          "Constantine wins the city of Rome"
+         ],
+         [
+          "330 CE",
+          "Constantinople is dedicated"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "If at least 26 men claimed the throne in 49 years, how long did each last on average?",
+        "rows": [
+         [
+          "Less than two years. Some overlapped, so many lasted only months."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/10-1-the-eastward-shift",
+        "title": "10.1 The Eastward Shift - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the empire was ruled by upward of twenty-six different claimants to the imperial throne",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/10-1-the-eastward-shift",
+        "title": "10.1 The Eastward Shift - World History Volume 1, to 1500 | OpenStax",
+        "quote": "This shared rule between the four emperors was called a tetrarchy",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/7-3-the-roman-economy-trade-taxes-and-conquest",
+        "title": "7.3 The Roman Economy: Trade, Taxes, and Conquest - World History Volume 1, to 1500 | OpenStax",
+        "quote": "The machinery of running and paying the army necessitated further conquest",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Roman society ran on the family and on favors between patrons and clients.",
+     "Enslaved labor held up the economy, and people resisted it.",
+     "Sea trade, Egyptian grain and taxes kept Rome fed and its army paid.",
+     "After the crisis of the 200s, power moved east to Constantinople."
+    ],
+    "practice": "Imagine you are emperor and the treasury is nearly empty. You can raise taxes, cut the grain handouts, pay soldiers late, or put less silver in the coins. Pick one and write down who will be angry with you.",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Why did emperors care so much about free grain?",
+      "options": [
+       "Soldiers refused any other pay",
+       "Roman law required it from the start",
+       "Italy had no farms of any kind",
+       "It kept the people fed and loyal"
+      ],
+      "answer": 3,
+      "why": "The annona was partly politics. A hungry city was dangerous."
+     },
+     {
+      "question": "Why did Christians get into trouble with Roman society?",
+      "options": [
+       "They refused to sacrifice or worship emperors",
+       "They owned most of the land around Rome",
+       "They refused to speak Latin or Greek in public",
+       "They were the only people with their own god"
+      ],
+      "answer": 0,
+      "why": "Rome accepted many gods, but people were expected to join in public rituals."
+     },
+     {
+      "question": "What did Diocletian do about the crisis?",
+      "options": [
+       "Shared power among four rulers",
+       "Gave power back to the Senate",
+       "Disbanded the Roman army",
+       "Moved everyone out of Rome"
+      ],
+      "answer": 0,
+      "why": "The tetrarchy put a ruler near each threatened border."
+     },
+     {
+      "question": "What happened to the eastern half of the empire?",
+      "options": [
+       "It was given back to Persia by treaty",
+       "It joined together with Han China",
+       "It carried on as the Byzantine Empire",
+       "It was the first part to break apart"
+      ],
+      "answer": 2,
+      "why": "Rome didn't fall all at once. The east lasted for centuries longer."
+     }
+    ]
+   }
+  },
+  {
    "title": "China: the right to rule",
    "goal": "Explain the Mandate of Heaven, three rival ideas about order, and how China was first unified",
    "minutes": 12,
@@ -772,6 +1462,363 @@
      }
     ]
    }
+  },
+  {
+   "deeperThan": "China: the right to rule",
+   "title": "Deeper: China: the right to rule",
+   "goal": "Explain where Chinese writing began, how total war changed China, and how the Han dealt with the steppe and the Silk Roads",
+   "minutes": 16,
+   "main": {
+    "sections": [
+     {
+      "heading": "Questions burned into bone",
+      "text": "For a long time, people thought the **Shang** dynasty might be a legend. Then in the late 1800s, scholars found turtle shells in a medicine shop with ancient Chinese characters on them.\n\nThey were **oracle bones**. Shang kings had questions carved into shell or bone: Will the harvest be good? Will we win? Then they applied heat until the bone cracked, and read the cracks as answers from the spirits.\n\nThese are the oldest written records from a Chinese dynasty. The writing uses characters for words and ideas instead of letters for sounds, and today's Chinese characters grew out of it.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Flat piece of ancient bone covered in small carved characters",
+        "note": "A Shang oracle bone in the museum at Anyang, the last Shang capital.",
+        "src": "img/oracle.jpg",
+        "credit": "Gary Lee Todd",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:Shang_Ox_Bone_Oracle_Bone_01.jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "Asking the spirits",
+        "rows": [
+         [
+          "Carve the question",
+          "\"Will the harvest be good?\""
+         ],
+         [
+          "Apply heat",
+          "Until the bone cracks"
+         ],
+         [
+          "The king reads the cracks"
+         ],
+         [
+          "Keep the bone",
+          "It becomes a record"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "An alphabet has a few dozen letters. This script needs thousands of characters. Who would end up knowing how to read?",
+        "rows": [
+         [
+          "Mostly people with years of free time to study. For centuries, reading belonged to the elite. The upside was that the script held a shared culture together from dynasty to dynasty."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "discovered old turtle shells inscribed with Chinese characters in a medicine shop",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "for centuries literacy was the preserve of elites",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "When war lost its rules",
+      "text": "Early Zhou battles were small and almost polite. Nobles fought by agreed rules, and winners spared the losing family.\n\nIn the **Warring States** period that ended. The **crossbow** made the nobles' chariots nearly useless, so what counted now was numbers. Armies grew from a few thousand to hundreds of thousands, and nearly every man could be made to serve.\n\nStrangely, some of the changes helped ordinary people. Rulers needed strong farms to feed big armies, so they dug irrigation channels and spread iron tools. Old noble families lost ground, and talent started to matter more than birth.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "War before and after",
+        "rows": [
+         [
+          "",
+          "Early Zhou",
+          "Warring States"
+         ],
+         [
+          "Army size",
+          "A few thousand",
+          "Hundreds of thousands"
+         ],
+         [
+          "Who fought",
+          "Mostly nobles",
+          "Nearly all men"
+         ],
+         [
+          "Key weapon",
+          "Chariot",
+          "Crossbow"
+         ],
+         [
+          "Losers",
+          "Often spared",
+          "Often destroyed"
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "The invention of the crossbow made the advantages once owned by cavalry and chariots nearly obsolete",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "The only way back up the social ladder was through merit",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "How an outsider state won",
+      "text": "**Qin** started out as a rough border state that raised horses. Its neighbors looked down on it. Around the 300s BCE it did something they didn't: it hired talent from anywhere.\n\nOne of those newcomers, **Lord Shang**, became its top minister. He replaced inherited jobs with appointed officials, wrote strict laws, set standard weights and measures, and rewarded results. Farms produced more, the treasury filled up, and the army grew.\n\nThe same strictness that built Qin also made it easy to break. Once the first emperor died, revolts brought it down quickly. The **Han** kept the machine but made it gentler.",
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Qin's path to power",
+        "rows": [
+         [
+          "Hire talent from anywhere"
+         ],
+         [
+          "Reward results, not birth"
+         ],
+         [
+          "More food and more taxes"
+         ],
+         [
+          "A bigger, better army"
+         ],
+         [
+          "Every rival defeated",
+          "In less than ten years"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "What did the Han keep from the Qin, and what did they change?",
+        "rows": [
+         [
+          "They kept the shared laws, standard measures and central officials. They lowered taxes and eased the burden on ordinary people."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the Qin leaders wisely embraced immigrant talent such as Lord Shang",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "reducing taxes and burdens on the common people",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
+        "quote": "now made them brittle",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The neighbors on horseback",
+      "text": "North of China lie the grasslands of the **steppe**. People there herded animals and learned to ride and shoot from childhood. When the climate turned cold or dry and nobody would trade with them, raiding was a way to survive.\n\nThe **Xiongnu** united many of these groups. For years the Han paid them in silk, rice and cash to keep the peace. In good times both sides traded horses for grain and silk. In bad times they fought.\n\nChinese writers called them barbarians. But the border was never a clean line. People married across it, soldiers switched sides, and in time hundreds of thousands of Xiongnu lived inside China.",
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two ways of life",
+        "rows": [
+         [
+          "",
+          "Han China",
+          "Xiongnu"
+         ],
+         [
+          "Lived by",
+          "Farming",
+          "Herding"
+         ],
+         [
+          "Strength",
+          "Numbers and wealth",
+          "Horses and speed"
+         ],
+         [
+          "Wanted",
+          "Horses and peace",
+          "Silk and grain"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Nearly everything written about the Xiongnu at the time came from Chinese writers. What should you keep in mind?",
+        "rows": [
+         [
+          "You are hearing one side. It is the same problem as Han scholars writing about the Qin: the people telling the story had a stake in it."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-2-the-steppes",
+        "title": "5.2 The Steppes - World History Volume 1, to 1500 | OpenStax",
+        "quote": "force the Chinese to adopt a policy of appeasement, exacting huge sums of silk, rice, and cash for peace",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-2-the-steppes",
+        "title": "5.2 The Steppes - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the border between the steppes and China was fluid and constantly changing",
+        "checked": true
+       }
+      ]
+     },
+     {
+      "heading": "The Silk Roads",
+      "text": "Trying to manage the Xiongnu, the Han looked for allies and trade partners farther west. That helped open the **Silk Roads**, and by the first century BCE they linked China at one end with Rome at the other.\n\nIt wasn't one road. It was a web of routes between oasis towns. Few merchants went the whole way. Goods passed from hand to hand, and the price rose at each step. The Romans paid for silk with glass, wool, gold and silver.\n\nIdeas traveled too. Monks brought **Buddhism** from India to China along the same routes, and papermaking spread out from China.",
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Giant stone Buddha carved into a cliff at Yungang",
+        "note": "The Yungang caves in northern China. Travelers on the Silk Roads stopped to rest among the giant Buddhas.",
+        "src": "img/yungang.jpg",
+        "credit": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:61292-Yungang-Grottoes_(28498548881).jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "A roll of silk goes west",
+        "rows": [
+         [
+          "China",
+          "Made and sold"
+         ],
+         [
+          "Oasis towns",
+          "Traded again and again"
+         ],
+         [
+          "Persia and Syria",
+          "The price keeps climbing"
+         ],
+         [
+          "Rome",
+          "A luxury for the rich"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "guess",
+        "text": "Would a Roman buying silk ever have met the person who made it?",
+        "rows": [
+         [
+          "Almost certainly not. It had changed hands many times. Each empire knew the other mostly through goods and rumors."
+         ]
+        ]
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/12-2-east-west-interactions-in-the-early-middle-ages",
+        "title": "12.2 East-West Interactions in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax",
+        "quote": "a series of interconnected roads, many ill maintained",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/12-2-east-west-interactions-in-the-early-middle-ages",
+        "title": "12.2 East-West Interactions in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax",
+        "quote": "Goods changed hands many times over these long distances",
+        "checked": true
+       },
+       {
+        "url": "https://openstax.org/books/world-history-volume-1/pages/12-2-east-west-interactions-in-the-early-middle-ages",
+        "title": "12.2 East-West Interactions in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax",
+        "quote": "the Chinese Han dynasty sought to placate and control the great Xiongnu nomadic peoples to the north by trading with them",
+        "checked": true
+       }
+      ]
+     }
+    ],
+    "keyPoints": [
+     "Oracle bones proved the Shang were real and show the start of Chinese writing.",
+     "Mass warfare weakened the nobles and rewarded talent.",
+     "Qin won by hiring talent and rewarding results, and the Han kept its system.",
+     "The Han traded with, paid and fought the Xiongnu, and helped open the Silk Roads."
+    ],
+    "practice": "Pick something in your home that was made far away. List every hand it probably passed through to reach you. How is that like the Silk Roads, and how is it different?",
+    "gaps": [],
+    "quiz": [
+     {
+      "question": "Why were the oracle bones such an important find?",
+      "options": [
+       "They contained the laws of the first emperor",
+       "They were the first Chinese paper money",
+       "They gave written proof of the Shang",
+       "They showed that the Zhou never existed"
+      ],
+      "answer": 2,
+      "why": "Before that, many people thought the Shang might be a myth."
+     },
+     {
+      "question": "What did the crossbow do to the old nobility?",
+      "options": [
+       "It let them win without large armies",
+       "It was a weapon only nobles could own",
+       "It made wars shorter and more polite",
+       "It made their chariots far less useful"
+      ],
+      "answer": 3,
+      "why": "Ordinary soldiers in huge numbers now mattered more than nobles in chariots."
+     },
+     {
+      "question": "Why did the Han send silk to the Xiongnu?",
+      "options": [
+       "Partly to buy peace",
+       "They had no use for silk",
+       "As a punishment",
+       "To pay them as builders"
+      ],
+      "answer": 0,
+      "why": "For years, paying was safer than fighting expert riders."
+     },
+     {
+      "question": "Which best describes the Silk Roads?",
+      "options": [
+       "A web of routes traded in stages",
+       "One paved highway built by Rome",
+       "A wall with guarded gates",
+       "A sea route used only for silk"
+      ],
+      "answer": 0,
+      "why": "Most merchants traveled only one part, so goods changed hands many times."
+     }
+    ]
+   }
   }
  ],
  "basedOn": [
@@ -780,6 +1827,6 @@
    "title": "World History Volume 1, to 1500 | OpenStax (CC BY-NC-SA 4.0)"
   }
  ],
- "rev": 2,
+ "rev": 3,
  "cover": "img/parthenon.jpg"
 }

@@ -1,5 +1,5 @@
 import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, placeLevel, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
-import { visuals, wire } from './visuals.js?v=2';
+import { visuals, wire } from './visuals.js?v=3';
 
 const $ = id => document.getElementById(id), main = $('main');
 const STORE = 'subjectLearner', KEY = 'subjectLearnerKey';
@@ -31,7 +31,7 @@ async function ask(title, job) {
   $('stop').onclick = () => stop.abort(); $('busy').oncancel = e => { e.preventDefault(); stop.abort(); };
   $('busy').showModal();
   try {
-    const ai = await import('./ai.js?v=2');
+    const ai = await import('./ai.js?v=3');
     const result = await job(ai, { key, model: data.model, extraSites: data.sites, signal: stop.signal, onStep: s => { const li = document.createElement('li'); li.textContent = s; $('steps').append(li); },
       onCost: c => { cost += c; data.spent += c; save(); } });
     return { result, cost };
@@ -118,6 +118,7 @@ const body = s => {
 };
 function lesson(c, i, simple = false) {
   const l = c.lessons[i], v = simple && l.simpler ? l.simpler : l.main, here = `#/s/${c.id}/${i}`;
+  const deeper = c.lessons.findIndex(x => x.deeperThan === l.title); // without a key, only offer it when that lesson exists
   const top = `<p class="muted"><a href="#/s/${esc(c.id)}">${esc(c.title)}</a> · lesson ${i + 1} of ${c.lessons.length}</p><h1>${esc(l.title)}</h1>`;
   if (!l.main) {
     main.innerHTML = `${top}<p>${esc(l.goal)}</p>${localStorage.getItem(KEY) ? '' : `<p>This lesson hasn't been written yet. To get it for free, ask Claude Code to write "${esc(l.title)}" and it will show up here. The button below needs a Claude API key.</p>`}<button class="primary" id="write">Make this lesson</button>`;
@@ -137,7 +138,7 @@ function lesson(c, i, simple = false) {
     <form class="card" id="quiz"><h2>Quick quiz</h2>${l.main.quiz.map((q, n) => `<fieldset><legend>${n + 1}. ${esc(q.question)}</legend>${q.options.map((o, k) => `<label class="opt"><input type="radio" name="q${n}" value="${k}" required><span>${esc(o)}</span></label>`).join('')}<p class="muted" data-why hidden></p></fieldset>`).join('') || '<p>No quiz for this one.</p>'}
       <button class="primary">${l.main.quiz.length ? 'Check my answers' : 'Mark as done'}</button></form>
     <div id="after" ${l.score ? '' : 'hidden'}><p id="score" role="status">${l.score ? `Quiz: ${l.score.right} of ${l.score.of} right.` : ''}</p><div class="row">
-      ${c.lessons[i + 1] ? `<a class="btn primary" href="#/s/${esc(c.id)}/${i + 1}">Next lesson</a>` : `<a class="btn primary" href="#/s/${esc(c.id)}">Finish</a>`}<button id="deeper">Go deeper on this</button></div></div>`;
+      ${c.lessons[i + 1] ? `<a class="btn primary" href="#/s/${esc(c.id)}/${i + 1}">Next lesson</a>` : `<a class="btn primary" href="#/s/${esc(c.id)}">Finish</a>`}${c.lessons[deeper]?.main || localStorage.getItem(KEY) ? '<button id="deeper">Go deeper on this</button>' : ''}</div></div>`;
   wire(main, v.sections.flatMap(s => s.visuals ?? []));
   $('simple').onclick = async () => {
     if (!simple && !l.simpler) {
@@ -160,10 +161,9 @@ function lesson(c, i, simple = false) {
     $('score').textContent = l.score.of ? `Quiz: ${right} of ${l.score.of} right.${right / l.score.of < 0.6 ? ' Worth another read, or try the simpler version.' : ''}` : 'Done.';
     $('after').hidden = false; $('after').scrollIntoView({ block: 'nearest' });
   };
-  $('deeper').onclick = () => {
-    const at = c.lessons.findIndex(x => x.deeperThan === l.title);
-    if (at < 0) { c.lessons.splice(i + 1, 0, { title: `Deeper: ${l.title.replace(/^Deeper: /, '')}${l.deeperThan ? ' (more)' : ''}`, goal: `Go a step beyond "${l.title}"`, deeperThan: l.title, covered: l.main.keyPoints }); touch(c); }
-    go(`#/s/${c.id}/${at < 0 ? i + 1 : at}`);
+  if ($('deeper')) $('deeper').onclick = () => {
+    if (deeper < 0) { c.lessons.splice(i + 1, 0, { title: `Deeper: ${l.title.replace(/^Deeper: /, '')}${l.deeperThan ? ' (more)' : ''}`, goal: `Go a step beyond "${l.title}"`, deeperThan: l.title, covered: l.main.keyPoints }); touch(c); }
+    go(`#/s/${c.id}/${deeper < 0 ? i + 1 : deeper}`);
   };
 }
 
@@ -189,7 +189,7 @@ function settings() {
     const key = $('key').value.trim();
     if (!key) return $('said').textContent = 'Saved.';
     $('said').textContent = 'Checking your key…';
-    try { await (await import('./ai.js?v=2')).checkKey({ key, model: data.model }); localStorage.setItem(KEY, key); settings(); $('said').textContent = 'Your key works. You\'re ready to learn something.'; }
+    try { await (await import('./ai.js?v=3')).checkKey({ key, model: data.model }); localStorage.setItem(KEY, key); settings(); $('said').textContent = 'Your key works. You\'re ready to learn something.'; }
     catch (err) { $('said').textContent = err.message; }
   };
   if (has) $('forget').onclick = () => { localStorage.removeItem(KEY); settings(); };
@@ -211,7 +211,7 @@ function route() {
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); });
 // Ready-made subjects: [file, id, rev]. Each is added once so deleting it sticks. Raise rev here and in the file to send out changes.
-const READY = [['starter', 'starter-learning', 2], ['physics', 'ready-physics', 3], ['psychology', 'ready-psychology', 2], ['history', 'ready-history', 2]];
+const READY = [['starter', 'starter-learning', 3], ['physics', 'ready-physics', 4], ['psychology', 'ready-psychology', 3], ['history', 'ready-history', 3]];
 data.ready ??= data.starter ? ['starter'] : []; // data.starter: from when there was only one
 for (const [name, id, rev] of READY) {
   const seen = data.ready.includes(name), mine = courseOf(id);
