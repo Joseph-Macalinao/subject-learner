@@ -1,7 +1,7 @@
-import { LEVELS, MODELS, TRUSTED, cleanDomain, placeLevel, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js';
+import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, placeLevel, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
+import { visuals, wire } from './visuals.js?v=1';
 
 const $ = id => document.getElementById(id), main = $('main');
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const STORE = 'subjectLearner', KEY = 'subjectLearnerKey';
 const load = () => ({ courses: [], spent: 0, model: 'claude-opus-5-6', sites: [], ...JSON.parse(localStorage.getItem(STORE) || '{}') });
 let data = load();
@@ -14,6 +14,7 @@ const touch = c => { c.updated = Date.now(); save(); };
 const courseOf = id => data.courses.find(c => c.id === id);
 const money = n => n < 0.01 ? 'under 1¢' : n < 1 ? `${Math.round(n * 100)}¢` : `$${n.toFixed(2)}`;
 const go = hash => { if (location.hash === hash) route(); else location.hash = hash; };
+const picture = (c, cls) => /^img\/[\w-]+\.(jpg|png|svg)$/.test(c.cover) ? `<img class="${cls}" src="${c.cover}" alt="">` : '';
 const link = s => { const u = safeUrl(s.url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.title || u)}</a>` : esc(s.title); };
 // Plain text to paragraphs, bullets and bold.
 const prose = t => String(t).split(/\n\s*\n/).map(p => {
@@ -30,7 +31,7 @@ async function ask(title, job) {
   $('stop').onclick = () => stop.abort(); $('busy').oncancel = e => { e.preventDefault(); stop.abort(); };
   $('busy').showModal();
   try {
-    const ai = await import('./ai.js?v=1');
+    const ai = await import('./ai.js?v=2');
     const result = await job(ai, { key, model: data.model, extraSites: data.sites, signal: stop.signal, onStep: s => { const li = document.createElement('li'); li.textContent = s; $('steps').append(li); },
       onCost: c => { cost += c; data.spent += c; save(); } });
     return { result, cost };
@@ -46,7 +47,7 @@ function home() {
       <div class="row"><button class="primary" value="test">Take a quick starter test</button><button value="new">I'm brand new, skip it</button></div></form>
     ${data.courses.length ? `<h2>Your subjects</h2><div class="card">${[...data.courses].sort((a, b) => (b.updated || 0) - (a.updated || 0)).map(c => {
       const done = c.lessons.filter(l => l.score).length;
-      return `<a class="item" href="#/s/${esc(c.id)}"><span><b>${esc(c.title)}</b><small>${LEVELS[c.level]} · ${done} of ${c.lessons.length} lessons done</small></span></a>`;
+      return `<a class="item" href="#/s/${esc(c.id)}">${picture(c, 'thumb')}<span><b>${esc(c.title)}</b><small>${LEVELS[c.level]} · ${done} of ${c.lessons.length} lessons done</small></span></a>`;
     }).join('')}</div>` : ''}`;
   $('new').onsubmit = e => {
     e.preventDefault();
@@ -90,7 +91,7 @@ async function build(c) {
 
 function subject(c) {
   const next = nextLesson(c), done = c.lessons.filter(l => l.score).length;
-  main.innerHTML = `<p class="muted"><a href="#/">All subjects</a></p><h1>${esc(c.title)}</h1><p>${esc(c.overview)}</p>
+  main.innerHTML = `<p class="muted"><a href="#/">All subjects</a></p><h1>${esc(c.title)}</h1>${picture(c, 'cover')}<p>${esc(c.overview)}</p>
     <p class="muted">${LEVELS[c.level]} · ${done} of ${c.lessons.length} done${c.cost ? ` · about ${money(c.cost)} so far` : ''}</p><progress max="${c.lessons.length}" value="${done}"></progress>
     <div class="row">${next >= 0 ? `<a class="btn primary" href="#/s/${esc(c.id)}/${next}">${done ? 'Continue' : 'Start'}: ${esc(c.lessons[next].title)}</a>` : `<button class="primary" id="more">Keep going: ${LEVELS[Math.min(5, c.level + 1)].toLowerCase()} lessons</button>`}</div>
     <div class="card">${c.lessons.map((l, i) => `<a class="item ${l.score ? 'done' : ''}" href="#/s/${esc(c.id)}/${i}"><span class="n">${l.score ? '✓' : i + 1}</span><span><b>${esc(l.title)}</b><small>${esc(l.goal)}${l.score ? ` · quiz ${l.score.right}/${l.score.of}` : ''}</small></span></a>`).join('')}</div>
@@ -123,7 +124,7 @@ function lesson(c, i, simple = false) {
     return;
   }
   main.innerHTML = `${top}<p class="muted">${esc(l.goal)}</p>
-    ${v.sections.map(s => `<section class="card"><h2>${esc(s.heading)}</h2>${prose(s.text)}${sourcesOf(s)}</section>`).join('')}
+    ${v.sections.map(s => `<section class="card"><h2>${esc(s.heading)}</h2>${visuals(s.visuals?.filter(x => x.kind === 'image'))}${prose(s.text)}${visuals(s.visuals?.filter(x => x.kind !== 'image'))}${sourcesOf(s)}</section>`).join('')}
     ${v.gaps?.length ? `<p class="warn"><b>Left out, no good source found:</b> ${esc(v.gaps.join('; '))}</p>` : ''}
     <section class="card"><h2>Remember this</h2><ul>${v.keyPoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul>${v.practice ? `<h2>Try it</h2>${prose(v.practice)}` : ''}</section>
     <button id="simple">${simple ? 'Back to the full version' : 'Explain it simpler'}</button>
@@ -131,6 +132,7 @@ function lesson(c, i, simple = false) {
       <button class="primary">${l.main.quiz.length ? 'Check my answers' : 'Mark as done'}</button></form>
     <div id="after" ${l.score ? '' : 'hidden'}><p id="score" role="status">${l.score ? `Quiz: ${l.score.right} of ${l.score.of} right.` : ''}</p><div class="row">
       ${c.lessons[i + 1] ? `<a class="btn primary" href="#/s/${esc(c.id)}/${i + 1}">Next lesson</a>` : `<a class="btn primary" href="#/s/${esc(c.id)}">Finish</a>`}<button id="deeper">Go deeper on this</button></div></div>`;
+  wire(main, v.sections.flatMap(s => s.visuals ?? []));
   $('simple').onclick = async () => {
     if (!simple && !l.simpler) {
       const got = await ask('Making it simpler', (ai, o) => ai.makeLesson(c, l, { simpler: true }, o));
@@ -181,7 +183,7 @@ function settings() {
     const key = $('key').value.trim();
     if (!key) return $('said').textContent = 'Saved.';
     $('said').textContent = 'Checking your key…';
-    try { await (await import('./ai.js?v=1')).checkKey({ key, model: data.model }); localStorage.setItem(KEY, key); settings(); $('said').textContent = 'Your key works. You\'re ready to learn something.'; }
+    try { await (await import('./ai.js?v=2')).checkKey({ key, model: data.model }); localStorage.setItem(KEY, key); settings(); $('said').textContent = 'Your key works. You\'re ready to learn something.'; }
     catch (err) { $('said').textContent = err.message; }
   };
   if (has) $('forget').onclick = () => { localStorage.removeItem(KEY); settings(); };
@@ -202,10 +204,12 @@ function route() {
   scrollTo(0, 0);
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); });
-// Ready-made subjects, each added once so deleting it sticks. New ones go at the end.
-const READY = ['starter', 'physics', 'psychology', 'history'];
+// Ready-made subjects: [file, id, rev]. Each is added once so deleting it sticks. Raise rev here and in the file to send out changes.
+const READY = [['starter', 'starter-learning', 2], ['physics', 'ready-physics', 2], ['psychology', 'ready-psychology', 2], ['history', 'ready-history', 2]];
 data.ready ??= data.starter ? ['starter'] : []; // data.starter: from when there was only one
-for (const name of READY.filter(n => !data.ready.includes(n))) {
-  try { const c = await (await fetch(`${name}.json?v=1`)).json(); if (!courseOf(c.id)) data.courses.push(c); data.ready.push(name); save(); } catch { /* offline: try again next visit */ }
+for (const [name, id, rev] of READY) {
+  const seen = data.ready.includes(name), mine = courseOf(id);
+  if (mine ? mine.rev >= rev : seen) continue;
+  try { const c = await (await fetch(`${name}.json?v=${rev}`)).json(), old = courseOf(id); if (old) refreshCourse(old, c); else data.courses.push(c); if (!seen) data.ready.push(name); save(); } catch { /* offline: try again next visit */ }
 }
 route();

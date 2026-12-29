@@ -29,6 +29,37 @@
         "quote": "behaviors that are followed by consequences that are satisfying to the organism are more likely to be repeated",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Small dog in a blue sweater looking up at a treat in a hand",
+        "note": "A treat right after a behavior makes the behavior more likely next time.",
+        "src": "img/dog.jpg",
+        "credit": "Pete Bellis",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:Treat_for_the_good_boy_(Unsplash).jpg"
+       },
+       {
+        "kind": "flow",
+        "title": "The loop",
+        "rows": [
+         [
+          "Behavior",
+          "The dog sits"
+         ],
+         [
+          "Consequence",
+          "It gets a treat"
+         ],
+         [
+          "Behavior changes",
+          "It sits more often"
+         ]
+        ],
+        "text": "loop"
+       }
       ]
      },
      {
@@ -46,6 +77,29 @@
         "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
         "quote": "Reinforcement means you are increasing a behavior, and punishment means you are decreasing a behavior",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "The whole idea in one table",
+        "rows": [
+         [
+          "",
+          "Behavior goes up",
+          "Behavior goes down"
+         ],
+         [
+          "Something added",
+          "Positive reinforcement",
+          "Positive punishment"
+         ],
+         [
+          "Something taken away",
+          "Negative reinforcement",
+          "Negative punishment"
+         ]
+        ]
        }
       ]
      },
@@ -65,6 +119,26 @@
         "quote": "reinforcement, even when it is negative, always increases a behavior",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "You take out the trash so your roommate stops nagging, and now you do it sooner. Which one is it?",
+        "rows": [
+         [
+          "Negative reinforcement. The nagging is taken away, and taking out the trash goes up."
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "You get a speeding ticket and slow down. Which one is it?",
+        "rows": [
+         [
+          "Positive punishment. A ticket is added, and speeding goes down."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -82,6 +156,35 @@
         "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
         "quote": "in shaping, we reward successive approximations of a target behavior",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Shaping a clean room, step by step",
+        "rows": [
+         [
+          "Picks up one toy",
+          "Reward"
+         ],
+         [
+          "Picks up five toys",
+          "Reward"
+         ],
+         [
+          "Picks up ten toys, or puts away books and clothes",
+          "Reward"
+         ],
+         [
+          "Cleans up all but two toys",
+          "Reward"
+         ],
+         [
+          "Cleans the whole room",
+          "Reward"
+         ]
+        ],
+        "text": ""
        }
       ]
      }
@@ -164,6 +267,17 @@
         "quote": "underestimate the power of the situation on the behavior of others",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Jamie comes home and yells \"Leave me alone!\" at a friendly spouse. What is your first explanation?",
+        "rows": [
+         [
+          "If you thought \"Jamie is mean,\" that is the error at work. In the textbook's version, Jamie had just been laid off."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -181,6 +295,34 @@
         "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
         "quote": "some researchers have suggested that the fundamental attribution error may not be as powerful as it is often portrayed",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Same behavior, two explanations",
+        "rows": [
+         [
+          "What happened",
+          "If it was you",
+          "If it was them"
+         ],
+         [
+          "Late to work",
+          "Traffic was terrible",
+          "They're careless"
+         ],
+         [
+          "Snapped at someone",
+          "I barely slept",
+          "They're rude"
+         ],
+         [
+          "Forgot a birthday",
+          "It was a crazy week",
+          "They don't care"
+         ]
+        ]
        }
       ]
      },
@@ -200,6 +342,23 @@
         "quote": "when responses are made privately (e.g., writing down the response), conformity is less likely",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "src": "img/asch.svg",
+        "alt": "Line x beside three lines, a, b and c. Line c is the same length as x.",
+        "note": "A drawing like the cards Asch used. Which line matches x? Now imagine everyone before you says \"a.\""
+       },
+       {
+        "kind": "guess",
+        "text": "Suppose one other person in the room gives the right answer. Would you be more or less likely to go along with the group?",
+        "rows": [
+         [
+          "Much less likely. With even one person breaking from the group, going along dropped to nearly zero. (The matching line is c.)"
+         ]
+        ]
+       }
       ]
      },
      {
@@ -217,6 +376,36 @@
         "title": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
         "quote": "When the researcher gave the orders by phone, the rate dropped to 23%",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "How many went to the highest shock",
+        "unit": "%",
+        "rows": [
+         [
+          "Original study",
+          "65"
+         ],
+         [
+          "Moved to an ordinary office building",
+          "48"
+         ],
+         [
+          "Learner in the same room",
+          "40"
+         ],
+         [
+          "Made to touch the learner's hand",
+          "30"
+         ],
+         [
+          "Orders given by phone",
+          "23"
+         ]
+        ],
+        "note": "Milgram's results for different setups, from the source page."
        }
       ]
      }
@@ -299,6 +488,38 @@
         "quote": "A negative correlation means that the variables move in opposite directions",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "src": "img/correlation.svg",
+        "alt": "Three dot graphs: dots rising, dots falling, and dots scattered with no pattern",
+        "note": "What each kind looks like. These dots are made up to show the patterns."
+       },
+       {
+        "kind": "equation",
+        "title": "Putting a number on it",
+        "text": "−1 ≤ r ≤ +1",
+        "rows": [
+         [
+          "r",
+          "the correlation coefficient: how strong the link is and which way it goes"
+         ],
+         [
+          "+1",
+          "a perfect positive link"
+         ],
+         [
+          "0",
+          "no link"
+         ],
+         [
+          "−1",
+          "a perfect negative link"
+         ]
+        ],
+        "note": "The further from 0, the stronger the link. So −0.9 is stronger than +0.3."
+       }
       ]
      },
      {
@@ -316,6 +537,23 @@
         "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
         "quote": "establishing the existence of a relationship tells us little about cause and effect",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "src": "img/confounder.svg",
+        "alt": "Hot weather with arrows to both ice cream sales and drownings",
+        "note": "Hot weather is the confounding variable. It drives both."
+       },
+       {
+        "kind": "guess",
+        "text": "Children with bigger feet read better. Do big feet help you read?",
+        "rows": [
+         [
+          "No. Older children have bigger feet and have had more practice reading. Age drives both."
+         ]
+        ]
        }
       ]
      },
@@ -335,6 +573,33 @@
         "quote": "In a double-blind study, both the researchers and the participants are blind to group assignments",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Does a new app help people learn math?",
+        "rows": [
+         [
+          "Start with one big group"
+         ],
+         [
+          "Split it by chance",
+          "So the two groups are alike"
+         ],
+         [
+          "One group uses the app, the other doesn't",
+          "Experimental group and control group"
+         ],
+         [
+          "Give both the same test"
+         ],
+         [
+          "Compare the results",
+          "A real difference points to the app"
+         ]
+        ],
+        "text": ""
+       }
       ]
      },
      {
@@ -352,6 +617,18 @@
         "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
         "quote": "ignoring evidence that would tell us our hunch is false; this is known as confirmation bias",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "The full moon against a black sky",
+        "note": "It pulls the tides, but it doesn't change how people act.",
+        "src": "img/moon.jpg",
+        "credit": "Gregory H. Revera",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
        }
       ]
      }
@@ -418,5 +695,7 @@
    "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
    "title": "Psychology 2e | OpenStax (CC BY-NC-SA 4.0)"
   }
- ]
+ ],
+ "rev": 2,
+ "cover": "img/dog.jpg"
 }

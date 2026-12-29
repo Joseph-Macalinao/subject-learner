@@ -29,6 +29,39 @@
         "quote": "At the age of seven, boys were separated from their families and raised by the state",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Athens and Sparta",
+        "rows": [
+         [
+          "",
+          "Athens",
+          "Sparta"
+         ],
+         [
+          "Who ruled",
+          "An assembly of male citizens",
+          "Two kings, elders, judges and an assembly"
+         ],
+         [
+          "Known for",
+          "Democracy, temples, its navy",
+          "Discipline, its army"
+         ],
+         [
+          "Women",
+          "Shut out of politics, active in religion",
+          "Trained hard and ran family estates"
+         ],
+         [
+          "Forced labor",
+          "Enslaved people",
+          "Helots"
+         ]
+        ]
+       }
       ]
      },
      {
@@ -46,6 +79,17 @@
         "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
         "quote": "Women, enslaved people, and foreign residents could not participate",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Athens had 30,000 to 40,000 citizens. How many had to show up for a meeting of the Assembly?",
+        "rows": [
+         [
+          "6,000. Imagine a law needing a small stadium full of people to vote on it."
+         ]
+        ]
        }
       ]
      },
@@ -65,6 +109,18 @@
         "quote": "the allied Greek fleet led by Athens destroyed the Persian ships",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Bronze statue of a warrior with a raised spear on a stone monument",
+        "note": "The modern monument at Thermopylae, with a statue of the Spartan king Leonidas.",
+        "src": "img/leonidas.jpg",
+        "credit": "Ribouldingue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Leonidas-Denkmal_Thermopylen.jpg"
+       }
       ]
      },
      {
@@ -82,6 +138,48 @@
         "title": "6.2 Ancient Greece - World History Volume 1, to 1500 | OpenStax",
         "quote": "By 350 BCE, the Greek city-states were exhausted economically and politically after decades of constant warfare",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "The Parthenon, a ruined temple with tall stone columns on a rocky hill",
+        "note": "The Parthenon in Athens, rebuilt with money from the Delian League.",
+        "src": "img/parthenon.jpg",
+        "credit": "Steve Swayne",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "The rise and fall of Athens",
+        "rows": [
+         [
+          "594 BCE",
+          "Solon's reforms"
+         ],
+         [
+          "490 BCE",
+          "Athens beats Persia at Marathon"
+         ],
+         [
+          "480 BCE",
+          "Thermopylae and Salamis"
+         ],
+         [
+          "477 BCE",
+          "Delian League formed"
+         ],
+         [
+          "431 BCE",
+          "War with Sparta begins"
+         ],
+         [
+          "404 BCE",
+          "Athens surrenders"
+         ]
+        ]
        }
       ]
      }
@@ -164,6 +262,44 @@
         "quote": "the Senate decided how public money was to be spent and advised elected officials on their course of action",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Ruined columns and buildings of the Roman Forum under a blue sky",
+        "note": "What is left of the Roman Forum, the center of public life. Rome's first written laws were posted here.",
+        "src": "img/forum.jpg",
+        "credit": "Stefan Bauer",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "page": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_Rom.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Who did what in the Republic",
+        "rows": [
+         [
+          "Group",
+          "Main power"
+         ],
+         [
+          "Assemblies",
+          "Elected officials, passed laws, declared war"
+         ],
+         [
+          "Senate",
+          "Controlled spending and foreign policy"
+         ],
+         [
+          "Two consuls",
+          "The highest officials"
+         ],
+         [
+          "Ten tribunes",
+          "Could veto to protect plebeians"
+         ]
+        ]
+       }
       ]
      },
      {
@@ -181,6 +317,26 @@
         "title": "6.4 The Roman Republic - World History Volume 1, to 1500 | OpenStax",
         "quote": "it gave well-off plebeians access to positions of power",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How plebeians won their rights",
+        "rows": [
+         [
+          "Rome is under threat",
+          "It needs soldiers"
+         ],
+         [
+          "Plebeians refuse to fight"
+         ],
+         [
+          "The patricians give something up",
+          "Written laws, tribunes, a share of high offices"
+         ]
+        ],
+        "text": "loop"
        }
       ]
      },
@@ -200,6 +356,36 @@
         "quote": "they increasingly looked to strong military leaders to address the problems",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Engraving of war elephants crossing a river on rafts",
+        "note": "Hannibal's elephants crossing the Rhône River on the way to Italy, as a French artist imagined it in 1878.",
+        "src": "img/hannibal.jpg",
+        "credit": "Henri-Paul Motte, 1878",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Hannibal_traverse_le_Rh%C3%B4ne_Henri_Motte_1878.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "Rome against Carthage",
+        "rows": [
+         [
+          "264-241 BCE",
+          "First Punic War. Rome wins Sicily."
+         ],
+         [
+          "218-201 BCE",
+          "Second Punic War. Hannibal invades Italy but loses in the end."
+         ],
+         [
+          "146 BCE",
+          "Rome destroys Carthage."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -217,6 +403,56 @@
         "title": "6.5 The Age of Augustus - World History Volume 1, to 1500 | OpenStax",
         "quote": "Despite his claim that he had restored the Republic, he had in fact inaugurated the Empire",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Marble statue of Augustus in armor with one arm raised",
+        "note": "Augustus as he wanted to be seen: calm, strong and in command.",
+        "src": "img/augustus.jpg",
+        "credit": "Till Niermann",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg"
+       },
+       {
+        "kind": "timeline",
+        "title": "The end of the Republic",
+        "rows": [
+         [
+          "49 BCE",
+          "Caesar crosses the Rubicon"
+         ],
+         [
+          "44 BCE",
+          "Caesar is made dictator for life, then killed"
+         ],
+         [
+          "31 BCE",
+          "Octavian beats Antony and Cleopatra at Actium"
+         ],
+         [
+          "27 BCE",
+          "Octavian becomes Augustus"
+         ]
+        ]
+       },
+       {
+        "kind": "bars",
+        "title": "Augustus shrinks the army",
+        "unit": "",
+        "rows": [
+         [
+          "Before",
+          "600000"
+         ],
+         [
+          "After",
+          "200000"
+         ]
+        ],
+        "note": "Number of soldiers, from the source page."
        }
       ]
      }
@@ -299,6 +535,34 @@
         "quote": "proof that the heavens had revoked the Shang’s right to rule",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "The Mandate of Heaven",
+        "rows": [
+         [
+          "A new dynasty takes power",
+          "Heaven has chosen it"
+         ],
+         [
+          "It rules well",
+          "It keeps the mandate"
+         ],
+         [
+          "It turns corrupt or cruel"
+         ],
+         [
+          "Floods, famine, revolts",
+          "Signs that heaven is turning away"
+         ],
+         [
+          "It is overthrown",
+          "The mandate passes on"
+         ]
+        ],
+        "text": "loop"
+       }
       ]
      },
      {
@@ -316,6 +580,44 @@
         "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
         "quote": "governments drew power from a written legal code backed by an expansive system of rewards and punishments",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "White line portrait of Confucius in robes on black stone",
+        "note": "Confucius, in a portrait credited to Wu Daozi, who lived more than 1,000 years after him.",
+        "src": "img/confucius.jpg",
+        "credit": "Wu Daozi, Tang dynasty",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty,_black_print.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Three ideas about order",
+        "rows": [
+         [
+          "School",
+          "Well-known thinker",
+          "The best ruler"
+         ],
+         [
+          "Confucianism",
+          "Confucius",
+          "Sets a moral example"
+         ],
+         [
+          "Daoism",
+          "Laozi",
+          "Interferes as little as possible"
+         ],
+         [
+          "Legalism",
+          "Han Feizi",
+          "Enforces clear, strict laws"
+         ]
+        ]
        }
       ]
      },
@@ -335,6 +637,28 @@
         "quote": "The walls commonly referred to as the Great Wall of China today are in fact Ming dynasty walls",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Long rows of clay soldiers in a huge covered pit",
+        "note": "Pit 1 of the Terracotta Army, near Xi'an. The clay soldiers are life-sized.",
+        "src": "img/terracotta.jpg",
+        "credit": "Jmhullot",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg"
+       },
+       {
+        "kind": "image",
+        "alt": "Stone wall and watchtowers winding along green hills",
+        "note": "The Great Wall near Jinshanling. The walls people visit today are Ming, built more than 1,500 years after the first emperor.",
+        "src": "img/wall.jpg",
+        "credit": "Jakub Hałun",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg"
+       }
       ]
      },
      {
@@ -352,6 +676,43 @@
         "title": "5.1 Ancient China - World History Volume 1, to 1500 | OpenStax",
         "quote": "questioning how much about his reign was distorted and exaggerated by the scholars of his successors",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "timeline",
+        "title": "From the Zhou to the Han",
+        "rows": [
+         [
+          "About 1046 BCE",
+          "The Zhou overthrow the Shang"
+         ],
+         [
+          "475 BCE",
+          "Warring States period begins"
+         ],
+         [
+          "221 BCE",
+          "Qin unifies China"
+         ],
+         [
+          "210 BCE",
+          "The first emperor dies"
+         ],
+         [
+          "Soon after",
+          "The Qin collapses and Liu Bang founds the Han"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Most stories of the first emperor's cruelty were written under the Han. Why does that matter?",
+        "rows": [
+         [
+          "The Han had replaced the Qin, so making the Qin look terrible made the Han look rightful. The stories may be true, but check who is telling them."
+         ]
+        ]
        }
       ]
      }
@@ -418,5 +779,7 @@
    "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
    "title": "World History Volume 1, to 1500 | OpenStax (CC BY-NC-SA 4.0)"
   }
- ]
+ ],
+ "rev": 2,
+ "cover": "img/parthenon.jpg"
 }

@@ -23,6 +23,27 @@
         "quote": "Memory is the set of processes used to encode, store, and retrieve information over different periods of time",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "The path of a memory",
+        "rows": [
+         [
+          "Encoding",
+          "Getting it in"
+         ],
+         [
+          "Storage",
+          "Keeping it"
+         ],
+         [
+          "Retrieval",
+          "Getting it back out"
+         ]
+        ],
+        "text": ""
+       }
       ]
      },
      {
@@ -41,6 +62,26 @@
         "quote": "you have to put forth effort and attention to encode information about how to start a car",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Two ways in",
+        "rows": [
+         [
+          "Automatic",
+          "Effortful"
+         ],
+         [
+          "What you ate for lunch",
+          "Learning to drive"
+         ],
+         [
+          "Happens without trying",
+          "Takes attention and practice"
+         ]
+        ]
+       }
       ]
      },
      {
@@ -52,6 +93,43 @@
         "title": "8.1 How Memory Functions - Psychology 2e | OpenStax",
         "quote": "Words that had been encoded semantically were better remembered than those encoded visually or acoustically",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Three ways to take in the word \"ocean\"",
+        "rows": [
+         [
+          "Think about",
+          "Example",
+          "How well it sticks"
+         ],
+         [
+          "Looks",
+          "Is it in capitals?",
+          "Less"
+         ],
+         [
+          "Sound",
+          "Does it rhyme with \"motion\"?",
+          "Less"
+         ],
+         [
+          "Meaning",
+          "Have I ever swum in one?",
+          "Best"
+         ]
+        ]
+       },
+       {
+        "kind": "guess",
+        "text": "Which would help you remember the name \"Baker\": the letters, or picturing the person in a bakery?",
+        "rows": [
+         [
+          "Picturing the bakery. It gives the name a meaning."
+         ]
+        ]
        }
       ]
      }
@@ -116,6 +194,17 @@
         "quote": "people can retain between 5 and 9 items",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Read this once, look away and say it back: 7 2 9 4 1 8 3 6 5 0 2",
+        "rows": [
+         [
+          "That was 11 digits. Miller's range was 5 to 9 items, so most people lose some of them."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -134,6 +223,24 @@
         "quote": "Rehearsal moves information from short-term memory to long-term memory",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "bars",
+        "title": "Three-letter groups remembered",
+        "unit": "%",
+        "rows": [
+         [
+          "After 3 seconds",
+          "80"
+         ],
+         [
+          "After 18 seconds",
+          "10"
+         ]
+        ],
+        "note": "Peterson and Peterson's results, from the source page."
+       }
       ]
      },
      {
@@ -145,6 +252,27 @@
         "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
         "quote": "We can’t remember something if we never stored it in our memory in the first place",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Where it can go wrong",
+        "rows": [
+         [
+          "You see it",
+          "But your mind is elsewhere"
+         ],
+         [
+          "It never gets stored",
+          "Encoding failure"
+         ],
+         [
+          "Nothing to remember later",
+          "It feels like forgetting"
+         ]
+        ],
+        "text": ""
        }
       ]
      }
@@ -209,6 +337,31 @@
         "quote": "Study across time in short durations rather than trying to cram it all in at once",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "timeline",
+        "title": "One way to spread out an hour",
+        "rows": [
+         [
+          "Monday",
+          "15 minutes: learn it"
+         ],
+         [
+          "Tuesday",
+          "15 minutes: say what you remember, then check"
+         ],
+         [
+          "Thursday",
+          "15 minutes: quiz yourself"
+         ],
+         [
+          "Sunday",
+          "15 minutes: quiz yourself again"
+         ]
+        ],
+        "note": "An example schedule. The exact days don't matter much, but the gaps do."
+       }
       ]
      },
      {
@@ -226,6 +379,26 @@
         "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
         "quote": "it would be even more beneficial to make the material you are trying to memorize personally meaningful to you",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "table",
+        "title": "Turn a fact into something personal",
+        "rows": [
+         [
+          "Plain fact",
+          "Connected to your life"
+         ],
+         [
+          "Rehearsal helps memory",
+          "Like replaying a song until I know the words"
+         ],
+         [
+          "Storage keeps information",
+          "Like saving a photo on my phone"
+         ]
+        ]
        }
       ]
      },
@@ -245,6 +418,17 @@
         "quote": "Organize and study your notes, and take practice quizzes/exams",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Which is easier to remember: 4155550172 or 415-555-0172?",
+        "rows": [
+         [
+          "The second one. It has the same ten digits, but only three chunks."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -256,6 +440,25 @@
         "title": "8.4 Ways to Enhance Memory - Psychology 2e | OpenStax",
         "quote": "During sleep the brain organizes and consolidates information to be stored in long-term memory",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "A good evening",
+        "rows": [
+         [
+          "Study a little"
+         ],
+         [
+          "Sleep",
+          "Your brain organizes what you learned"
+         ],
+         [
+          "Quiz yourself in the morning"
+         ]
+        ],
+        "text": ""
        }
       ]
      }
@@ -322,5 +525,7 @@
    "url": "https://openstax.org/books/psychology-2e/pages/8-introduction",
    "title": "Psychology 2e, chapter 8 | OpenStax (CC BY-NC-SA 4.0)"
   }
- ]
+ ],
+ "rev": 2,
+ "cover": "img/study.svg"
 }

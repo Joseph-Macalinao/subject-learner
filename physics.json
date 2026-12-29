@@ -29,6 +29,31 @@
         "quote": "A key requirement of any scientific explanation of a natural phenomenon is that it must be testable",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "How an idea earns its place",
+        "rows": [
+         [
+          "Notice something",
+          "A dropped key falls"
+         ],
+         [
+          "Suggest a rule",
+          "Everything falls at the same rate"
+         ],
+         [
+          "Test it",
+          "Drop different things without air"
+         ],
+         [
+          "Keep it or fix it",
+          "If the test disagrees, the rule has to change"
+         ]
+        ],
+        "text": "loop"
+       }
       ]
      },
      {
@@ -40,6 +65,17 @@
         "title": "1.1 Physics: Definitions and Applications - Physics | OpenStax",
         "quote": "Classical physics is not an exact description of the universe, but it is an excellent approximation",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "Which needs more than classical physics: a jet plane, a planet, or an electron?",
+        "rows": [
+         [
+          "The electron. It is far too small. A jet is fast to us, but nowhere near 1 percent of the speed of light, and planets are large and slow enough too."
+         ]
+        ]
        }
       ]
      },
@@ -59,6 +95,44 @@
         "quote": "The very accurate clocks on global positioning satellites have to correct for this",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Drawing of a GPS satellite with solar panels above Earth",
+        "note": "An artist's picture of a GPS satellite. Its clock has to be corrected for relativity.",
+        "src": "img/gps.jpg",
+        "credit": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"
+       },
+       {
+        "kind": "table",
+        "title": "Which physics do you need?",
+        "rows": [
+         [
+          "Theory",
+          "Best for",
+          "Example"
+         ],
+         [
+          "Classical",
+          "Everyday sizes and speeds",
+          "A thrown ball"
+         ],
+         [
+          "Relativity",
+          "Very fast, or strong gravity",
+          "GPS clocks"
+         ],
+         [
+          "Quantum mechanics",
+          "Very small",
+          "Electrons in atoms"
+         ]
+        ]
+       }
       ]
      },
      {
@@ -76,6 +150,70 @@
         "title": "23.1 The Four Fundamental Forces - Physics | OpenStax",
         "quote": "The entire mass of Earth is needed to hold an iron nail to the ground",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Iron filings forming curved lines around a bar magnet",
+        "note": "Iron filings line up around a bar magnet and show the shape of its field.",
+        "src": "img/magnet.png",
+        "credit": "Newton Henry Black",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Magnet0873.png"
+       },
+       {
+        "kind": "table",
+        "title": "How strong, and how far they reach",
+        "rows": [
+         [
+          "Force",
+          "Strength",
+          "Reach"
+         ],
+         [
+          "Strong",
+          "1",
+          "Less than 10⁻¹⁵ m"
+         ],
+         [
+          "Electromagnetic",
+          "10⁻²",
+          "No limit"
+         ],
+         [
+          "Weak",
+          "10⁻¹³",
+          "Less than 10⁻¹⁸ m"
+         ],
+         [
+          "Gravity",
+          "10⁻³⁸",
+          "No limit"
+         ]
+        ],
+        "note": "Approximate, compared to the strong force between two protons. 10⁻² means 1/100, and 10⁻³⁸ is a decimal point, 37 zeros, then a 1. From Table 23.1 on the source page."
+       },
+       {
+        "kind": "equation",
+        "title": "Gravity fades with distance",
+        "text": "F ∝ {1}/{r^{2}}",
+        "rows": [
+         [
+          "F",
+          "the pull of gravity"
+         ],
+         [
+          "∝",
+          "means \"goes up and down with\""
+         ],
+         [
+          "r",
+          "the distance between the centers of the two objects"
+         ]
+        ],
+        "note": "Twice as far apart means a quarter of the pull. Electric force follows the same pattern."
        }
       ]
      }
@@ -158,6 +296,17 @@
         "quote": "Note that acceleration can refer to slowing down or to speeding up",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "guess",
+        "text": "A car drives around a bend at a steady 30 mph. Is it accelerating?",
+        "rows": [
+         [
+          "Yes. Its speed is the same but its direction is changing, so its velocity is changing. The tires push it sideways, toward the inside of the bend."
+         ]
+        ]
+       }
       ]
      },
      {
@@ -169,6 +318,40 @@
         "title": "4.3 Newton's Second Law of Motion - Physics | OpenStax",
         "quote": "the larger the mass (the inertia), the smaller the acceleration produced by a given force",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Newton's second law",
+        "text": "F_{net} = m a",
+        "rows": [
+         [
+          "F_{net}",
+          "net force, in newtons (N)"
+         ],
+         [
+          "m",
+          "mass, in kilograms (kg)"
+         ],
+         [
+          "a",
+          "acceleration, in meters per second squared (m/s²)"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "equation",
+        "title": "The same law, solved for acceleration",
+        "text": "a = {F_{net}}/{m}",
+        "rows": [],
+        "note": ""
+       },
+       {
+        "kind": "play",
+        "title": "Try it: push a box with no friction",
+        "text": "force"
        }
       ]
      },
@@ -188,6 +371,94 @@
         "quote": "Weight varies dramatically away from Earth’s surface",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Blurry TV picture of an astronaut on the moon",
+        "note": "In 1971, Apollo 15 astronaut David Scott dropped a hammer and a feather on the moon. With no air, they landed together. The picture is a frame from the live TV signal.",
+        "src": "img/feather.jpg",
+        "credit": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Astronaut_David_Scott_watching_hammer_and_feather_fall_to_lunar_surface_(S71-43788).jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "Weight",
+        "text": "W = m g",
+        "rows": [
+         [
+          "W",
+          "weight, in newtons"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "g",
+          "9.8 m/s² near Earth's surface"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "equation",
+        "title": "Why mass cancels out",
+        "text": "a = {W}/{m} = {m g}/{m} = g",
+        "rows": [],
+        "note": ""
+       },
+       {
+        "kind": "bars",
+        "title": "What a 1 kg object weighs",
+        "unit": " N",
+        "rows": [
+         [
+          "On Earth",
+          "9.8"
+         ],
+         [
+          "On the moon",
+          "1.7"
+         ]
+        ],
+        "note": "Same mass, different weight. Numbers from the source page."
+       },
+       {
+        "kind": "line",
+        "title": "Speed of anything falling without air",
+        "xUnit": "seconds of falling",
+        "unit": " m/s",
+        "rows": [
+         [
+          "0",
+          "0.0"
+         ],
+         [
+          "1",
+          "9.8"
+         ],
+         [
+          "2",
+          "19.6"
+         ],
+         [
+          "3",
+          "29.4"
+         ],
+         [
+          "4",
+          "39.2"
+         ],
+         [
+          "5",
+          "49.0"
+         ]
+        ],
+        "note": "Calculated from speed = g × time."
+       }
       ]
      },
      {
@@ -205,6 +476,39 @@
         "title": "4.4 Newton's Third Law of Motion - Physics | OpenStax",
         "quote": "they do not because they act on different systems",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Apollo 11 rocket lifting off with a large plume of flame",
+        "note": "Apollo 11 lifting off in 1969. The rocket pushes hot gas down, and the gas pushes the rocket up.",
+        "src": "img/launch.jpg",
+        "credit": "NASA; restored by Michel Vuijlsteke",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch2.jpg"
+       },
+       {
+        "kind": "equation",
+        "title": "Newton's third law",
+        "text": "F_{you on wall} = − F_{wall on you}",
+        "rows": [
+         [
+          "−",
+          "the minus sign means \"in the opposite direction\""
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "guess",
+        "text": "You stand on ice and push a friend who has the same mass. What happens?",
+        "rows": [
+         [
+          "You both slide, in opposite directions and at about the same speed. You can't push without being pushed back."
+         ]
+        ]
        }
       ]
      }
@@ -287,6 +591,28 @@
         "quote": "Work is application of force",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Work",
+        "text": "W = F d",
+        "rows": [
+         [
+          "W",
+          "work, in joules (J)"
+         ],
+         [
+          "F",
+          "force, in newtons"
+         ],
+         [
+          "d",
+          "distance moved in the direction of the force, in meters"
+         ]
+        ],
+        "note": "Lifting a 10 N book 2 meters takes 10 × 2 = 20 joules. Careful: W stood for weight in the last lesson. Here it is work."
+       }
       ]
      },
      {
@@ -304,6 +630,98 @@
         "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics | OpenStax",
         "quote": "Gravitational potential energy is the stored energy an object has as a result of its position",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "equation",
+        "title": "Kinetic energy",
+        "text": "KE = {1}/{2} m v^{2}",
+        "rows": [
+         [
+          "KE",
+          "kinetic energy, in joules"
+         ],
+         [
+          "m",
+          "mass, in kilograms"
+         ],
+         [
+          "v",
+          "speed, in meters per second"
+         ]
+        ],
+        "note": ""
+       },
+       {
+        "kind": "play",
+        "title": "Try it: how much more energy at higher speed?",
+        "text": "kinetic"
+       },
+       {
+        "kind": "line",
+        "title": "Kinetic energy of a 1,000 kg car",
+        "xUnit": "meters per second",
+        "unit": " kJ",
+        "rows": [
+         [
+          "0",
+          "0"
+         ],
+         [
+          "5",
+          "12.5"
+         ],
+         [
+          "10",
+          "50"
+         ],
+         [
+          "15",
+          "112.5"
+         ],
+         [
+          "20",
+          "200"
+         ],
+         [
+          "25",
+          "312.5"
+         ],
+         [
+          "30",
+          "450"
+         ],
+         [
+          "35",
+          "612.5"
+         ],
+         [
+          "40",
+          "800"
+         ]
+        ],
+        "note": "Calculated from the equation above. 1 kJ is 1,000 joules, and 10 m/s is about 22 mph. See how the curve gets steeper."
+       },
+       {
+        "kind": "equation",
+        "title": "Stored energy from height",
+        "text": "PE = m g h",
+        "rows": [
+         [
+          "PE",
+          "gravitational potential energy, in joules"
+         ],
+         [
+          "g",
+          "9.8 m/s²"
+         ],
+         [
+          "h",
+          "height, in meters"
+         ]
+        ],
+        "note": ""
        }
       ]
      },
@@ -323,6 +741,39 @@
         "quote": "As the car descends the first slope, its PE is converted to KE",
         "checked": true
        }
+      ],
+      "visuals": [
+       {
+        "kind": "image",
+        "alt": "Roller coaster train climbing a tall blue lift hill",
+        "note": "The chain does work on the train all the way up. That stored energy pays for the rest of the ride.",
+        "src": "img/coaster.jpg",
+        "credit": "Adog104",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mako_roller_coaster_lifthill.jpg"
+       },
+       {
+        "kind": "play",
+        "title": "Try it: move the coaster along the track",
+        "text": "coaster"
+       },
+       {
+        "kind": "equation",
+        "title": "Conservation of energy (no friction)",
+        "text": "KE_{1} + PE_{1} = KE_{2} + PE_{2}",
+        "rows": [
+         [
+          "1",
+          "at the start"
+         ],
+         [
+          "2",
+          "at any later point"
+         ]
+        ],
+        "note": ""
+       }
       ]
      },
      {
@@ -340,6 +791,51 @@
         "title": "12.3 Second Law of Thermodynamics: Entropy - Physics | OpenStax",
         "quote": "heat transfers energy spontaneously from higher- to lower-temperature objects, but never spontaneously in the reverse direction",
         "checked": true
+       }
+      ],
+      "visuals": [
+       {
+        "kind": "flow",
+        "title": "Where a car's energy ends up",
+        "rows": [
+         [
+          "Fuel",
+          "Concentrated and easy to use"
+         ],
+         [
+          "Motion",
+          "Some energy moves the car, the rest is already heat"
+         ],
+         [
+          "Hot brakes, tires and engine",
+          "Friction turns motion into heat"
+         ],
+         [
+          "Slightly warmer air",
+          "Still all there, but too spread out to use"
+         ]
+        ],
+        "text": ""
+       },
+       {
+        "kind": "equation",
+        "title": "Entropy, for heat flowing at a steady temperature",
+        "text": "ΔS = {Q}/{T}",
+        "rows": [
+         [
+          "ΔS",
+          "change in entropy, in joules per kelvin"
+         ],
+         [
+          "Q",
+          "heat that flows in or out, in joules"
+         ],
+         [
+          "T",
+          "temperature in kelvins, counted from absolute zero"
+         ]
+        ],
+        "note": "The same heat adds more entropy to something cold than it takes from something hot. That is why heat flowing from hot to cold always raises the total."
        }
       ]
      }
@@ -406,5 +902,7 @@
    "url": "https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications",
    "title": "Physics, OpenStax and Texas Education Agency (CC BY 4.0)"
   }
- ]
+ ],
+ "rev": 2,
+ "cover": "img/launch.jpg"
 }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { LEVELS, TRUSTED, cleanDomain, placeLevel, shuffle, goodQuestions, collectPages, checkSources, cleanLesson, costOf, nextLesson, mergeCourses, safeUrl } from './logic.js';
+import { existsSync, readFileSync } from 'node:fs';
+import { LEVELS, TRUSTED, cleanDomain, placeLevel, shuffle, goodQuestions, collectPages, checkSources, cleanLesson, costOf, nextLesson, mergeCourses, safeUrl, cleanVisuals, refreshCourse } from './logic.js';
 
 // placement
 const ans = (...r) => r.map((right, i) => ({ level: Math.floor(i / 2) + 1, right }));
@@ -28,10 +28,27 @@ assert.equal(costOf('claude-opus-5-6', { input_tokens: 1e6, output_tokens: 1e5, 
 assert.equal(nextLesson({ lessons: [{ score: { right: 0, of: 3 } }, {}] }), 1); assert.equal(nextLesson({ lessons: [{ score: {} }] }), -1);
 const c = (id, updated, n) => ({ id, updated, n, lessons: [] });
 assert.deepEqual(mergeCourses([c('a', 5, 1), c('b', 1, 1)], [c('a', 3, 2), c('b', 2, 2), c('d', 1, 2), { junk: 1 }]).map(x => x.id + x.n), ['a1', 'b2', 'd2']);
-// the ready-made subjects
-const ids = ['starter', 'physics', 'psychology', 'history'].map(f => {
+// AI-written visuals: bad ones are dropped
+const vis = (kind, rows, text = 'x') => cleanVisuals([{ kind, rows, text }]).length;
+assert.equal(vis('bars', [['a', '1'], ['b', '2.5']]), 1); assert.equal(vis('bars', [['a', '1'], ['b', 'two']]), 0); assert.equal(vis('bars', [['a', '1'], ['b', '-2']]), 0); assert.equal(vis('bars', [['a', '1'], ['b', '']]), 0);
+assert.equal(vis('line', [['0', '1'], ['1', '2'], ['2', '4']]), 1); assert.equal(vis('line', [['0', '1'], ['0', '2'], ['2', '4']]), 0); assert.equal(vis('table', [['a', 'b'], ['c']]), 0);
+assert.equal(vis('equation', [['F', 'force']]), 1); assert.equal(vis('image', [['a', 'b']]), 0); assert.equal(vis('toString', []), 0); assert.equal(vis('flow', 'ab'), 0); assert.deepEqual(cleanVisuals(undefined), []); assert.deepEqual(cleanVisuals([null]), []);
+// improving a ready-made subject keeps scores, extra lessons and the level
+const was = { id: 'a', level: 3, lessons: [{ title: 'one', main: 'old', score: { right: 1, of: 2 } }, { title: 'Deeper: one', main: 'mine' }] };
+refreshCourse(was, { rev: 2, level: 1, lessons: [{ title: 'one', main: 'new' }, { title: 'two', main: 'new' }] });
+assert.deepEqual(was.lessons, [{ title: 'one', main: 'new', score: { right: 1, of: 2 } }, { title: 'Deeper: one', main: 'mine' }, { title: 'two', main: 'new' }]); assert.equal(was.level, 3); assert.equal(was.rev, 2);
+// the ready-made subjects: every section has a visual, pictures exist and are credited, and app.js knows each file's id and rev
+const app = readFileSync(new URL('./app.js', import.meta.url), 'utf8'), ready = [...app.matchAll(/\['(\w+)', '([\w-]+)', (\d+)\]/g)];
+assert.ok(ready.length >= 4);
+const ids = ready.map(([, f, id, rev]) => {
   const s = JSON.parse(readFileSync(new URL(`./${f}.json`, import.meta.url)));
   for (const l of s.lessons) { assert.ok(l.main.quiz.length); assert.equal(goodQuestions(l.main.quiz).length, l.main.quiz.length); for (const x of l.main.sections) assert.ok(x.sources.length && x.sources.every(y => y.checked && safeUrl(y.url))); }
+  assert.equal(s.id, id); assert.equal(s.rev, +rev); assert.ok(existsSync(new URL(s.cover, import.meta.url)));
+  for (const x of s.lessons.flatMap(l => l.main.sections)) {
+    assert.ok(x.visuals?.length, `no visual: ${x.heading}`);
+    for (const v of x.visuals) if (v.kind === 'image') { assert.ok(v.alt && existsSync(new URL(v.src, import.meta.url)), v.src); assert.ok(v.src.endsWith('.svg') || (v.credit && v.license && safeUrl(v.page)), `no credit: ${v.src}`); }
+      else if (v.kind !== 'play') assert.equal(cleanVisuals([v]).length, 1, `bad ${v.kind}: ${x.heading}`);
+  }
   return s.id;
 });
 assert.equal(new Set(ids).size, ids.length);

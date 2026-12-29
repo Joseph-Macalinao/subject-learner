@@ -14,6 +14,8 @@ export function cleanDomain(text) {
   return /^([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/.test(d) ? d : null;
 }
 
+export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
 // Starter test: two questions a level. You start at the first level where you didn't get both.
 export function placeLevel(answers) {
   for (let l = 1; l <= 4; l++) if (answers.filter(a => a.level === l && a.right).length < 2) return l;
@@ -57,8 +59,24 @@ export function checkSources(list, pages) {
   }
   return out;
 }
+// Visuals the AI wrote: keeps the well-formed ones, so a bad graph is left out instead of breaking the page.
+export function cleanVisuals(list) {
+  const isNum = x => String(x ?? '').trim() !== '' && Number.isFinite(+x), cells = n => v => v.rows.every(r => r.length >= n);
+  const ok = {
+    equation: v => v.text && cells(2)(v), timeline: v => v.rows.length > 1 && cells(2)(v), flow: v => v.rows.length > 1 && cells(1)(v), guess: v => v.text && v.rows[0]?.[0],
+    table: v => v.rows.length > 1 && v.rows.every(r => r.length === v.rows[0].length && r.length > 1),
+    bars: v => v.rows.length > 1 && v.rows.every(r => r.length === 2 && isNum(r[1]) && +r[1] >= 0), line: v => v.rows.length > 2 && v.rows.every((r, i) => r.length === 2 && isNum(r[0]) && isNum(r[1]) && (!i || +r[0] > +v.rows[i - 1][0])),
+  };
+  return (Array.isArray(list) ? list : []).filter(v => v && Object.hasOwn(ok, v.kind) && Array.isArray(v.rows) && v.rows.every(Array.isArray) && ok[v.kind](v));
+}
+// A ready-made subject that was improved since this browser saved it: new content in, scores and added lessons kept.
+export function refreshCourse(old, fresh) {
+  const left = new Map(fresh.lessons.map(l => [l.title, l]));
+  const lessons = old.lessons.map(l => { const f = left.get(l.title); left.delete(l.title); return f ? { ...l, ...f } : l; });
+  return Object.assign(old, { title: fresh.title, overview: fresh.overview, basedOn: fresh.basedOn, cover: fresh.cover, rev: fresh.rev, lessons: [...lessons, ...left.values()] });
+}
 export function cleanLesson(raw, pages) {
-  const sections = (Array.isArray(raw?.sections) ? raw.sections : []).filter(s => s?.text).map(s => ({ heading: s.heading ?? '', text: s.text, sources: checkSources(s.sources, pages) }));
+  const sections = (Array.isArray(raw?.sections) ? raw.sections : []).filter(s => s?.text).map(s => ({ heading: s.heading ?? '', text: s.text, visuals: cleanVisuals(s.visuals), sources: checkSources(s.sources, pages) }));
   if (!sections.length) throw new Error('The lesson came back empty. Try again.');
   if (!sections.some(s => s.sources.length)) throw new Error("Couldn't find a trusted source for this lesson, so it wasn't saved. Try a broader topic, or add a site you trust in Settings.");
   return { sections, keyPoints: raw.keyPoints ?? [], practice: raw.practice ?? '', gaps: raw.gaps ?? [], quiz: goodQuestions(raw.quiz) };
