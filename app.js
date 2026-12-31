@@ -1,5 +1,5 @@
 import { esc, refreshCourse, LEVELS, MODELS, TRUSTED, cleanDomain, shuffle, nextLesson, mergeCourses, safeUrl } from './logic.js?v=2';
-import { visuals, wire } from './visuals.js?v=4';
+import { visuals, wire } from './visuals.js?v=5';
 
 const $ = id => document.getElementById(id), main = $('main');
 const STORE = 'subjectLearner', KEY = 'subjectLearnerKey';
@@ -180,7 +180,7 @@ function route() {
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); });
 // Ready-made subjects: [file, id, rev]. Each is added once so deleting it sticks. Raise rev here and in the file to send out changes.
-const READY = [['starter', 'starter-learning', 3], ['physics', 'ready-physics', 4], ['psychology', 'ready-psychology', 3], ['history', 'ready-history', 3], ['philosophy', 'ready-philosophy', 1]];
+const READY = [['starter', 'starter-learning', 3], ['physics', 'ready-physics', 4], ['psychology', 'ready-psychology', 3], ['history', 'ready-history', 3], ['philosophy', 'ready-philosophy', 1], ['systems', 'ready-systems', 1]];
 data.ready ??= data.starter ? ['starter'] : []; // data.starter: from when there was only one
 for (const [name, id, rev] of READY) {
   const seen = data.ready.includes(name), mine = courseOf(id);

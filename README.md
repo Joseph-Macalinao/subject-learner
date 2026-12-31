@@ -12,9 +12,11 @@ A static page with no server. Claude writes the lessons using your own API key, 
   - `play` sliders, `text` is a name from `PLAY`
   - `image` `src` in `img/`, `alt`, and for photos `credit`, `license`, `licenseUrl`, `page`. Only public domain or Creative Commons pictures.
 - After changing a published subject, raise its `rev` in the file and in `READY` in `app.js`. Browsers that saved the old one update and keep their scores.
-- `ai.js` prompts and API calls, `app.js` pages, `starter.json`, `physics.json`, `psychology.json`, `history.json`, `philosophy.json` ready-made subjects (listed in `READY` in `app.js`)
+- `ai.js` prompts and API calls, `app.js` pages, `starter.json`, `physics.json`, `psychology.json`, `history.json`, `philosophy.json`, `systems.json` ready-made subjects (listed in `READY` in `app.js`)
 - `anthropic.js` the official `@anthropic-ai/sdk` 1.25.0, bundled: `esbuild --bundle --minify --format=esm --platform=browser`
 
 The ready-made subjects are adapted from free OpenStax textbooks. `starter.json` and `psychology.json` use [Psychology 2e](https://openstax.org/details/books/psychology-2e), `history.json` uses [World History Volume 1](https://openstax.org/details/books/world-history-volume-1), and `philosophy.json` uses [Introduction to Philosophy](https://openstax.org/details/books/introduction-philosophy), all CC BY-NC-SA 4.0 and shared here under the same license. `physics.json` uses [Physics](https://openstax.org/details/books/physics) by OpenStax and the Texas Education Agency, CC BY 4.0.
+
+`systems.json` is original text. Each section links the free page that backs its main point: [Introduction to Computer Science](https://openstax.org/details/books/introduction-computer-science) (OpenStax), MDN, the OWASP Cheat Sheets, The Twelve-Factor App, Pro Git, The System Design Primer and the Claude Code docs.
 
 Photos are from Wikimedia Commons, resized, each credited under the picture with its license. The SVG drawings were made for this site.
